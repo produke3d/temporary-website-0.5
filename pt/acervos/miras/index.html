@@ -1,0 +1,429 @@
+<html lang="pt">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/archives/crosshairs/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/miras/" />
+
+        <!-- metas -->
+        
+        <meta name="description" content="Port de Duke Nukem 3D baseado no xDuke 19.7.1. Você pode jogar com o proDuke no NukemNet.">
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt">Início</a>
+
+                <span class="separator"></span>
+
+                
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/demos/">Acervos</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.5/">Atualizações</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/">Documentação</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/port-+-grp/">Tutoriais</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/segredos-dukais/truques-do-jogo/warps/">Segredos Dukais</a>
+            
+
+            </div>
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>ACERVOS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/demos/">Demos</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/mapas/">Mapas</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/rts/">RTS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/miras/">Miras</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>ESTATÍSTICAS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/estatisticas/principais-mapas/">Principais Mapas</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/estatisticas/ranking-de-jogadores/">Ranking de Jogadores</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content">
+<h1>Miras</h1><hr>
+
+<div id="crosshairs" class="grid grid-2-columns grid-gap-32"></div>
+
+<script src="./../../../../lib/build.js/build.js"></script>
+
+<style>
+    div.crosshair {
+        background-color: #050505;
+        border-radius: 10px;
+        canvas {
+            width: 100%;
+            height: 256px;
+            border: 1px solid #2C2C2C;
+            image-rendering: pixelated;
+        }
+        button {
+            width: 100%;
+        }
+    }
+</style>
+
+<script>
+
+    document.addEventListener("DOMContentLoaded", async () => {
+
+        const crosshairDatabaseUrl = "https://raw.githubusercontent.com/produke3d/website/master/res/databases/crosshairs.json.gz";
+        const gzipBytes = await (await fetch(crosshairDatabaseUrl)).arrayBuffer();
+        const stream = new Blob([gzipBytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+        const crosshairDatabase = JSON.parse(await new Response(stream).text());
+        const crosshairs = document.getElementById("crosshairs");
+        const crosshairElements = [];
+
+        for (const crosshair of crosshairDatabase) {
+
+            crosshairElements.push(`
+                <div class="crosshair flex-rows padding-16 flex-gap-16">
+                    <span>${crosshair.Name}.ART by ${crosshair.Author}</span>
+                    <div class="flex-columns">
+                        <div class="flex-rows flex-grow flex-gap-8">
+                            <canvas id="${crosshair.Name.toLowerCase()}-2523"></canvas>
+                            <div class="flex-columns flex-grow flex-gap-8">
+                                <span>#2523</span>
+                                <span class="tile-size" id="${crosshair.Name.toLowerCase()}-2523-size"></span>
+                            </div>
+                        </div>    
+                        <div class="flex-rows flex-grow flex-gap-8">
+                            <canvas id="${crosshair.Name.toLowerCase()}-2527"></canvas>
+                            <div class="flex-columns flex-grow flex-gap-8">
+                                <span>#2527</span>    
+                                <span class="tile-size" id="${crosshair.Name.toLowerCase()}-2527-size"></span>
+                            </div>
+                        </div>  
+                    </div>
+                    <div class="flex-columns flex-grow flex-gap-8">
+                        <button class="flex-grow swap-tiles" data-name="${crosshair.Name.toLowerCase()}">
+                            <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/swap.svg" alt="swap" style="width: 16px; vertical-align: middle; margin-top: -4px;">
+                            
+                            <span>TROCAR TILES</span>
+                        </button>
+                        <button class="flex-grow download-crosshair" data-name="${crosshair.Name.toLowerCase()}">
+                            <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/download.svg" alt="download" style="width: 16px; vertical-align: middle; margin-top: -4px;">
+                            <span>DOWNLOAD</span>
+                        </button>
+                    </div>
+                </div>
+            `);
+
+        }
+
+        crosshairs.insertAdjacentHTML("afterbegin", crosshairElements.join(""));
+
+        const paletteUrl = "https://produke3d.github.io/temporary-website-0.5/$common/res/engine/PALETTE.DAT";
+        const paletteBytes = new Uint8Array(await (await fetch(paletteUrl)).arrayBuffer());
+        const palette = new Build.Models.Palette(paletteBytes);
+
+        const crosshairArts = {};
+
+        for (const crosshair of crosshairDatabase) {
+
+            const name = crosshair.Name.toLowerCase();
+            const crosshairUrl = `https://raw.githubusercontent.com/produke3d/archive/master/crosshairs/${name}.art`;
+            const crosshairBytes = new Uint8Array(await (await fetch(crosshairUrl)).arrayBuffer());
+            const art = new Build.Models.Art(crosshairBytes);
+            crosshairArts[name] = art;
+            renderCrosshair(name, art);
+
+        }
+
+        function renderCrosshair(name, art) {
+            
+            const crossTile = art.Tiles[2523-art.Start];
+            const circleTile = art.Tiles[2527-art.Start];
+            const crossCanvas = document.getElementById(`${name}-2523`);
+            const circleCanvas = document.getElementById(`${name}-2527`);
+
+            drawTile(crossTile.pixels, crossCanvas, palette.Colors);
+            drawTile(circleTile.pixels, circleCanvas, palette.Colors);
+
+            const crossSize = document.getElementById(`${name}-2523-size`);
+            const circleSize = document.getElementById(`${name}-2527-size`);
+
+            crossSize.innerHTML = `(${crossTile.pixels.length}x${crossTile.pixels[0].length})`;
+            circleSize.innerHTML = `(${circleTile.pixels.length}x${circleTile.pixels[0].length})`;
+
+        }
+
+        function drawTile(tile, canvas, palette) {
+
+            const tileWidth = tile.length;
+            const tileHeight = tile[0].length;
+            const tileCanvas = document.createElement("canvas");
+            tileCanvas.width = tileWidth;
+            tileCanvas.height = tileHeight;
+            const tileContext = tileCanvas.getContext("2d");
+            const data = tileContext.createImageData(tileWidth, tileHeight);
+
+            // iterate the Y axis first because the tiles are stored in the opposite coordinate system than the screen memory is stored
+            for (let y = 0; y < tileHeight; y++) {
+                for (let x = 0; x < tileWidth; x++) {
+                    const index = tile[x][y];
+                    const color = palette[index];
+                    const i = x + y * tileWidth;
+                    data.data[i * 4 + 0] = color.r;
+                    data.data[i * 4 + 1] = color.g;
+                    data.data[i * 4 + 2] = color.b;
+                    data.data[i * 4 + 3] = index === 255 ? 0 : 255;
+                }
+            }
+
+            tileContext.putImageData(data, 0, 0);
+
+            const render = (width, height) => {
+
+                const pixelRatio = window.devicePixelRatio || 1;
+                canvas.width = Math.round(width * pixelRatio);
+                canvas.height = Math.round(height * pixelRatio);
+
+                const context = canvas.getContext("2d");
+                context.scale(pixelRatio, pixelRatio);
+                context.imageSmoothingEnabled = false;
+
+                const scale = Math.min(width / tileWidth, height / tileHeight);
+                const drawWidth = tileWidth * scale;
+                const drawHeight = tileHeight * scale;
+                const x = (width - drawWidth) / 2;
+                const y = (height - drawHeight) / 2;
+
+                context.drawImage(tileCanvas, x, y, drawWidth, drawHeight);
+
+            };
+
+            const resizeObserver = new ResizeObserver(([entry]) => {
+                render(entry.contentRect.width, entry.contentRect.height);
+            });
+            
+            resizeObserver.observe(canvas);
+
+        }
+
+        document.querySelectorAll("button.swap-tiles").forEach(b => {
+
+            b.onclick = e => {
+
+                const name = b.dataset.name;
+                const art = crosshairArts[name];
+
+                const crossTile = art.Tiles[2523-art.Start];
+                const circleTile = art.Tiles[2527-art.Start];
+
+                art.Tiles[2523-art.Start] = circleTile;
+                art.Tiles[2527-art.Start] = crossTile;
+
+                renderCrosshair(name, art);
+
+            }
+
+        });
+
+        document.querySelectorAll("button.download-crosshair").forEach(b => {
+
+            b.onclick = e => {
+
+                const name = b.dataset.name;
+                const art = crosshairArts[name];
+
+                const downloadUrl = URL.createObjectURL(new Blob([art.Serialize()], {
+                    type: "application/octet-stream"
+                }));
+                const downloadLink = document.createElement("a");
+                downloadLink.href = downloadUrl;
+                downloadLink.download = `${name}.ART`.toUpperCase();
+                downloadLink.click();
+
+                setTimeout(() => URL.revokeObjectURL(downloadUrl), 0);
+
+            }
+
+        });
+
+    });
+
+</script></div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

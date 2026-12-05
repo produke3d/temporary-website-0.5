@@ -1,0 +1,444 @@
+<html lang="en">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/mapping-guide/team-spawn-points/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/criando-mapas/pontos-de-nascimento-de-time/" />
+
+        <!-- metas -->
+        <meta name="description" content="Duke Nukem 3D port based on xDuke 19.7.1. You can play with proDuke on NukemNet.">
+        
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                <a href="https://produke3d.github.io/temporary-website-0.5/en">Home</a>
+                
+
+                <span class="separator"></span>
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/archives/demos/">Archives</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.5/">Changelog</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-dukematch/">Documentation</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/port-+-grp/">Tutorials</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/pro-tips/in-game-tricks/warps/">Pro Tips</a>
+            
+                
+            
+
+            </div>
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>INSTALLATION</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/port-+-grp/">Port + GRP</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/custom-crosshair/">Custom Crosshair</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/widescreen-tiles/">Widescreen Tiles</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/user-maps-folder/">User Maps Folder</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/multi-rts/">Multi RTS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/demo-playback/">Demo Playback</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>HOW TO PLAY ONLINE</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/how-to-play-online/nukem-net/">Nukem Net</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/how-to-play-online/atomic-launcher/">Atomic Launcher</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/how-to-play-online/ipv6/">IPv6</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>MAPPING GUIDE</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/mapping-guide/getting-started/">Getting Started</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/mapping-guide/team-spawn-points/">Team Spawn Points</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/mapping-guide/spawn-order/">Spawn Order</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/mapping-guide/flags/">Flags</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/mapping-guide/gamemode-exclusive-items/">Gamemode Exclusive Items</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/mapping-guide/indestructable-mirrors/">Indestructable Mirrors</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content"><h1>Team Spawn Points</h1><hr>
+
+
+<span>To create maps using team spawn points, all you have to do is set the Hi-Tag of the APLAYER (picnum #1405) sprites to a team number.</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>SPRITE</span>
+                
+            </th>
+            <th>
+                <span>TEAM</span>
+                
+            </th>
+            <th>
+                <span>HI-TAG</span>
+                
+            </th>
+            <th>
+                <span>PALETTE</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-team-1.png">
+            </td>
+            <td>
+                <span>BLUE</span>
+                
+            </td>
+            <td>1</td>
+            <td>9</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-team-2.png">
+            </td>
+            <td>
+                <span>RED</span>
+                
+            </td>
+            <td>2</td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-team-3.png">
+            </td>
+            <td>
+                <span>GREEN</span>
+                
+            </td>
+            <td>3</td>
+            <td>11</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-team-4.png">
+            </td>
+            <td>
+                <span>BROWN</span>
+                
+            </td>
+            <td>4</td>
+            <td>15</td>
+        </tr>
+    </tbody>
+</table>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-spawn-points.png" alt="team spawn points" class="screenshot" style="border: none;">
+
+<span><strong>NOTE:</strong> On the screenshot above the APLAYER sprites had their paletes altered but this is not necessary. Only the HI-TAG ha to be changed.</span>
+
+
+<span>When playing on a team game mode, the player one spawn point (the "arrow" on the 2d map - set with pressing the scroll-lock key in mapster32) will not be used, unless there are no team spawns for a given team.</span>
+
+
+<span>In case the match is being played with the <pre>Netplay Options > NetFlags > [TEAMS] Mixed Team Spawn Points</pre> netflag, the game will treat the team spawn points as normal spawn points (i.e. the team spawn points will be assigned to the players regardless of the teams they're in).</span>
+
+
+<span>This useful so CTF made maps that have symmetrical bases (with corresponding team spawn points) can be normally played as TDM/TLMS maps, that is, to have the the players to be randomly spawned through all the map instead of spawning only on their corresponding base. It's recommended to keep this option off in case of CTF matches, because of the nature of the CTF mode which normally requires maps made of symmetrical bases. The same is true in case of TDM/TLMS on a FORTS style map.</span>
+
+
+<span>The following chart describes how proDuke assigns spawn points on the different game modes, considering how the NetFlag <pre>[TEAMS] Mixed Team Spawn Points</pre> can affect it:</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span></span>
+            </th>
+            <th>
+                <span>DM /&#8203; LMS /&#8203; TERM</span>
+            </th>
+            <th>
+                <span>TDM /&#8203; TLMS /&#8203; CTF</span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <span>Classic map<br/>
+                    <small>(spawn points: only DM)</small></span>
+                
+            </td>
+            <td><!-- classic map (only FFA) + FFA modes -->
+                <span>Normal FFA /&#8203; 1v1 match<br/>
+                    <br/>
+                    <small>Distributes players on the DM spawns</small><br/>
+                    <small style="color: skyblue;">("arrow" is used)</small>
+                    <hr>
+                    <strong style="color: var(--progold);">NETFLAG:</strong> no effect, since the map has no TEAM spawn points
+                </span>
+                
+            </td>
+            <td><!-- classic map (only FFA) + TEAM modes -->
+                <span>Normal TDM /&#8203; TLMS match<br/>
+                    <strong style="color: red;">(Unsupported for CTF -> Throws warning of incompatibility)</strong><br/>
+                    <br/>
+                    <small>Distributes players on the DM spawns</small><br/>
+                    <small style="color: skyblue;">("arrow" is used)</small>
+                    <hr>
+                    <strong style="color: var(--progold);">NETFLAG:</strong> no effect, since the map has no TEAM spawn points
+                </span>
+                
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <span>proDuke map<br/>
+                    <small>(spawn points: only TEAM)</small></span>
+                
+            </td>
+            <td><!-- produke map (only TEAM) + FFA modes -->
+                <span>Probably a CTF map, but compatible with TDM /&#8203; TLMS (and also FFA)<br/>
+                    <br/>
+                    <small>Distributes players on the TEAM spawns</small><br/>
+                    <small style="color: tomato;">("arrow" is NOT used - similar to how it works when the NETFLAG is ON and the map has TEAM spawns)</small>
+                    <hr>
+                    <strong style="color: var(--progold);">NETFLAG:</strong> no effect, since the game will have to use the TEAM spawns indiscriminately (exception - we have no alernative)
+                </span>
+                
+            </td>
+            <td><!-- produke map (only TEAM) + TEAM modes -->
+                <span>A CTF map (but compatible with TDM /&#8203; TLMS)<br/>
+                        Or a FORTS style map (TDM /&#8203; TLMS with base relevance)<br/>
+                    <br/>
+                    <small>Distributes players on the TEAM spawns</small><br/>
+                    <small style="color: tomato;">("arrow" is NOT used!)</small><br/>
+                    <small>Exception: if part of the players are on TEAMS without proper spawns (and the NETFLAG is off), then they'll spawn on the "arrow"</small><br/>
+                    <small style="color: red;">(Throws warning of incompatibility)</small>
+                    <hr>
+                    <strong style="color: var(--progold);">NETFLAG [OFF]:</strong> each team starts on their own base (ideal for CTF or TDM/&#8203;TLMS on a FORTS map)<br/>
+                    <strong style="color: var(--progold);">NETFLAG [ON]:</strong> assigns the TEAM spawns indiscriminatelly (ideal for normal TDM/&#8203;TLMS - so players can spawn anywhere on the map)
+                </span>
+                
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <span>proDuke map<br/>
+                    <small>(spawn points: DM + TEAM)</small><br/>
+                    <br/>
+                    <span style="color: seagreen;">The mapper deliberatelly chose to do it that way (unusual)</span>
+                </span>
+                
+                </span>
+            </td>
+
+            <td><!-- produke map (BOTH) + FFA modes -->
+                <span>Map made for proDuke, with multiple modes in mind (unusual)<br/>
+                    <br/>
+                    <small>Distributes the players on the DM spawns</small><br/>
+                    <small style="color: skyblue;">("arrow" is used)</small>
+                    <hr>
+                    <strong style="color: var(--progold);">NETFLAG:</strong> no effect, the map has DM spawns, which is what we need!
+                </span>
+                
+            </td>
+            <td><!-- produke map (BOTH) + TEAM modes -->
+                <span>Map made for proDuke, with multiple modes in mind (unusual)<br/>
+                    <br/>
+                    <small>Distributes players on the TEAM spawns</small><br/>
+                    <small style="color: tomato;">("arrow" is NOT used!)</small><br/>
+                    <small>Exception: if part of the players are on TEAMS without proper spawns (and the NETFLAG is off), then they'll spawn on the "arrow"</small><br/>
+                    <small style="color: red;">(Throws warning of incompatibility)</small>
+                    <hr>
+                    <strong style="color: var(--progold);">NETFLAG [OFF]:</strong> each team starts on their own base (ideal for CTF or TDM/&#8203;TLMS on a FORTS map)<br/>
+                    <strong style="color: var(--progold);">NETFLAG [ON]:</strong> assigns the TEAM spawns indiscriminatelly (ideal for normal TDM/&#8203;TLMS - so players can spawn anywhere on the map)
+                </span>
+                
+            </td>
+        </tr>
+    </tbody>
+</table></div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

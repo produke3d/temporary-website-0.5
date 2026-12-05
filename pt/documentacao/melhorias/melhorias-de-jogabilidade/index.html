@@ -1,0 +1,956 @@
+<html lang="pt">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/gameplay-improvements/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-jogabilidade/" />
+
+        <!-- metas -->
+        
+        <meta name="description" content="Port de Duke Nukem 3D baseado no xDuke 19.7.1. Você pode jogar com o proDuke no NukemNet.">
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt">Início</a>
+
+                <span class="separator"></span>
+
+                
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/demos/">Acervos</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.5/">Atualizações</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/">Documentação</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/port-+-grp/">Tutoriais</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/segredos-dukais/truques-do-jogo/warps/">Segredos Dukais</a>
+            
+
+            </div>
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>NOVOS MODOS DE JOGO</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/">Team DukeMatch (TDM)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/capture-a-bandeira/">Capture A Bandeira (CTF)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/1-flag-ctf/">1-Flag CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/atk-def-ctf/">ATK/DEF CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/survival/">Survival</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/last-man-standing/">Last Man Standing (LMS)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-lms/">Team LMS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/terminator/">Terminator</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>MELHORIAS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/">Modo Espectador</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-jogabilidade/">Melhorias de Jogabilidade</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-modos-de-time/">Melhorias de Modos de Time</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-do-hud/">Melhorias do HUD</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-qualidade-de-vida/">Melhorias de Qualidade de Vida</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-em-demos/">Melhorias em Demos</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-da-engine/">Melhorias da Engine</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-seguranca/">Melhorias de Segurança</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>MODIFICADORES DO JOGO</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/">NetFlags</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/rebalanceamento-do-arsenal/">Rebalanceamento do Arsenal</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/recursos-legados-restaurados/">Recursos Legados Restaurados</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>CORREÇÕES DE BUGS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/correcoes-de-bugs/correcoes-de-bugs-originais-de-dos/">Correções de Bugs Originais de DOS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/correcoes-de-bugs/correcoes-de-bugs-do-xduke/">Correções de Bugs do xDuke</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>PARA DESENVOLVEDORES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/para-desenvolvedores/argumentos-de-linha-de-comando/">Argumentos de Linha de Comando</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/para-desenvolvedores/construtor-de-argumentos/">Construtor de Argumentos</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content">
+<h1>Melhorias de Jogabilidade</h1><hr>
+
+
+<div>Existem vários recursos opcionais para fazer os jogos em geral ficarem mais fluidos.</div>
+
+                            <section id="cores-dos-jogadores">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Cores dos Jogadores <a href="#cores-dos-jogadores">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Você pode escolher a sua cor em modos não baseados em times no menu <pre>Options > Player Setup > Color</pre>. Você também pode setar sua cor pelo commando de console <pre>COLOR</pre> (e.g. digitar <pre>COLOR 1</pre> ou <pre>COLOR BLUE</pre> setará sua cor para AZUL). Note que NÃO é possível trocar a cor para a partida atual, a mudança de cor só ocorrerá ao iniciar uma nova partida, e isso só terá efeitos caso a sessão não esteja usando a opção <a href="https://produke3d.github.io/temporary-website-0.5/pt/recursos/melhorias/melhorias-de-seguranca/#travar-jogadores">Travar Jogadores</a>.</span>
+
+
+<span>Se você não liga para cores customizadas, você pode deixar a sua própria cor setada em <pre>Auto</pre> e o jogo irá lhe dar a cor padrão automatica sequencial, como no jogo original.</span>
+
+
+<span>Ou, se a customização de cores lhe desagrada, você pode forçar o jogo a exibir os outros jogadores com as cores automáticas padrões sequencias mundando <pre>OPTIONS > GAME OPTIONS > PLAYER COLORS</pre> para <pre>CLASSIC</pre>. As opções disponíveis são:</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>MODO</span>
+            </th>
+            <th>
+                
+                <span>DESCRIÇÃO</span>  
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>CLASSIC</td>
+            <td>
+                
+                <span>Força as cores padrões sequencias para todos. Esta é a opção para os jogadores que não gostam de cores customizadas.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>FORCE UNIQUE</td>
+            <td>
+                
+                <span>Jogadores que optaram por utilizar cores customizadas terão prioridade nos slots de cores. Em caso de duplicação, o jogador com o menor ID terá preferência. O resto dos jogadores (quem não escolher uma cor + quem escolheu duplicata e possui ID maior) receberá as cores restantes, em ordem sequencial.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>UNRESTRICTED</td>
+            <td>
+                
+                <span>Como a anterior, mas cores duplicadas são permitidas. Jogadores que deixarem sua cor setada como AUTO ainda receberão cores não utilizadas.</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+
+<span>Cores disponíveis:</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>SPRITE</span>
+            </th>
+            <th>
+                
+                <span>COR</span>
+            </th>
+            <th>
+                
+                <span>PALETA</span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-team-1.png">
+            </td>
+            <td>
+                
+                <span>AZUL</span>
+            </td>
+            <td>9</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-team-2.png">
+            </td>
+            <td>
+                
+                <span>VERMELHO</span>
+            </td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-team-3.png">
+            </td>
+            <td>
+                
+                <span>VERDE</span>
+            </td>
+            <td>11</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-team-0.png">
+            </td>
+            <td>
+                
+                <span>CINZA</span>
+            </td>
+            <td>12</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-color-13.png">
+            </td>
+            <td>
+                
+                <span>CINZA ESCURO</span>
+            </td>
+            <td>13</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-color-14.png">
+            </td>
+            <td>
+                
+                <span>VERDE ESCURO</span>
+            </td>
+            <td>14</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-team-4.png">
+            </td>
+            <td>
+                
+                <span>MARROM</span>
+            </td>
+            <td>15</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-color-16.png">
+            </td>
+            <td>
+                
+                <span>AZUL ESCURO</span>
+            </td>
+            <td>16</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-color-21.png">
+            </td>
+            <td>
+                
+                <span>VERMELHO CLARO</span>
+            </td>
+            <td>21</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-color-33.png">
+            </td>
+            <td>
+                
+                <span>MARROM ESCURO</span>
+            </td>
+            <td>33</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-color-34.png">
+            </td>
+            <td>
+                
+                <span>CIMENTO</span>
+            </td>
+            <td>34</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-color-35.png">
+            </td>
+            <td>
+                
+                <span>PRETO</span>
+            </td>
+            <td>35</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-color-36.png">
+            </td>
+            <td>
+                
+                <span>BRANCO</span>
+            </td>
+            <td>36</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-color-37.png">
+            </td>
+            <td>
+                
+                <span>LARANJA</span>
+            </td>
+            <td>37</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-color-23.png">
+            </td>
+            <td>
+                
+                <span>AMARELO</span>
+            </td>
+            <td>23</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-color-38.png">
+            </td>
+            <td>
+                
+                <span>ROXO</span>
+            </td>
+            <td>38</td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="icone-de-mensagem-e-menu">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Ícone de Mensagem e Menu <a href="#icone-de-mensagem-e-menu">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Um ícone giratório será exibido acima da sprite de um jogador se ele estiver digitando uma mensagem ou com o menu aberto.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/typing-menu-icon.png" alt="typing-and-menu-icon" class="screenshot">
+
+
+<span>A velocidade da animação indica se o jogador está digitando ou no menu:</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>SPRITE</th>
+            <th>
+                
+                <span>VELOCIDADE</span>
+            </th>
+            <th>
+                
+                <span>DESCRIÇÃO</span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/typing.gif" alt="typing">
+            </td>
+            <td>
+                
+                <span>Rápido</span>
+            </td>
+            <td>
+                
+                <span>Jogador está digitando</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/menu.gif" alt="MENU">
+            </td>
+            <td>
+                
+                <span>Lento</span>
+            </td>
+            <td>
+                
+                <span>Jogador está no menu</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="novos-modos-de-spycam">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Novos Modos de Spycam <a href="#novos-modos-de-spycam">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Você pode configurar a tecla do spycam entre os modos "classic"(classico), "toggle"(alternado) e "held"(segurado) no menu <pre>Options > Game Options > Spycam Mode</pre>.</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>MODO</span>                
+            </th>
+            <th>
+                
+                <span>ORDEM</span>  
+            </th>
+            <th>
+                
+                <span>DESCRIÇÃO</span>  
+            </th>                                
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>CLASSIC</td>
+            <td>
+                
+                <span>Sequencial</span>
+            </td>
+            <td>
+                
+                <span>Modo original, pressionar a tecla vai mostrar a tela de cada um dos aliados, até que você volte para a sua visão novamente.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>TOGGLE</td>
+            <td>
+                
+                <span>Intercalado</span>
+            </td>
+            <td>
+                
+                <span>Neste modo, ao pressionar a tecla, você verá a visão de um aliado, e, quando apertar de novo, verá de volta a sua propria visão. Ao pressionar o botão <strong style="color: var(--progold);">novamente</strong>, você verá a visão do próximo aliado e assim por diante.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>HELD</td>
+            <td>
+                
+                <span>Intercalado</span>
+            </td>
+            <td>
+                
+                <span>Neste modo, ao segurar a tecla, você verá a visão de um aliado, e quando soltar, verá de volta a sua propria visão. Ao segurar o botão <strong style="color: var(--progold);">novamente</strong>, você verá a visão do próximo aliado, e assim por diante.</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="novos-modos-de-automap">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Novos Modos de Automap <a href="#novos-modos-de-automap">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Você pode configurar a tecla do automap entre os modos "segurar" e "alternar" no menu <pre>Options > Game Options > Automap Mode</pre>.</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>MODO</span>                
+            </th>
+            <th>
+                
+                <span>DESCRIÇÃO</span>  
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>TOGGLE</td>
+            <td>
+                
+                <span>Igual ao jogo original, você precisa apertar a tecla multiplas vezes para alternar entre as visualizações do automap.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>HELD/&#8203;WIRE</td>
+            <td>
+                
+                <span>Neste modo, ao segurar a tecla, o mapa é exibido (apenas as linhas), e ao soltar, o mapa é ocultado.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>HELD/&#8203;TEX</td>
+            <td>
+                
+                <span>Neste modo, ao segurar a tecla, o mapa é exibido (com texturas), e ao soltar, o mapa é ocultado.</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="nomes-dos-alvos">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Nomes dos Alvos <a href="#nomes-dos-alvos">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Você pode ver o nome de um jogador quando mirar nele. Você pode desabilitar esse recurso para todos na partida pelo menu <pre>Netplay Options > NetFlags > No Target Names</pre>. Ou desabilitar somente para você mesmo pelo menu <pre>Options > Game Options > Target Names</pre>.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/target-names.png" alt="target names" class="screenshot">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="mapa-revelado">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Mapa Revelado <a href="#mapa-revelado">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>É possivel fazer o jogo iniciar com o mapa já todo revelado habilitando a netflag <pre>Netplay Options > NetFlags > Revealed Automap</pre>.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="sempre-derrubar-a-arma">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Sempre Derrubar a Arma <a href="#sempre-derrubar-a-arma">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Você pode fazer os jogadores sempre derrubarem a arma quando morrerem habilitando a netflag <pre>Netplay Options > NetFlags > Weapon Always Drops On Kill</pre>.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="desabilitar-a-saida-do-mapa">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Desabilitar a Saída do Mapa <a href="#desabilitar-a-saida-do-mapa">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Você pode desabilitar a saída do mapa habilitando a netflag <pre>Netplay Options > NetFlags > No Map Exit</pre>.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="forcar-renascimento">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Forçar Renascimento <a href="#forcar-renascimento">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Você pode forçar os jogadores a renascerem habilitando a netflag <pre>Netplay Options > NetFlags > Force Respawn</pre>.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="renascer-mais-distante">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Renascer Mais Distante <a href="#renascer-mais-distante">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Você pode fazer o jogo escolher o ponto de renascimento mais distante da posição de onde o jogador morreu habilitando a netflag <pre>Netplay Options > NetFlags > Farthest Respawn</pre>.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="numeros-de-dano">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Números de Dano <a href="#numeros-de-dano">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Você pode habilitar os números de dano no menu <pre>Netplay Options > NetFlags > Damage Numbers</pre>.</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/damage-numbers.gif" alt="damage-numbers">
+
+
+<span>Você pode configurar a fonte e como o dano é calculado no menu <pre>Options > Game Options > Damage Numbers</pre>.</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>MODO</span>
+            </th>
+            <th>
+                
+                <span>FONTE</span>
+            </th>
+            <th>
+                
+                <span>COR</span>
+            </th>
+            <th>
+                
+                <span>DESCRIÇÃO</span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>OFF</td>
+            <td>---</td>
+            <td>---</td>
+            <td>
+                
+                <span>Esconde os números de dano mesmo que a netflag esteja habilitada.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>MODE 1</td>
+            <td>MiniFont</td>
+            <td>
+                
+                <span>Por tipo</span>
+            </td>
+            <td>
+                
+                <span>Dano real infringido (sem overkill).</span>
+            </td>
+        </tr>
+        <tr>
+            <td>MODE 2</td>
+            <td>MiniFont</td>
+            <td>
+                
+                <span>Por quem atirou</span>
+            </td>
+            <td>
+                
+                <span>Dano real infringido (sem overkill).</span>
+            </td>
+        </tr>
+                <tr>
+            <td>MODE 3</td>
+            <td>MiniFont</td>
+            <td>
+                
+                <span>Por tipo</span>
+            </td>
+            <td>
+                
+                <span>Dano cru potencial (com overkill).</span>
+            </td>
+        </tr>
+        <tr>
+            <td>MODE 4</td>
+            <td>MiniFont</td>
+            <td>
+                
+                <span>Por quem atirou</span>
+            </td>
+            <td>
+                
+                <span>Dano cru potencial (com overkill).</span>
+            </td>
+        </tr>
+        <tr>
+            <td>MODE 5</td>
+            <td>GameFont</td>
+            <td>
+                
+                <span>Por tipo</span>
+            </td>
+            <td>
+                
+                <span>Dano real infringido (sem overkill).</span>
+            </td>
+        </tr>
+        <tr>
+            <td>MODE 6</td>
+            <td>GameFont</td>
+            <td>
+                
+                <span>Por quem atirou</span>
+            </td>
+            <td>
+                
+                <span>Dano real infringido (sem overkill).</span>
+            </td>
+        </tr>
+                <tr>
+            <td>MODE 7</td>
+            <td>GameFont</td>
+            <td>
+                
+                <span>Por tipo</span>
+            </td>
+            <td>
+                
+                <span>Dano cru potencial (com overkill).</span>
+            </td>
+        </tr>
+        <tr>
+            <td>MODE 8</td>
+            <td>GameFont</td>
+            <td>
+                
+                <span>Por quem atirou</span>
+            </td>
+            <td>
+                
+                <span>Dano cru potencial (com overkill).</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="contagem-na-tela-de-pontuacao">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Contagem na Tela de Pontuação <a href="#contagem-na-tela-de-pontuacao">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>A tela de pontuaçao no fim de partida agora possui uma contagem regressiva de 5 segundos, para que jogadores AFK náo impeçam a próxima partida de iniciar.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="mostrar-quem-iniciou-a-partida">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Mostrar Quem Iniciou a Partida <a href="#mostrar-quem-iniciou-a-partida">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>A tela de transição antes de um novo jogo (que tem escrito "ENTERING... (nome do mapa)") agora mostra o nome do player que iniciou a nova partida, se em multiplayer.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="multi-rts">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Multi RTS <a href="#multi-rts">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Suporte para Multiplos RTS carregados. Cada jogador poderá ter selecionado um arquivo RTS distinto e na hora de tocar os sons de um RTS o jogo o carregará sob demanda. O resultado final é que todos serão capazes de escutar os sons do seu RTS, mesmo que os outros estejam com outra RTS selecionada! Sim, isso significa que será possível, por exemplo, ter um som do DUKE.RTS tocando ao mesmo tempo em que um som do SW.RTS também esteja! Porém, obviamente é necessário que todos compartilhem os mesmos arquivos RTS em suas pastas /rts. Você poderá selecionar sua RTS pelo menu <pre>OPTIONS > PLAYER OPTIONS > REMOTE RIDICULE</pre>. A tecla F8 servirá de atalho para isso. Ou, você também poderá utilizar o comando "RTS" no console. Certifique-se de habilitar os sons RTS trocando a opção em <pre>OPTIONS > SOUND SETUP > VOICE QUOTES</pre> para FULL.</span>
+
+
+<span>Ao segurar a tecla ALT os nomes dos sons do RTS selecionado serão exibidos. Isso pode ser desabilitado pelo menu <pre>OPTIONS > HUD/MENU SETUP > RTS SOUND NAMES</pre>.</span>
+
+
+<span>Confira o <a href="https://produke3d.github.io/temporary-website-0.5/en/instalacao/rts">guia de configuração</a>.</span>
+                                </div>
+                            </section>    
+                        </div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

@@ -1,0 +1,609 @@
+<html lang="en">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/original-dos-bug-fixes/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/correcoes-de-bugs/correcoes-de-bugs-originais-de-dos/" />
+
+        <!-- metas -->
+        <meta name="description" content="Duke Nukem 3D port based on xDuke 19.7.1. You can play with proDuke on NukemNet.">
+        
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                <a href="https://produke3d.github.io/temporary-website-0.5/en">Home</a>
+                
+
+                <span class="separator"></span>
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/archives/demos/">Archives</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.5/">Changelog</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-dukematch/">Documentation</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/port-+-grp/">Tutorials</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/pro-tips/in-game-tricks/warps/">Pro Tips</a>
+            
+                
+            
+
+            </div>
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>NEW GAME MODES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-dukematch/">Team DukeMatch (TDM)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/catch-the-flag/">Catch The Flag (CTF)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/1-flag-ctf/">1-Flag CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/atk-def-ctf/">ATK/DEF CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/survival/">Survival</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/last-man-standing/">Last Man Standing (LMS)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-lms/">Team LMS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/terminator/">Terminator</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>IMPROVEMENTS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/">Spectator Mode</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/gameplay-improvements/">Gameplay Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/teamplay-improvements/">Teamplay Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/hud-improvements/">HUD Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/quality-of-life-improvements/">Quality of Life Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/demo-improvements/">Demo Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/engine-improvements/">Engine Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/security-improvements/">Security Improvements</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>GAME MODIFIERS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/netflags/">NetFlags</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/arsenal-rebalance/">Arsenal Rebalance</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/restored-legacy-features/">Restored Legacy Features</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>BUG FIXES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/original-dos-bug-fixes/">Original DOS Bug Fixes</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/xduke-bug-fixes/">xDuke Bug Fixes</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>FOR DEVELOPERS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/command-line-arguments/">Command Line Arguments</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/args-builder/">Args Builder</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content"><h1>Original DOS Bug Fixes</h1><hr>
+
+
+<div>Known bugs fixes from the original game (DOS).</div>
+
+
+                            <section id="shrinker-hit-detection-fix">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Shrinker Hit Detection Fix <a href="#shrinker-hit-detection-fix">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Now if a Shrinker projectile hits a shrinkable actor, that actor will always get shrunk. On the original game that could fail since the shrinking is triggered by a very small radius area of effect that is spawned when the projectile hits something, and sometimes even the actor that was successfully hit by it could be outside of its radius. This can be disabled (to match DOS behavior) at the menu <pre>Netplay Options > NetFlags > [DOS] Bad Shrinker Hit Detection</pre>.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="expander-frag-fix">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Expander Frag Fix <a href="#expander-frag-fix">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Now if you kill a player using the expander and the explosion kills another player, the score goes to the player who shot the expander, not the player who exploded. This can be disabled (to match DOS behavior) at the menu <pre>Netplay Options > NetFlags > [DOS] Bad Expander Radius Owner</pre>.</span>
+            
+                                </div>
+                            </section>    
+                        
+
+                            <section id="weapon-switch-fix">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Weapon Switch Fix <a href="#weapon-switch-fix">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Fixed bugs related to switching to alt weapons:
+    <ul>
+        <li>(a) When performing an firing animation cancel, switching from a weapon back to slot 7 (shrinker/expander) will no longer always switch to the shrinker. Now it may also switch to the expander, if that was the last weapon used of its slot;</li>
+        <li>(b) When running out of ammo, when going for the automatic weapon switch the game will priorize the alt-weapon if that was the lastly used weapon of its slot;</li>
+    </ul>
+    It was also fixed:
+    <ul>
+        <li>(c) Invonluntary weapon switches due to having another weapon key being pressed during the end of the firing animation, like it was in DOS (e.g fire with the Shotgun, wait for the middle of the firing animation (doing it sooner will result in a fire animation cancel for a fast weapon switch, and that won't trigger the bug), then press the RPG key and keep it held until the firing animation ends. Now, fire again with the Shotgun: after firing, the game will perform an involuntary fast switch into the RPG - what happens is that, due to a bug, thee game kept the RPG key stored, and will use it for the animation cancel, since that's not cleared);</li>
+        <li>(d) Buggy empty auto switch when performing the previous bug (c) if the stored weapon is also the current weapon and that weapon has only 1 ammo left, like it was in DOS (e.g. first, get an RPG and spend its ammo until it has only 1 shot left. Now, fire with a Shotgun and "store" the RPG wepaon switch "stored" (like explained on the case (c)), but do not fire with the Shotgun again, instead, press the RPG key yourself to switch weapons and only press the fire key - the game will fire the last RPG rocket and will try to do the same invonluntary switch as the previous bug, but that will fail since the weapon it's trying to switch to has no ammo - leaving the game without knowing what to do, resulting in the player getting stuck with the RPG and unable to fire);</li>
+        <li>(e) Buggy empty auto switch after stomping a shrunk player (e.g. if shooting twice from point-blank (without releasing fire) with a Shrinker with exactly 2 ammo, after the stomp the player will be stuck with a non-flashing Shrinker and will be unable to fire).</li>
+        <li>(f) Next/Prev weapon commands now work properly while holding the pipebomb remote.</li>
+        <li>(g) Canceling fire into Next Weapon no longer always attempts to switch to the Expander, and Prev Weapon no longer does nothing.</li>
+        <li>(h) If the player has no ammo for any weapon, Next Weapon now correctly does nothing.</li>
+    </ul>    
+    These can be disabled (to match DOS behavior) at the menu <pre>Netplay Options > NetFlags > [DOS] Weapon Switching Bugs</pre>.
+</span>
+
+
+</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="invalid-shrink-states-fix">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Invalid Shrink States Fix <a href="#invalid-shrink-states-fix">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Fixed a bug where the player would respawn shrunk in some situations. Also fixed another bug where the player could get shrinked again right after growing back. This can be disabled to match the original DOS behavior at the menu <pre>Netplay Options > NetFlags > [DOS] Invalid Shrink States</pre>.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="drowning-respawn-fix">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Drowning Respawn Fix <a href="#drowning-respawn-fix">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>A player will no longer respawn already drowning if player was drowning when he last died. This can be disabled to match the original DOS behavior at the menu <pre>Netplay Options > NetFlags > [DOS] Can Respawn Drowning</pre>.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="crane-grab-fix">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Crane Grab Fix <a href="#crane-grab-fix">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Fixed a bug where the crane would pick the closest player when the grabbed player dies. This can be disabled to match the original DOS behavior at the menu <pre>Netplay Options > NetFlags > [DOS] Dead player swaping bugs</pre>.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="greenslime-fix">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Greenslime Fix <a href="#greenslime-fix">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Fixed a bug that happened after a Player is eaten up by a Greenslime, the slime would instantly warp to the nearest player and would immediately start eating him up. This can be disabled to match the original DOS behavior at the menu <pre>Netplay Options > NetFlags > [DOS] Dead player swaping bugs</pre>.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="tripbomb-on-slopes-fix">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Tripbomb on Slopes Fix <a href="#tripbomb-on-slopes-fix">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Tripbombs will no longer be invisible if placed on certain sloped sectors. This can be enabled at the menu <pre>Netplay Options > NetFlags > Fix Tripbombs On Slopes</pre>.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="friendly-fire-fix">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Friendly Fire Fix <a href="#friendly-fire-fix">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Now you will be able to kill yourself even if friendly fire is disabled (both in coop and team based modes). This can be disabled (to match DOS behavior) at the menu <pre>Netplay Options > NetFlags > [DOS] No Suicide If FFire Is Off</pre>.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="coop-map-start-fixes">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>COOP Map Start Fixes <a href="#coop-map-start-fixes">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Fixed bugs related to map start on COOP matches:
+    <ul>
+        <li>(a) Everyone would start the next map with P1's health points;</li>
+        <li>(b) When passing to the next map while holding a weapon with no ammo, the player start holding that weapon and the game will NOT switch automatically to another weapon with ammo;</li>
+    </ul>
+    These can be restored to match the original DOS behavior at the menu <pre>Netplay Options > NetFlags > [DOS] ORIGINAL MAP START BEHAVIORS</pre>.
+</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="too-many-spawn-points-fix">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Too Many Spawn Points Fix <a href="#too-many-spawn-points-fix">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>The game will start normally even if the map has more than 8 spawn points.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="insuficient-spawn-points-fix">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Insuficient Spawn Points Fix <a href="#insuficient-spawn-points-fix">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>If there are not enough spawn points in a map for all players, the game will reuse the current available spawn points, including the player one spawn point (the arrow).</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="first-spawn-on-wrong-sector-fix">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>First Spawn on Wrong Sector Fix <a href="#first-spawn-on-wrong-sector-fix">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Fixed a bug that happenned on the first spawning if the spawn point's X/Y position is shared between 2 sectors (i.e. SOS), then the player may spawn on the wrong sector instead of spawning on the sector the APLAYER sprite is placed (e.g. E2L11 - Lunatic Fringe(P3, P4, P5, P6), E4L9 - Derelitic(P5, P6), h-32.map(P3)). This behavior can be restored to match the original DOS behavior at the menu <pre>Netplay Options > NetFlags > [DOS] ORIGINAL MAP START BEHAVIORS</pre>.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="wrong-global-palette-fix">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Wrong Global Palette Fix <a href="#wrong-global-palette-fix">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Fixed a bug where the game would default to P1's global palette (e.g. underwater palette) when performing screen flashes (e.g. when picking up an item) when displaying other player's screen when watching demos OR when peeking and ally's screen.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="steroids-trail-fixes">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Steroids Trail Fixes <a href="#steroids-trail-fixes">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Fixed various visual bugs regarding the display of steroids trail.</span>
+
+
+<span>1. Trail sprites won't change to current player sprite anymore.</span>
+
+
+<span>2. Trail sprite flip will be correctly flipped when player is facing the right direction.</span>
+
+
+<span>3. Trail shade will not change to the current player shade anymore.</span>
+
+
+<span>4. Trail palette will not ignore sector palette anymore.</span>
+
+
+<span>5. Trail sprites will not get mirrored outside of mirrors when near a sector that contains a mirror.</span>
+
+
+<span>6. Trail sprites will be displayed correctly inside of mirrors.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="crosshair-visibility-fix">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Crosshair Visibility Fix <a href="#crosshair-visibility-fix">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Now the check to not display the crosshair on screen due to watching a camera will check if the proper player is on the camera or not, instead of seeing for the local player (relevant when using the Spy Cam function).</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="quote-and-chat-clearing-fix">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Quote And Chat Clearing Fix <a href="#quote-and-chat-clearing-fix">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Quotes/chat are now cleared when starting a new match/dmo playback.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="rts-playback-underwater-fix">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>RTS Playback Underwater Fix <a href="#rts-playback-underwater-fix">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>The RTS sound playback will not be stopped anymore when going/leaving an underwater sector as well as when pausing the game.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="autoaimed-rpg-fix">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Autoaimed RPG Fix <a href="#autoaimed-rpg-fix">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Auto aimed RPGs will not detonate when inside the 256 units radius of the X/Y coordinates (Z axis was ignored) of its auto aim target. This behavior would result on the RPGs detonating without touching anything, and to make things worse, the RPG projectiles splash damage would still originate at the targeted actors coordinates!</span>
+
+
+<span>As seen in the following video:</span>
+
+
+<iframe width="800" height="600" src="https://www.youtube.com/embed/EckqF0g9xXo"></iframe>
+
+<span>Now, this early detonation check was totally removed.</span>
+
+
+<span>This fix can be disabled via the netflag <pre>Netplay Options > NetFlags > [DOS] BAD HIT DETECTION ON AUTO AIMED RPGS</pre>.</span>
+
+
+<span>If the fix is disabled and a bugged kill happens, a new obituary icon will be displayed:</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>SPRITE</th>
+            <th>
+                <span>DESCRIPTION</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/bugged-rpg-kill.png">
+            </td>
+            <td>
+                <span>Bugged RPG Kill</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/bugged-dev-kill.png">
+            </td>
+            <td>
+                <span>Bugged DEV Kill</span>
+                
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="monster-killer-fix">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Monster Killer Fix <a href="#monster-killer-fix">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>On the original game, when a monster dies, the kill goes to the nearest player instead of going to the player who did the killing shot (the only exception was the RECON, which was buggy as well but in a different way: the local player always got the kill - which in a demo playback would default to player 1). Now, the kill goes to the player who effectively hit the monster last.</span>
+
+                                </div>
+                            </section>    
+                        </div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

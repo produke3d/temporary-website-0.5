@@ -1,0 +1,359 @@
+<html lang="pt">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/mapping-guide/spawn-order/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/criando-mapas/ordem-de-nascimento/" />
+
+        <!-- metas -->
+        
+        <meta name="description" content="Port de Duke Nukem 3D baseado no xDuke 19.7.1. Você pode jogar com o proDuke no NukemNet.">
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt">Início</a>
+
+                <span class="separator"></span>
+
+                
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/demos/">Acervos</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.5/">Atualizações</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/">Documentação</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/port-+-grp/">Tutoriais</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/segredos-dukais/truques-do-jogo/warps/">Segredos Dukais</a>
+            
+
+            </div>
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>INSTALAÇÃO</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/port-+-grp/">Port + GRP</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/mira-customizada/">Mira Customizada</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/tiles-widescreen/">Tiles Widescreen</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/pasta-de-mapas/">Pasta de Mapas</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/multiplos-rts/">Multiplos RTS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/reproducao-de-demos/">Reprodução de Demos</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>JOGANDO ONLINE</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/jogando-online/nukem-net/">Nukem Net</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/jogando-online/atomic-launcher/">Atomic Launcher</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/jogando-online/ipv6/">IPv6</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>CRIANDO MAPAS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/criando-mapas/comecando/">Começando</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/criando-mapas/pontos-de-nascimento-de-time/">Pontos de Nascimento de Time</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/criando-mapas/ordem-de-nascimento/">Ordem de Nascimento</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/criando-mapas/bandeiras/">Bandeiras</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/criando-mapas/items-exclusivos-por-modo-de-jogo/">Items Exclusivos por Modo de Jogo</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/criando-mapas/espelhos-indestrutiveis/">Espelhos Indestrutíveis</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content">
+<h1>Ordem de Nascimento</h1><hr>
+
+
+<span>No Duke3D, os locais de renascimentos são aleatórios (exceto em COOP), mas os primeiros nascimentos não são! Eles seguem uma ordem específica, e essa ordem é parte integral do balanceamento do mapa. Pense a respeito do mapa mais famoso em partidas 1v1 de todos os tempos: Hollywood Holocaust - seu balanceamento não seria o mesmo se o P2 nascesse em outro lugar que não fosse o banheiro... Devido a isso, o P2 acaba tendo vantagem de Medkit e de Steroids, pois o P1 precisa gastar seu Steroids para garantir o Jetpack, já o P2 pode pegar o seu próprio sem gastar seu Steroids.</span>
+
+
+<span>Como você provavelmente já deve saber, o ponto de nascimento do P1 será na "flecha", já os dos demais serão nas sprites APLAYER (DM -> lotag = 0, COOP -> lotag = 1)... Mas como a ordem de nascimento é definida pelo jogo? Bom, quanto mais alto for o ID da sprite APLAYER, então antes ela será escolhida pelo jogo. Isso quer dizer que, a ultima sprite APLAYER colocada no mapa será a primeira a ser usada. Logo, caso você queira ser capaz de escolher especificamente qual será a ordem de primeiro nascimento, você terá que colocar todas as sprites APLAYER em ordem reversa, ou então você terá depois que ficar trocando elas de posição uma a uma.</span>
+
+
+<span>Agora, deve ser óbvio que ao fazer mapas de CTF ou no estilo FORTS cada time terá sua própria base, e, assumindo que as bases sejam iguais, a ordem de nascimento também deve ser igual. Isso significa que não é suficiente que as sprites APLAYER estejam em posições simétricas, ambos os lados do mapa devem ter ordens de nascimento iguais para que o primeiro nascimento siga a mesma ordem. Não apenas isso, mas caso a Netflag <pre>[TEAMS] Mixed Team Spawn Points</pre> esteja sendo usada, então a ordem dos pontos de nascimento devem estar intercaladas (e.g. P1 Azul, P1 Vermelho, P2 Azul, P2 Vermelho, etc), caso contrário alguma base poderá ter mais players de início que a outra. Fazer esses ajustamentos manualmente seria bastante irritante e consumiria batante tempo, então, para ajudar com essa tarefa, nós implementamos algumas rotinas no script <pre>produke.m32</pre> para ajudar com o processo de ordenação das sprites APLAYER.</span>
+
+
+<span>Assumindo que você seguiu todos os passos da seção <a href="https://produke3d.github.io/temporary-website-0.5/pt/criando-mapas/comecando/">Começando</a>, o script <pre>produke.m32</pre> já estará sendo inicializado automaticamente. Então, para usar as rotinas de automatização nele presentes, tudo que você precisa fazer é abrir o console do Mapster32 (normalmente pela tecla ') e então digitar o comando <pre>do NOME_ROTINA</pre>. A seguir está a lista com todas as rotinas disponíveis:</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>Nome da rotina</span>
+            </th>
+            <th>
+                
+                <span>Descrição</span>
+            </th>
+        </tr>
+    </thead>
+	<tbody>
+        <tr>
+            <td>
+            	<span>po_get</span>
+            </td>
+            <td>
+            	
+                <span>Coloca no <pre>extra</pre> de toda sprite APLAYER sua ordem atual (começando em 1).</br>
+                	Corretamente separa as sprites APLAYER em grupos distintos (COOP /&#8203; DM /&#8203; Time Azul /&#8203; Time Vermelho /&#8203; Time Verde /&#8203; Time Marrom).
+                </span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            	<span>po_set</span>
+            </td>
+            <td>
+            	
+                <span>Reordenada as sprites APLAYER com base no seu <pre>extra</pre> (primeiro chame po_get para preenchê-los para você, faça suas modificações, e então rode po_set).</br>
+                	Ao reordenar os pontos de nascimento de TIME, eles serão corretamente intercalados pelos times, para que caso esteja jogando com <pre>[TEAMS] Mixed Team Spawn Points</pre>, o nascimento inicial ainda esteja simétrico.
+                </span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            	<span>po_clear</span>
+            </td>
+            <td>
+            	
+                <span>Apaga o <pre>extra</pre> das sprites APLAYER. Não é extremamente necessário, mas recomendado de fazer antes de lançar o mapa publicamente.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            	<span>cam_get</span>
+            </td>
+            <td>
+            	
+                <span>Similar ao po_get, mas para as sprites CAMERA1, já que elas seguem a mesma lógica (i.e. seguem ordem de ID).</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            	<span>cam_set</span>
+            </td>
+            <td>
+            	
+                <span>Similar ao po_set, mas para as sprites CAMERA1.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            	<span>cam_clear</span>
+            </td>
+            <td>
+            	
+                <span>Similar ao po_clear, mas para as sprites CAMERA1.</span>
+            </td>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            	<span>ang_fix</span>
+            </td>
+            <td>
+            	
+                <span>Ajusta o ângulo de sprites de efeito quando o ângulo possui significado, para que ao fazer uma inversão X+Y do mapa, os efeitos terão seus comportamentos preservados.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            	<span>bump_tags</span>
+            </td>
+            <td>
+            	
+                <span>Incrementa todas as tags de interligação não-zeradas em 5000.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+            	<span>actor_fix</span>
+            </td>
+            <td>
+            	
+                <span>Seta o tamanho e o cstat das sprites actors para como elas são durante o jogo.</span>
+            </td>
+        </tr>
+   	</tbody>
+</table>
+
+
+<span>Não é o objetivo agora adentrar em todas as rotinas acima. Analisaremos apenas <pre>po_get</pre> e <pre>po_set</pre> por enquanto. Então, como explicado acima, <pre>po_get</pre> setará o extra de toda sprite APLAYER para sua ordem atual. Se você rodar <pre>po_get</pre> (abrindo o console e digitando <pre>do po_get</pre>) no E1L1.map por exemplo, ele setará o extra da sprite APLAYER do banheiro para 1 (pois é usado como ponto inicial do P2), setará o extra da que está no exit para 2 (pois é o ponto inicial do P3), e por assim em diante. A ideia é você ter preenchido o extra de toda sprite APLAYER para o valor que você escolher (primeiro chamando <pre>po_get</pre> e então editando as individualmente quando necessário pelo atalho <pre>ALT + M</pre>), e então chamar <pre>po_set</pre> para reordenar elas com base nos valores que você escolheu.</span></div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

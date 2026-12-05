@@ -1,0 +1,468 @@
+<html lang="en">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.4/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.4/" />
+
+        <!-- metas -->
+        <meta name="description" content="Duke Nukem 3D port based on xDuke 19.7.1. You can play with proDuke on NukemNet.">
+        
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                <a href="https://produke3d.github.io/temporary-website-0.5/en">Home</a>
+                
+
+                <span class="separator"></span>
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/archives/demos/">Archives</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.5/">Changelog</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-dukematch/">Documentation</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/port-+-grp/">Tutorials</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/pro-tips/in-game-tricks/warps/">Pro Tips</a>
+            
+                
+            
+
+            </div>
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>CHANGELOG</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.5/">Alpha 0.5</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.4/">Alpha 0.4</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.3.1/">Alpha 0.3.1</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.3/">Alpha 0.3</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.2/">Alpha 0.2</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.1/">Alpha 0.1</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content"><h1>Alpha 0.4</h1><hr>
+
+
+<h3>
+    <span>July 23rd, 2026</span>
+    
+</h3>
+
+<a href="https://produke3d.github.io/temporary-website-0.5/$common/res/download/produke-alpha-v0.4.zip" download="produke-alpha-v0.4.zip">
+    <div class="flex-columns flex-gap-16 flex-align-items-center">
+        <img style="width: 16px;" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/zip.png" alt="produke-alpha-v0.4.zip">
+        produke-alpha-v0.4.zip
+    </div>
+</a>
+
+<span>Finally, v0.4 is out! This version has 3 new big features (Demo Player, AVI capture mode, Multi RTS), some other smaller improvements and a few bug fixes.</span>
+
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/updates/produke-0.4.png" class="responsive">
+
+<h2>
+    <span>New Features</span>
+    
+</h2>
+
+<ul>
+    <li>
+        <span><strong>We added a demo player in proDuke</strong>. On the main menu, go to the PLAY DEMO option. There, all .dmo files from your /dmos folder will be listed. There's the possibility to filter the results, so you can find the desired demo faster. Upon selecting a demo, a little summary of it will be displayed, showing various informations about the selected demo like the game mode, map, match duration, player names, etc. Pressing ENTER will then finally load the demo for playback.</span>
+        
+        <span>
+            <ul>
+                <li><strong>The playback starts paused by default</strong>. Make sure to go to <pre>OPTIONS > RECORDING SETUP > PLAYBACK OPTIONS > DEMO PLAYER KEYS...</pre> to check the default controls. The demo player has the same controls you can find on standard video players: you can pause/start, advance forward/backwards, rewind back to the start or jump to the very end! One of the best features of it is that the advance forward/backwards controls will increment tic by tic when paused. Also, you can freely switch the view to other players using the SpyCam (i.e. Coop View) hotkey, even when paused. With all of that as well as other proDuke features like Player Outlines and Damage Numbers, the level of understanding of whats going on gets on a whole another level.</li>
+            </ul>
+        </span>                
+        
+    </li>
+    <li>
+        <span>Implemented various checks so the demo may still be written correctly in case of a crash or unexpected closing.</span>
+        
+    </li>
+    <li>
+        <span>New "currently recording a dmo" status icon on the upper-right corner of the screen, to match the new demo player controls art.</span>
+        
+    </li>
+    <li>
+        <span>The demo auto recorder now has the new NETPLAY ONLY mode. Also, the <pre>OPTIONS > RECORDING SETUP > PLAYBACK OPTIONS > RECORD</pre> had its options reworked. Now the options are OFF/ONCE/ALWAYS/NETPLAY ONLY. Note that the /r command line now sets the record mode to ONCE, and that will only happen if RECORD is set to OFF on your cfg file. Also, the F8 hotkey for quick record mode switch that was added on the previous proDuke release is now removed, since it was useless.</span>
+        
+    </li>
+    <li>
+        <span>It's now possible to disable the chat messages, chat macros and RTS sounds from the demo playback via new options present on the <pre>RECORDING SETUP > PLAYBACK OPTIONS</pre> menu.</span>
+        
+    </li>
+    <li>
+        <span>There's now a <strong>Headless AVI Capture mode</strong> in proDuke, which is perfect if you want to batch generate videos of your matches to upload to youtube or somewhere else. Given a .dmo file, it will generate a corresponding .avi file. The match is recorded at non-live time and without having to display the match on your screen. The recording time is usually faster than the watch time, but that depends on your PC specs as well as the current video resolution. Make sure to go to go <a href="https://produke3d.github.io/temporary-website-0.5/en/features/improvements/demo-improvements/#video-recorder">Video Recorder</a> for more details.</span>
+        
+    </li>
+    <li>
+        <span>Support for <strong>Multiple RTS files loaded</strong>. Each player can have it's own distinct RTS file selected, and for the sound playback the game will load the RTS file by demand. The end result is that everyone will be able to hear the corresponding sounds of the RTS files you choose, even if their curently selected RTS is diferent from yours! Yes, this means that it's possible to, for example, have a sound from DUKE.RTS and SW.RTS playing at the same time! But, of course, all players need to have matching .rts files on the /rts folder. You can select your RTS file through <pre>OPTIONS > PLAYER OPTIONS > REMOTE RIDICULE</pre>. The F8 key will also be a shortcut to that. Or, you can use the new "RTS" console command. Make sure to enable the RTS sound playback by setting <pre>OPTIONS > SOUND SETUP > VOICE QUOTES</pre> to FULL.</span>
+        
+    </li>
+    <li>
+        <span>Holding the ALT key now shows the sound names of the currently selected RTS file. This can be disabled on the menu <pre>OPTIONS > HUD/MENU SETUP > RTS SOUND NAMES</pre>.</span>
+        
+    </li>
+    <li>
+        <span>Support for custom music for usermaps. The game will look for a <pre>.mid</pre> file of the same name of the map file to use as music (e.g. iod2.mid will be loaded automatically for iod2.map).</span>
+        
+    </li>
+    <li>
+        <span>Mouse sensibility now suports smaller increments.</span>
+        
+    </li>
+    <li>
+        <span>The multiplayer scores screen on the end of a match now has a 5 sec countdown timer, so AFK players can't block a new match from starting.</span>
+        
+    </li>
+    <li>
+        <span>The splash screen before a new game (the one saying "ENTERING <i>map name</i>") now shows the name of the player that started the new match, if in multiplayer.</span>
+        
+    </li>
+    <li>
+        <span>New CREDITS screen with proDuke credits.</span>
+        
+    </li>
+    <li>
+        <span>Demo dumping code to aid the developers in debugging dmo playback out of syncs.</span>
+        
+    </li>
+</ul>
+
+<h2>
+    <span>Improvements</span>
+    
+</h2>
+
+<ul>
+    <li>
+        <span>The usermap listing screen can be filtered as well, like the new DMO and RTS screens.</span>
+        
+    </li>
+    <li>
+        <span>Mini HUD weapons now have better centered text. If playing versions of the game that have less weapons (1.3D/FULL or 1.3/Shareware) now only the correct weapons are displayed.</span>
+        
+    </li>
+    <li>
+        <span>The game will now refuse to load maps the same name as reg maps that are on the game folder UNLESS if playing with /allowmods.</span>
+        
+    </li>
+    <li>
+        <span>Newer demos will now have additional metadata: final player/team scores, obituaries, announcer events and the moment of out of sync, if that happens.</span>
+        
+    </li>
+    <li>
+        <span>New Obituary message for bugged RPG/Devistator missiles (see the new NetFlagC [DOS] BAD HIT DETECTION ON AUTO AIMED RPGS) to understand.</span>
+        
+    </li>
+    <li>
+        <span>New NetFlagC <pre>[DOS] BAD HIT DETECTION ON AUTO AIMED RPGS</pre>, which restores the bug of auto-aimed RPGs having infinite vertical reach on its auto-aim target, due to the projectile detonating prematurely when inside a 256 unit wide X/Y radius (Z coordinates were ignored, that's why the bug exists).</span>
+        
+    </li>
+    <li>
+        <span>
+            The NetFlagC <pre>[DOS] MAP START BUGS</pre> was renamed to <pre>[DOS] CLASSIC MAP START BEHAVIORS</pre>, and now has 2 additional effects:
+            <ul>
+                <li>(a) The palette filters for itens/weapons/buttons/cracks to be exclusive to certain game modes (similar to how pal 1 makes them exclusive for multiplayer) can be disabled through this netflag.</li>
+                <li>(b) The proDuke TEAM Spawn points (i.e. APLAYER sprites with a non-zero hitag) are now treated as normal DM Spawn points (to keep compatibility with bad designed older maps, e.g. warhouse.map).</li>
+            </ul>
+        </span>
+        
+    </li>
+    <li>
+        <span>
+            The NetFlagC <pre>[DOS] CAN RESPAWN SHRUNK</pre> was renamed to <pre>[DOS] INVALID SHRINK STATES</pre>, and now has 1 additional effect:
+            <ul>
+                <li>(a) Restores a bug that when a player gets hit by a shrinker shot while shrinking (got hit twice, one hit right after the other), when growing back to normal he would immediately shrink again, due to the 2nd hit being stored/queued.</li>
+            </ul>
+	    </span>
+        
+    </li>
+    <li>
+        <span>
+            The NetFlagC <pre>[DOS] WEAPON SWITCHING BUGS</pre> now has 3 additional effects:
+            <ul>
+                <li>(a) Restores a bug in which, when with HANDREMOTE_WEAPON, using the Next/Prev Weapon functions will simply do nothing</li>
+                <li>(b) Restores a bug in which canceling fire into Next/Prev Weapon doesn't work as expected, instead it will Always do nothing (Prev) or always switch into Expander (Next)</li>
+                <li>(c) Restores a bug in which, when out of ammo for any weapon, when attempting to switch to Next Weapon the game will briefly switch into your empty Pistol, instead of doing nothing</li>
+            </ul>
+	    </span>
+        
+    </li>
+    <li>
+        <span>Various small UI/UX improvements.</span>
+        
+    </li>
+</ul>
+
+<h2>
+    <span>Bug Fixes (from proDuke 0.3.1)</span>
+    
+</h2>
+
+<ul>
+    <li>
+        <span>proDuke Demos that do not have a Player1 (e.g. on a previous match P1 was present but decided to quit before the start of the recorded match) now playback properly.</span>
+        
+    </li>
+    <li>
+        <span>Launching a netplay match with the /q command line (for bots) will no longer result in corrupted dmos (the BOTS would not be there, as they should, since we did not implement BOTS for netplay yet, but the total player count was being incremented, which would affect the dmo file write proccess).</span>
+        
+    </li>
+    <li>
+        <span>Fixed an issue where the <pre>-name</pre> command line could force incorrect team or color values when the name string was long enough.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug regarding the new Auto Weapon Switch mode <pre>BY PREFERENCE</pre> in which the check would give invalid results if the current wapon was HANDREMOTE_WEAPON.</span>
+        
+    </li>
+    <li>
+        <span>The Score Limit now can properly detect a DRAW on all game modes. Before, the player with the smaller internal ID would have preference in draw game situations.</span>
+        
+    </li>
+        <li>
+        <span>Damage Numbers from the previous match/dmo are now cleared when starting a new match/dmo playback.</span>
+        
+    </li>
+    <li>
+        <span>TEAM Spawn points with invalid hitags (>4) are now treated as normal DM Spawn points.</span>
+        
+    </li>
+    <li>
+        <span>During a demo playback, in case the Crosshair type is set to A.A. Tied, the crosshair tile used will now be based on auto aim used by the current player on screen, instead of being based on the local player settings.</span>
+        
+    </li>
+</ul>
+
+<h2>
+    <span>xDuke Bug Fixes</span>
+    
+</h2>
+
+<ul>
+    <li>
+        <span>The autoaim toggle hotkey was still being checked while on typing mode.</span>
+        
+    </li>
+</ul>
+
+<h2>
+    <span>Original Bug Fixes (from DOS)</span>
+    
+</h2>
+
+<ul>
+    <li>
+        <span>Auto aimed RPGs will not detonate when inside the 256 units radius of the X/Y coordinates (Z axis was ignored) of its auto aim target. This behavior would result on the RPGs detonating without touching anything, and to make things worse, the RPG projectiles splash damage would still originate at the targeted actors coordinates! Now, this early detonation check was totally removed (the original behavior can be reverted by enabling the <pre>[DOS] BAD HIT DETECTION ON AUTO AIMED RPGS</pre> NetFlagC).</span>
+        
+    </li>
+    <li>
+        <span>When with HANDREMOTE_WEAPON, Next/Prev now work properly (the original behavior can be reverted through the can be reverted by enabling the <pre>[DOS] WEAPON SWITCHING BUGS</pre> NetFlagC).</span>
+        
+    </li>
+    <li>
+        <span>Canceling fire into Next Weapon would ALWAYS attempt to switch into Expander, now it properly tries to switch into the next weapon (the original behavior can be reverted by enabling the <pre>[DOS] WEAPON SWITCHING BUGS</pre> NetFlagC).</span>
+        
+    </li>
+    <li>
+        <span>If you don't have ammo for anything, Next Weapon will do nothing, as it should. On the original game it would briefly switch into your empty pistol to only end up switching back into kick again (the original behavior can be reverted by enabling the <pre>[DOS] WEAPON SWITCHING BUGS</pre> NetFlagC).</span>
+        
+    </li>
+    <li>
+        <span>Now the check to not display the crosshair on screen due to watching a camera will check if the proper player is on the camera or not, instead of seeing for the local player (relevant when using the Spy Cam function).</span>
+        
+    </li>
+    <li>
+        <span>Now the F7 mode (3rd person view) is now per player instead of being only for yourself (or only to the Player1, in case of demo playback).</span>
+        
+    </li>
+    <li>
+        <span>Quotes/chat messages from the previous match/dmo are now cleared when starting a new match/dmo playback.</span>
+        
+    </li>
+    <li>
+        <span>The RTS sound playback will not be stopped anymore when going/leaving an underwater sector as well as when pausing the game.</span>
+        
+    </li>
+</ul>
+</div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

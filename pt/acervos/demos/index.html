@@ -1,0 +1,440 @@
+<html lang="pt">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/archives/demos/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/demos/" />
+
+        <!-- metas -->
+        
+        <meta name="description" content="Port de Duke Nukem 3D baseado no xDuke 19.7.1. Você pode jogar com o proDuke no NukemNet.">
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt">Início</a>
+
+                <span class="separator"></span>
+
+                
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/demos/">Acervos</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.5/">Atualizações</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/">Documentação</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/port-+-grp/">Tutoriais</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/segredos-dukais/truques-do-jogo/warps/">Segredos Dukais</a>
+            
+
+            </div>
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>ACERVOS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/demos/">Demos</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/mapas/">Mapas</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/rts/">RTS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/miras/">Miras</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>ESTATÍSTICAS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/estatisticas/principais-mapas/">Principais Mapas</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/estatisticas/ranking-de-jogadores/">Ranking de Jogadores</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content">
+<h1>Demos</h1><hr>
+
+<label class="el-switch">
+    <input type="checkbox" id="filter-only-finished" checked="checked" />
+    <span class="el-switch-style"></span>
+    
+    <label for="filter-only-finished">APENAS FINALIZADAS</label>
+</label>
+
+<div id="demos"></div>
+
+<style>
+    div#demos {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        div.demo {
+            font-size: 12px;
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 8px;
+            background-color: #1E1E1E;
+            border-radius: 10px;
+            border: 1px solid #2C2C2C;
+            padding: 16px;
+            box-shadow: 2px 2px 2px black;
+            div.field {
+                display: flex;
+                flex-direction: row;
+                gap: 8px;
+                span {
+                    white-space: nowrap;
+                    &:first-of-type {
+                        font-weight: bold;
+                        text-align: right;
+                    }
+                }
+            }
+            @media (pointer: coarse) and (hover: none) {
+                grid-template-columns: 1fr;
+            }
+        }
+    }
+</style>
+
+<script>
+
+    document.addEventListener("DOMContentLoaded", async () => {
+
+        const demosDatabaseUrl = "https://raw.githubusercontent.com/produke3d/website/master/res/databases/demos.json.gz";
+
+        const gzipBytes = await (await fetch(demosDatabaseUrl)).arrayBuffer();
+        const stream = new Blob([gzipBytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+        const demoDatabase = JSON.parse(await new Response(stream).text());
+
+        const filterOnlyFinished = document.getElementById("filter-only-finished");
+
+        const filter = () => {
+
+            const demos = demoDatabase
+                .filter(d => filterOnlyFinished.checked ? d.Players.filter(p => p.Winner).length > 0 : d)
+                .sort((a,b) => new Date(b.StartDateTime) - new Date(a.StartDateTime))
+            ;
+
+            const demoHtmls = [];
+            
+            const isTeamMode = mode => [2,3,4,5,8].includes(mode);
+
+            const getDate = demo => {
+
+                return new Date(demo.StartDateTime).toLocaleString(navigator.language);
+
+            };
+
+            const getGameMode = demo => {
+                switch (demo.Mode) {
+                    case 0: return "Dukematch";
+                    case 1: return "Cooperative";
+                    case 2: return "Team Dukematch";
+                    case 3: return "Catch The Flag";
+                    case 4: return "One Flag CTF";
+                    case 5: return "Atk/Def CTF";
+                    case 6: return "Survival";
+                    case 7: return "Last Man Standing";
+                    case 8: return "Team LMS";
+                    case 9: return "Terminator";
+                }
+            }
+
+            const getMap = demo => {
+                if (demo.Volume === 0 && demo.Level === 7) {
+                    return demo.Map.toUpperCase().replace(".MAP", "");
+                } else {
+                    return `E${demo.Volume+1}L${demo.Level+1}`;
+                }
+            };
+
+            const getPlayers = demo => {
+
+                const getPlayer = p => {
+                    let attr = "";
+                    if (isTeamMode(demo.Mode)) {
+                        attr = `data-team="${p.Team}"`;
+                    } else {
+                        attr = `data-color="${p.Id}"`;
+                    }
+                    // return `
+                    //     <div class="flex-row flex-no-wrap flex-justify-content-center flex-gap-4" ${attr}>
+                    //         <span>${p.Name}</span>
+                    //         <span>[${p.Score}]</span>
+                    //     </div>
+                    // `;    
+                    return `
+                        <div class="flex-row flex-no-wrap flex-justify-content-center flex-gap-4" ${attr}>
+                            <span>WWWWWWWWWWW</span>
+                            <span>[999]</span>
+                        </div>
+                    `;            
+                };
+
+                let players = [];
+
+                if (isTeamMode(demo.Mode)) {
+                    players = demo.Players.sort((a,b) => a.Team - b.Team).map(p => getPlayer(p));
+                } else {
+                    players = demo.Players.sort((a,b) => a.Id - b.Id).map(p => getPlayer(p));
+                }
+
+                return `
+                    <div class="grid grid-4-columns">${players.join("")}</div>
+                `;
+
+            };
+
+            const getWinner = demo => {
+
+                //return `<span data-color="2">WWWWWWWWWWW [999]</span>`;
+
+                const winners = demo.Players.filter(p => p.Winner);
+
+                if (winners.length === 0) return "---";
+
+                if (isTeamMode(demo.Mode)) {
+
+                    const winnerTeams = new Set(winners.map(p => p.Team));
+                    if (winnerTeams.size > 1) {
+                        return "DRAW";
+                    } else {
+                        const score = winners.reduce((total, winner) => total += winner.Score, 0);
+                        switch (winnerTeams.values().next().value) {
+                            case 1: return `<span data-team="1">BLUE [${score}]</span>`;
+                            case 2: return `<span data-team="2">RED [${score}]</span>`;
+                            case 3: return `<span data-team="3">GREEN [${score}]</span>`;
+                            case 4: return `<span data-team="4">BROWN [${score}]</span>`;
+                        }
+                    }
+
+                } else {
+                    if (winners.length > 1) {
+                        return "DRAW";
+                    } else if (winners.length === 1) {
+                        return `<span data-color="${winners[0].Id}">${winners[0].Name} [${winners[0].Score}]</span>`;
+                    } else {
+                        return "";
+                    }
+                }
+
+            };
+
+            for (const demo of demos) {
+                demoHtmls.push(`
+                    <div class="demo">
+                        <div class="field">                            
+                            
+                            <span>DATA</span>
+                            <span>${getDate(demo)}</span>    
+                        </div>
+                        <div class="field">                            
+                            
+                            <span>MODO</span>
+                            <span>${getGameMode(demo)}</span>
+                        </div>
+                        <div class="field">                            
+                            
+                            <span>DURAÇÃO</span>
+                            <span>${demo.Duration}</span>
+                        </div>
+                        <div class="field">                            
+                            
+                            <span>MAPA</span>
+                            <span>${getMap(demo)}</span>
+                        </div>
+                        <div class="field">                            
+                            
+                            <span>VENCEDOR</span>
+                            ${getWinner(demo)}
+                        </div>
+                    </div>
+                `);
+            }
+
+            /*<td style="white-space: nowrap;">${getPlayers(demo)}</td>*/
+
+            document.getElementById("demos").insertAdjacentHTML("afterbegin", demoHtmls.join(""));
+
+        }
+
+        filterOnlyFinished.onchange = () => filter();
+
+        filter();
+
+    });
+
+</script></div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

@@ -1,0 +1,387 @@
+<html lang="pt">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/engine-improvements/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-da-engine/" />
+
+        <!-- metas -->
+        
+        <meta name="description" content="Port de Duke Nukem 3D baseado no xDuke 19.7.1. Você pode jogar com o proDuke no NukemNet.">
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt">Início</a>
+
+                <span class="separator"></span>
+
+                
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/demos/">Acervos</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.5/">Atualizações</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/">Documentação</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/port-+-grp/">Tutoriais</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/segredos-dukais/truques-do-jogo/warps/">Segredos Dukais</a>
+            
+
+            </div>
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>NOVOS MODOS DE JOGO</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/">Team DukeMatch (TDM)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/capture-a-bandeira/">Capture A Bandeira (CTF)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/1-flag-ctf/">1-Flag CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/atk-def-ctf/">ATK/DEF CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/survival/">Survival</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/last-man-standing/">Last Man Standing (LMS)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-lms/">Team LMS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/terminator/">Terminator</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>MELHORIAS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/">Modo Espectador</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-jogabilidade/">Melhorias de Jogabilidade</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-modos-de-time/">Melhorias de Modos de Time</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-do-hud/">Melhorias do HUD</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-qualidade-de-vida/">Melhorias de Qualidade de Vida</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-em-demos/">Melhorias em Demos</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-da-engine/">Melhorias da Engine</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-seguranca/">Melhorias de Segurança</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>MODIFICADORES DO JOGO</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/">NetFlags</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/rebalanceamento-do-arsenal/">Rebalanceamento do Arsenal</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/recursos-legados-restaurados/">Recursos Legados Restaurados</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>CORREÇÕES DE BUGS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/correcoes-de-bugs/correcoes-de-bugs-originais-de-dos/">Correções de Bugs Originais de DOS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/correcoes-de-bugs/correcoes-de-bugs-do-xduke/">Correções de Bugs do xDuke</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>PARA DESENVOLVEDORES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/para-desenvolvedores/argumentos-de-linha-de-comando/">Argumentos de Linha de Comando</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/para-desenvolvedores/construtor-de-argumentos/">Construtor de Argumentos</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content">
+<h1>Melhorias da Engine</h1><hr>
+
+
+<div>Algumas melhorias básicas para que o jogo funcione melhor em sistemas modernos.</div>
+
+                            <section id="suporte-a-widescreen">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Suporte a Widescreen <a href="#suporte-a-widescreen">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Agora o jogo suporta resoluções wide e ultrawide. Basta ir em <pre>Options > Video Setup > Widescreen</pre>.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/ultrawide.png" alt="ultrawide" class="screenshot" title="3440x1440">
+
+
+<span>O jogo agora usa as texturas das armas do Duke Nukem 3D World Tour nas resoluções wide-screen, para que as armas fiquem alinhadas corretamente no centro da tela sem aparecer as pontas cortadas. Você precisa colocar os arquivos ART do Duke Nukem 3D World Tour na pasta do jogo para que isso funcione.</span>
+
+
+<span>Confira o <a href="https://produke3d.github.io/temporary-website-0.5/en/instalacao/tiles-widescreen">guia de configuração</a>.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="correcao-de-cores-no-win7">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Correção de Cores no Win7 <a href="#correcao-de-cores-no-win7">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Você pode habilitar a correção de cores para Windows 7 no menu <pre>Options > Video Setup > Win7 Color Fix</pre>.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="screenshot-em-png-de-8bits">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Screenshot em PNG de 8bits <a href="#screenshot-em-png-de-8bits">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>As screenshots agora são salvas no formato PNG de 8 bits (tamanho menor em disco).</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="suporte-ipv6">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Suporte IPv6 <a href="#suporte-ipv6">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Agora o jogo suporta conexões IPv6. O jogo vai decidir automaticamente qual protocolo usar com base nos endereços que estiverem escritos no arquivo <pre>netlist.txt</pre>.</span>
+
+
+<span>Isso elimina problemas com redirecionamento de portas desde que o seu provedor de internet ofereça IPv6.</span>
+
+
+<span>Normalmente o programa launcher vai cuidar do arquivo <pre>netlist.txt</pre> pra você. Ele deve preencher o arquivo da seguinte forma:</span>
+
+
+<span>Para IPv6:</span>
+
+<pre>
+interface [::]:23513
+mode peer
+allow [fd3e:dc4c:085c:09e7:cbbe:0c82:8ea1:75b1]:23513
+allow [21dc:7b49:b898:2ec3::9616]:23513
+...
+</pre>
+
+
+<span>Para IPv4 (original):</span>
+
+<pre>
+interface 0.0.0.0:23513
+mode peer
+allow 123.456.789.123:23513
+allow 321.654.987.321:23513
+...
+</pre>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="crashes">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Crashes <a href="#crashes">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Alguns crashes que acontecem em situações específicas foram corrigidos. Como por exemplo:</span>
+
+<ul>
+    <li>
+        
+        <span>O crash que ocorre na E4L11 (Area 51) quando o jogador passa pelo duto de ar da parte de fora do mapa.</span>
+    </li>
+    <li>
+        
+        <span>O crash que ocorre na E1L2 (Red Light District) quando se abria o automap perto do corredor escuro.</span>
+    </li>
+</ul>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="sensibilidade-do-mouse">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Sensibilidade do Mouse <a href="#sensibilidade-do-mouse">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Suporte a incrementos menores de sensibilidade do mouse.</span>
+                                </div>
+                            </section>    
+                        </div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

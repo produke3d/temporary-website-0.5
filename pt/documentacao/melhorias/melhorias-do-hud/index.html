@@ -1,0 +1,851 @@
+<html lang="pt">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/hud-improvements/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-do-hud/" />
+
+        <!-- metas -->
+        
+        <meta name="description" content="Port de Duke Nukem 3D baseado no xDuke 19.7.1. Você pode jogar com o proDuke no NukemNet.">
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt">Início</a>
+
+                <span class="separator"></span>
+
+                
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/demos/">Acervos</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.5/">Atualizações</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/">Documentação</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/port-+-grp/">Tutoriais</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/segredos-dukais/truques-do-jogo/warps/">Segredos Dukais</a>
+            
+
+            </div>
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>NOVOS MODOS DE JOGO</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/">Team DukeMatch (TDM)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/capture-a-bandeira/">Capture A Bandeira (CTF)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/1-flag-ctf/">1-Flag CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/atk-def-ctf/">ATK/DEF CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/survival/">Survival</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/last-man-standing/">Last Man Standing (LMS)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-lms/">Team LMS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/terminator/">Terminator</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>MELHORIAS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/">Modo Espectador</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-jogabilidade/">Melhorias de Jogabilidade</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-modos-de-time/">Melhorias de Modos de Time</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-do-hud/">Melhorias do HUD</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-qualidade-de-vida/">Melhorias de Qualidade de Vida</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-em-demos/">Melhorias em Demos</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-da-engine/">Melhorias da Engine</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-seguranca/">Melhorias de Segurança</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>MODIFICADORES DO JOGO</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/">NetFlags</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/rebalanceamento-do-arsenal/">Rebalanceamento do Arsenal</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/recursos-legados-restaurados/">Recursos Legados Restaurados</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>CORREÇÕES DE BUGS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/correcoes-de-bugs/correcoes-de-bugs-originais-de-dos/">Correções de Bugs Originais de DOS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/correcoes-de-bugs/correcoes-de-bugs-do-xduke/">Correções de Bugs do xDuke</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>PARA DESENVOLVEDORES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/para-desenvolvedores/argumentos-de-linha-de-comando/">Argumentos de Linha de Comando</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/para-desenvolvedores/construtor-de-argumentos/">Construtor de Argumentos</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content">
+<h1>Melhorias do HUD</h1><hr>
+
+
+<div>Várias melhorias na HUD do jogo para deixa-la menos obstrutiva e mais intuitiva.</div>
+
+                            <section id="obituarios">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Obituários <a href="#obituarios">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Agora o jogo exibe quem matou quem e qual arma foi usada no canto superior esquerdo da tela. Você pode configurar quantas linhas são exibidas por vez ou configurar de volta para o modo classico no menu <pre>Options > HUD/Menu Setup > Obituaries</pre>.</span>
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/death-notifications.png" alt="obituaries" class="screenshot">
+
+
+<span>Existem algumas opções que você pode escolher:</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>MODO</span>                
+            </th>
+            <th>
+                
+                <span>DESCRIÇÃO</span>  
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>CLASSIC</td>
+            <td>
+                
+                <span>Todos os obituários são exibidos no centro da tela, junto com o chat.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>MODERN,#</td>
+            <td>
+                
+                <span>Todos os obituários são exibidos no canto superior esquerdo da tela. O # representa o número máximo de linhas de obituário exibidos na tela ao mesmo tempo.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>HYBRID,#</td>
+            <td>
+                
+                <span>Igual ao MODERN mas este modo também exibe obituários no centro da tela quando você mata alguém ou quando alguém te mata (mas não quando outro jogador matar outro jogador).</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="chat-colorido">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Chat Colorido <a href="#chat-colorido">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>O chat será colorido conforme a cor do player que enviou a mensagem.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/colored-chat.png" alt="colore chat" class="screenshot">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="nova-mini-hud">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Nova Mini HUD <a href="#nova-mini-hud">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Nova mini HUD que exibe todo o inventário, todas as armas, keycards e sua cor atual.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/mini-hud.png" alt="mini hud" class="screenshot">
+
+
+<span>A cor nas armas significa:</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>SPRITE</span>
+            </th>
+            <th>
+                
+                <span>COR</span>
+            </th>
+            <th>
+                
+                <span>DESCRIÇÃO</span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/pistol-0.png">
+            </td>
+            <td>
+                
+                <span>Normal</span>
+            </td>
+            <td>
+                
+                <span>Arma equipada</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/pistol-1.png">
+            </td>
+            <td>
+                
+                <span>Azul</span>
+            </td>
+            <td>
+                
+                <span>Tem arma e munição</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/pistol-2.png">
+            </td>
+            <td>
+                
+                <span>Vermelho</span>
+            </td>
+            <td>
+                
+                <span>Tem arma sem munição</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/pistol-4.png">
+            </td>
+            <td>
+                
+                <span>Preto</span>
+            </td>
+            <td>
+                
+                <span>Não tem a arma</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="indicadores-de-latencia">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Indicadores de Latencia <a href="#indicadores-de-latencia">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>O jogo vai exibir indicadores de latencia em modos online.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/lagbar-green.png" alt="good lattency" class="screenshot">
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/lagbar-red.png" alt="bad lattency" class="screenshot">
+
+
+<span>Os pontos coloridos indicam quantos <pre>tics</pre> aquele jogador está para trás:</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>SPRITE</span>
+            </th>
+            <th>
+                
+                <span>COR</span>
+            </th>
+            <th>
+                
+                <span>TICS</span>
+            </th>
+            <th>
+                
+                <span>MILISEGUNDOS</span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/lag-green.png">
+            </td>
+            <td>
+                
+                <span>VERDE</span>
+            </td>
+            <td>
+                
+                <span>MENOS DE 3 TICS</span>
+            </td>
+            <td>
+                
+                <span>MENOS DE ~100ms</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/lag-yellow.png">
+            </td>
+            <td>
+                
+                <span>AMARELO</span>
+            </td>
+            <td>
+                
+                <span>MENOS DE 10 TICS</span>
+            </td>
+            <td>
+                
+                <span>MENOS DE ~333ms</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/lag-red.png">
+            </td>
+            <td>
+                
+                <span>VERMELHO</span>
+            </td>
+            <td>
+                
+                <span>MAIS DE 10 TICS</span>
+            </td>
+            <td>
+                
+                <span>MAIS DE ~333ms</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+
+<span>O jogo conta <pre>30 tics</pre> por segundo. Então um <pre>tic</pre> equivale a mais ou menos 0.0333 segundos (33.3 milisegundos).</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="nome-do-jogador-na-hud">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Nome do Jogador na HUD <a href="#nome-do-jogador-na-hud">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Quando estiver espiando a tela de um aliado com o "see coop view" ou assistindo a uma DEMO, o nome do jogador será exibido acima do HUD de vida.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/player-name-on-hud.png" alt="new mini hud" class="screenshot">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="seletor-de-miras">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Seletor de Miras <a href="#seletor-de-miras">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Você pode mudar sua mira no menu <pre>Options > HUD/Menu Setup > Crosshair</pre>.</span>
+
+
+<span>Os tiles de mira disponíveis são:</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>SPRITE</span>
+            </th>
+            <th>
+                
+                <span>NOME</span>
+            </th>
+            <th>
+                
+                <span>TILE</span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/crosshair-cross.png">
+            </td>
+            <td>
+                
+                <span>CRUZ</span>
+            </td>
+            <td>#2523</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/crosshair-circle.png">
+            </td>
+            <td>
+                
+                <span>CÍRCULO</span>
+            </td>
+            <td>#2527</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/crosshair-dot.png" style="width: 8px;">
+            </td>
+            <td>
+                
+                <span>PONTO</span>
+            </td>
+            <td>#199</td>
+        </tr>
+    </tbody>
+</table>
+
+
+<span>Existe uma nova opção chamada A.A. Tied (AutoAim Tied) que significa, "atrelada à mira automática". Essa opção faz com que a sua mira mude conforme o tipo de autoaim selecionado.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/aa-tied.png" alt="aa-tied" class="screenshot">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="mira-customizada">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Mira Customizada <a href="#mira-customizada">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Você pode utilizar um .ART modificado para customizar a sua mira.</span>
+
+
+<span>Confira o <a href="https://produke3d.github.io/temporary-website-0.5/en/instalacao/mira-customizada">guia de configuração</a>.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="relogio-da-partida">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Relógio da Partida <a href="#relogio-da-partida">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Um relógio simples que mostra a duração da partida atual. Exibido no canto superior direito da tela. Pode ser habilitado no menu <pre>Options > HUD/Menu Setup > Show Clock</pre>.</span>
+
+
+<span>No caso de ter sido setado o <pre>time limit</pre>, o tempo será exibido de forma decremental e terá a cor verde. Caso contrário, ele terá cor cinza. Além disso, caso o <pre>score limit</pre> também tenha sido setado, ele será exibido abaixo do relógio como um número amarelo.</span>
+
+
+<span>Se for uma sessão de COOP/Sobrevivência com a netflag <pre>[COOP] Continuidade de Episodio</pre> ligada, a cor do relógio será mais clara (cinza claro ou verde claro), para melhor sinalizar o fato de que o tempo decorrido será cumulativo entre os mapas de um mesmo episodio.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="nome-de-quem-pausou">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Nome de Quem Pausou <a href="#nome-de-quem-pausou">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Agora o jogo mostra quem pausou a partida e por quanto o tempo o jogo está pausado.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/paused-by.png" alt="paused-by" class="screenshot">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="ar-restante">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Ar Restante <a href="#ar-restante">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Agora o jogo mostra o quanto de ar restante você tem.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/airleft.png" alt="airleft" class="screenshot">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="tipos-de-barra-de-pontuacao">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Tipos de Barra de Pontuação <a href="#tipos-de-barra-de-pontuacao">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Existe um novo tipo de barra de pontuação para liberar mais espaço na tela.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/modern-scorebar.png" alt="modern-scorebar" class="screenshot">
+
+
+<span>Existe um novo tipo de barra de pontuação para liberar mais espaço na tela. Primeiro, os nomes dos players estarão ordenados por sua pontuação (mais alta acima, mais baixa em baixo). Além disso, ao digitar uma mensagem com prefixo deatalho para um destinatário específico, o jogo irá indicar quem estará recebendo a mensagem, com também mostrará os IDs dos jogadores, no caso de uma mensagem privada.</span>
+
+
+<span>Existem algumas opções que você pode escolher:</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>TIPO</span>                
+            </th>
+            <th>
+                
+                <span>DESCRIÇÃO</span>  
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>OFF</td>
+            <td>
+                
+                <span>Esconde a barra de pontuação completamente.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>CLASSIC</td>
+            <td>
+                
+                <span>Exibe a barra no topo assim como no jogo original.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>MODERN</td>
+            <td>
+                
+                <span>No canto superior direito, sem ocupar espaço da tela.</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="icones-de-modificadores-de-jogo">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Ícones de Modificadores de Jogo <a href="#icones-de-modificadores-de-jogo">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>O jogo exibe ícones no canto superior direito na tela para indicar quais modificadores de partida estão ativos.</span>
+
+
+<span>Esses ícones podem ser desabilitados pelo menu <pre>Options > HUD/Menu Setup > Game Modifier Icons</pre>. Os ícones são os seguintes:</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>ÍCONE</span>                
+            </th>
+            <th>
+                
+                <span>DESCRIÇÃO</span>  
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/rebalance.png">
+            </td>
+            <td>
+                
+                <span>Rebalanceamento do arsenal.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/exploitmode.png">
+            </td>
+            <td>
+                
+                <span>Pato mode.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/disableautoaim.png">
+            </td>
+            <td>
+                
+                <span>Mira automática desabilitada.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/lockspecs.png">
+            </td>
+            <td>
+                <span>/&#8203;lockspecs</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/gameoveronspec.png">
+            </td>
+            <td>
+                
+                <span>Gameover forçado para espectadores</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="icones-de-funcionalidades-ativas">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Ícones de Funcionalidades Ativas <a href="#icones-de-funcionalidades-ativas">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>O jogo exibe ícones no canto superior direito na tela para indicar quais recursos estão ativos.</span>
+
+
+<span>Esses ícones podem ser desabilitados pelo menu <pre>Options > HUD/Menu Setup > Demo Status Icon</pre>. Os ícones são os seguintes:</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>ÍCONE</span>                
+            </th>
+            <th>
+                
+                <span>DESCRIÇÃO</span>  
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/demo-recording.png">
+            </td>
+            <td>
+                
+                <span>Demo sendo gravada.</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        </div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

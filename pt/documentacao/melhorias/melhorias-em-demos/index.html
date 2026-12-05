@@ -1,0 +1,662 @@
+<html lang="pt">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/demo-improvements/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-em-demos/" />
+
+        <!-- metas -->
+        
+        <meta name="description" content="Port de Duke Nukem 3D baseado no xDuke 19.7.1. Você pode jogar com o proDuke no NukemNet.">
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt">Início</a>
+
+                <span class="separator"></span>
+
+                
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/demos/">Acervos</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.5/">Atualizações</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/">Documentação</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/port-+-grp/">Tutoriais</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/segredos-dukais/truques-do-jogo/warps/">Segredos Dukais</a>
+            
+
+            </div>
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>NOVOS MODOS DE JOGO</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/">Team DukeMatch (TDM)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/capture-a-bandeira/">Capture A Bandeira (CTF)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/1-flag-ctf/">1-Flag CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/atk-def-ctf/">ATK/DEF CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/survival/">Survival</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/last-man-standing/">Last Man Standing (LMS)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-lms/">Team LMS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/terminator/">Terminator</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>MELHORIAS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/">Modo Espectador</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-jogabilidade/">Melhorias de Jogabilidade</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-modos-de-time/">Melhorias de Modos de Time</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-do-hud/">Melhorias do HUD</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-qualidade-de-vida/">Melhorias de Qualidade de Vida</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-em-demos/">Melhorias em Demos</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-da-engine/">Melhorias da Engine</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-seguranca/">Melhorias de Segurança</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>MODIFICADORES DO JOGO</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/">NetFlags</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/rebalanceamento-do-arsenal/">Rebalanceamento do Arsenal</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/recursos-legados-restaurados/">Recursos Legados Restaurados</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>CORREÇÕES DE BUGS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/correcoes-de-bugs/correcoes-de-bugs-originais-de-dos/">Correções de Bugs Originais de DOS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/correcoes-de-bugs/correcoes-de-bugs-do-xduke/">Correções de Bugs do xDuke</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>PARA DESENVOLVEDORES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/para-desenvolvedores/argumentos-de-linha-de-comando/">Argumentos de Linha de Comando</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/para-desenvolvedores/construtor-de-argumentos/">Construtor de Argumentos</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content">
+<h1>Melhorias em Demos</h1><hr>
+
+
+<div>Várias melhorias na hora de gravar e assistir demos.</div>
+
+                            <section id="player-de-demos">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Player de Demos <a href="#player-de-demos">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Um player de demos completo foi implementado no jogo e pode ser acessado pelo menu principal na nova opção <pre>PLAY DEMO</pre>.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/demo-player-1.png" alt="play demo" class="screenshot">
+
+
+<span>O jogo vai listar todas as demos da pasta de demos do proDuke.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/demo-player-2.png" alt="demo list" class="screenshot">
+
+
+<span>Você pode filtrar as demos apertando <pre>INSERT</pre>. Pressione <pre>DELETE</pre> para limpar os filtros e <pre>F5</pre> para atualizar a listagem.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/demo-player-3.png" alt="demo filter" class="screenshot">
+
+
+<span>Ao selecionar uma demo na lista, um sumário com todas as informações da partida será exibido.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/demo-player-4.png" alt="demo summary" class="screenshot">
+
+
+<span>Ao selecionar playback, a demo vai inicar pausada. Daqui em diante, um player será exibido no topo da tela mostrando o estado atual da reprodução da demo.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/demo-player-5.png" alt="demo player" class="screenshot">
+
+
+<span>É possivel dar play, pausar, avançar e voltar um tic, aumentar e diminuir a velocidade de reprodução e até pular para um tic especifico. <br>Existe um novo menu em <pre>Options > Recording Setup > Playback Options > Demo Player Hotkeys</pre> onde você pode configurar as teclas para controle do player de demo. Ao esconder o player, um ícone mostrando o estado atual será exibido no canto superior direto.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/demo-player-6.png" alt="demo keybindings" class="screenshot">
+
+
+<span>Aqui está o que cada ícone significa e a tecla padrão de cada função:</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>SPRITE</th>
+            <th>
+                
+                <span>DESCRIÇÃO</span>
+            </th>
+            <th>
+                
+                <span>TECLA PADRÃO</span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/demo-player-play.png">        
+            </td>
+            <td>
+                
+                <span>RODANDO</span>
+            </td>
+            <td>
+                
+                <span>ESPAÇO</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/demo-player-pause.png">
+            </td>
+            <td>
+                
+                <span>PAUSADO</span>
+            </td>
+            <td>
+                
+                <span>ESPAÇO</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/demo-player-stop.png">
+            </td>
+            <td>
+                
+                <span>PARADO (INÍCIO/&#8203;FIM)</span>
+            </td>
+            <td>
+                
+                <span>HOME /&#8203; END</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/demo-player-fast-forward.png">
+            </td>
+            <td>
+                
+                <span>AVANÇO RÁPIDO</span>
+            </td>
+            <td>
+                
+                <span>PAGE UP /&#8203; PAGE DOWN</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/demo-player-step-forward.png">        
+            </td>
+            <td>
+                
+                <span>AVANÇAR UM TIC (PAUSADO)</span>
+            </td>
+            <td>
+                
+                <span>SETA PARA DIREITA</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/demo-player-step-back.png">        
+            </td>
+            <td>
+                
+                <span>VOLTAR UM TIC (PAUSADO)</span>
+            </td>
+            <td>
+                
+                <span>SETA PARA ESQUERDA</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/demo-player-step-forward-playing.png">        
+            </td>
+            <td>
+                
+                <span>AVANÇAR TICS (RODANDO)</span>
+            </td>
+            <td>
+                
+                <span>SETA PARA DIREITA</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/demo-player-step-back-playing.png">        
+            </td>
+            <td>
+                
+                <span>VOLTAR TICS (RODANDO)</span>
+            </td>
+            <td>
+                
+                <span>SETA PARA ESQUERDA</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="sempre-gravar-demos">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Sempre Gravar Demos <a href="#sempre-gravar-demos">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>É possivel configurar o jogo para sempre gravar demos através do novo menu <pre>Options > Recording Setup > Record</pre>.</span>
+
+
+<span>Existem 4 opções:</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>OPÇÃO</span>
+            </th>
+            <th>
+                
+                <span>DESCRIÇÃO</span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>OFF</td>
+            <td>
+                
+                <span>Nunca gravar demos.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>ONCE</td>
+            <td>
+                
+                <span>Gravar apenas uma partida e depois voltar para OFF.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>ALWAYS</td>
+            <td>
+                
+                <span>Sempre gravar todas as partidas.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>NETPLAY ONLY</td>
+            <td>
+                
+                <span>Gravar apenas partidas online.</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="abrir-demos-com-produke">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Abrir Demos com proDuke <a href="#abrir-demos-com-produke">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Agora você pode abrir um arquvivo DMO com o produke.exe tanto com clique duplo quando arrastando e soltando.</span>
+
+
+<span>Confira o <a href="https://produke3d.github.io/temporary-website-0.5/pt/instalacao/demos">guia de configuração</a>.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="chat-e-rts-salvos-nas-demos">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Chat e RTS Salvos nas Demos <a href="#chat-e-rts-salvos-nas-demos">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Agora o chat, macros e RTS serão salvos dentro do arquivo .DMO e será reproduzido durante a reprodução.</span>
+
+
+<span>Você pode desabilitar a reprodução do chat em demos pelo menu <pre>Options > Recording Setup > Playback Options > Chat/Macro Messages.</pre>.</span>
+
+
+<span>Você pode desabilitar a reprodução dos RTS em demos pelo menu <pre>Options > Recording Setup > Playback Options > RTS Sounds.</pre>.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="gravar-ao-trocar-de-mapa">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Gravar ao Trocar de Mapa <a href="#gravar-ao-trocar-de-mapa">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Agora o jogo começa a gravar uma nova demo caso o mapa seja trocado pelo menu de multiplayer ou depois de apertar o nuke button.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="continuar-gravando-ao-sair">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Continuar Gravando ao Sair <a href="#continuar-gravando-ao-sair">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Agora a demo continua sendo gravada mesmo quando um jogador sai da partida.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="demos-de-coop">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Demos de Coop <a href="#demos-de-coop">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Agora as demos são compatíveis com partidas coop, elas gravam as armas, munição e items de cada jogador da fase anterior.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="crc-de-usermaps-nas-demos">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>CRC de Usermaps nas Demos <a href="#crc-de-usermaps-nas-demos">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Agora o jogo salva o CRC do mapa dentro do arquivo demo para previnir conflitos com nomes de usermaps.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="cameras-de-demo">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Cameras de Demo <a href="#cameras-de-demo">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Esta funcionalidade está desativada no xDuke, ela foi restaurada. O jogo vai utilizar o SE 27 (Demo Cam) para trocar a visão do player atual quando estiver assistindo demos. Você pode habilitar essa funcionalidade no novo menu <pre>Options > Recording Setup > Playback Options</pre>.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="contornos-em-demos">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Contornos em Demos <a href="#contornos-em-demos">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Você pode forçar os contornos, informações de jogador e números de dano quando estiver assistindo uma demo (mesmo que aquela partida não tenha usado). Através do novo menu <pre>Options > Recording Setup > Playback Options</pre>.</span>
+
+
+
+
+
+<span>Se os contornos forem forçadas, o jogo exibirá contornos também nos projéteis, armas derrubadas, holodukes e nos marcadores de items.</span>
+<span>Os contornos dos holodukes ficam piscando para distinguir de um jogador real.</span>
+<span>No caso dos marcadores, a cor do contorno é a do player que pegou o item por último. E caso as informações de jogador estejam forçadas também, um contador será exibido acima do marcador.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/demo-outlines.png" alt="demo outlines" class="screenshot">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="dados-extras-nas-demos">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Dados Extras nas Demos <a href="#dados-extras-nas-demos">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>As novas demos agroa terão informações adicionais nos metadados: pontuaçao final dos jogadores/times, obituarios, eventos de announcer e o momento em que ocorreu o out of sync, se for o caso.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="gravar-demos-apos-crash">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Gravar Demos Após Crash <a href="#gravar-demos-apos-crash">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Implementadas várias checagens para que a demo seja escrita corretamente mesmo em caso de travamento ou fechamento inesperado.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="gravador-de-video">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Gravador de Vídeo <a href="#gravador-de-video">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Agora o proDuke possui um modo de captura de vídeos AVI headless, que é perfeito caso você queira gerar arquivos de video em lote para subir para o youtube ou algum outro lugar. Dado um arquivo .dmo, ele irá gerar o arquivo .avi correspondente. A partida será reproduzida e processada fora do tempo real, sem ter que exibir nada na tela. O tempo de gravação costuma ser mais rápido que o tempo de assistir a demo, mas isso depende da potência do seu PC como também da resolução de tela selecionada.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/video-recorder.png" alt="video recorder" class="responsive">
+
+
+
+
+
+<span>Para usar o gravador de vídeo, use a seguinte command line:</span>
+<pre>produke.exe -demo "minha_demo.dmo" -video "meu_video.avi" -camera #</pre>
+<span>Onde # é o número do jogador que você quer assistir.</span>
+                                </div>
+                            </section>    
+                        </div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

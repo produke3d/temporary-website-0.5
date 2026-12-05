@@ -1,0 +1,10 @@
+@media (pointer: coarse) and (hover: none) {
+
+    /* try to make it not need the responsive class */
+    img.screenshot, img.responsive {
+        width: 100% !important;
+        height: auto !important;
+        box-sizing: border-box !important;
+    }
+
+}

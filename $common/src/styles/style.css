@@ -1,0 +1,145 @@
+select:not(#lang), input:not([type="checkbox"]) {
+    background-color: black;
+    border-radius: 8px;
+    border: 1px solid darkgray;
+    padding: 8px;
+    font-weight: bold;    
+}
+
+input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    min-width: 16px;
+    min-height: 16px;
+    max-width: 16px;
+    max-height: 16px;
+    margin-right: 8px;
+    cursor: pointer;
+    &:checked {
+        accent-color: var(--progold);
+    }
+    & + label {
+        cursor: pointer;
+        line-height: 22px;
+        text-align: center;
+    }
+}
+
+input[type="checkbox"] + label,
+input[type="checkbox"] + label > span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block;
+    max-width: 100%;
+}
+
+button {
+    background-color: var(--progold);
+    border-radius: 8px;
+    height: 42px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    width: 128px;
+    &:hover {
+        background-color: lightgrey;
+    }
+}
+
+label {
+    font-weight: bold;
+}
+
+hr {
+    border-color: gray;
+    width: 100%;
+    border-width: 1px 0 0 0;
+    margin: 0px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--progold);
+    &:hover {
+        color: white;
+    }
+}
+
+p {
+    margin: 0px;
+}
+
+pre {
+    display: inline;
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: 4px 8px;
+    background-color: #1E1E1E;
+    @media (pointer:none), (pointer:coarse) {
+        text-wrap: auto;
+        line-break: anywhere;
+    }
+}
+
+table {
+
+    text-align: center;
+    border-collapse: collapse;
+    
+    /* user-agent override */
+    font-size: 14px;
+
+    thead {
+        background-color: #1C1C1C;
+        font-weight: bold;
+    }
+
+    tr {
+        height: 32px;
+    }
+
+    td, th {
+        border: 1px solid #2C2C2C;
+        padding: 8px;
+    }
+
+    @media (pointer:none), (pointer:coarse) {
+        text-wrap: auto;
+        line-break: loose;
+    }
+
+}
+
+h1, h2, h3, h4, h5 {
+    margin: 0px;
+    position: relative;
+}
+
+iframe {
+    border: 1px solid #2C2C2C;
+    box-shadow: 5px 5px 15px black;
+    border-radius: 10px;
+}
+
+:not(div#menu) ul li:not(:where(div#menu ul li)) {
+
+    &:not(:last-child) {
+        padding-bottom: 16px;
+    }
+
+    &::marker {
+        color: var(--progold);
+        font-size: 1.2em;
+    }
+
+    & ul > li:first-of-type:not(:where(div#menu ul li)) {
+        padding-top: 16px;
+    }
+
+}
+
+/* small hack to fix <pre> overlaping */
+:not(a):not(label):not(h1):not(h2):not(h3):not(h4):not(div#navbar) > span {
+    line-height: 22px;
+}

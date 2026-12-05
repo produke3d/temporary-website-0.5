@@ -1,0 +1,785 @@
+<html lang="pt">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/command-line-arguments/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/para-desenvolvedores/argumentos-de-linha-de-comando/" />
+
+        <!-- metas -->
+        
+        <meta name="description" content="Port de Duke Nukem 3D baseado no xDuke 19.7.1. Você pode jogar com o proDuke no NukemNet.">
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt">Início</a>
+
+                <span class="separator"></span>
+
+                
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/demos/">Acervos</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.5/">Atualizações</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/">Documentação</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/port-+-grp/">Tutoriais</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/segredos-dukais/truques-do-jogo/warps/">Segredos Dukais</a>
+            
+
+            </div>
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>NOVOS MODOS DE JOGO</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/">Team DukeMatch (TDM)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/capture-a-bandeira/">Capture A Bandeira (CTF)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/1-flag-ctf/">1-Flag CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/atk-def-ctf/">ATK/DEF CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/survival/">Survival</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/last-man-standing/">Last Man Standing (LMS)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-lms/">Team LMS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/terminator/">Terminator</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>MELHORIAS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/">Modo Espectador</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-jogabilidade/">Melhorias de Jogabilidade</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-modos-de-time/">Melhorias de Modos de Time</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-do-hud/">Melhorias do HUD</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-qualidade-de-vida/">Melhorias de Qualidade de Vida</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-em-demos/">Melhorias em Demos</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-da-engine/">Melhorias da Engine</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-seguranca/">Melhorias de Segurança</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>MODIFICADORES DO JOGO</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/">NetFlags</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/rebalanceamento-do-arsenal/">Rebalanceamento do Arsenal</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/recursos-legados-restaurados/">Recursos Legados Restaurados</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>CORREÇÕES DE BUGS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/correcoes-de-bugs/correcoes-de-bugs-originais-de-dos/">Correções de Bugs Originais de DOS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/correcoes-de-bugs/correcoes-de-bugs-do-xduke/">Correções de Bugs do xDuke</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>PARA DESENVOLVEDORES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/para-desenvolvedores/argumentos-de-linha-de-comando/">Argumentos de Linha de Comando</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/para-desenvolvedores/construtor-de-argumentos/">Construtor de Argumentos</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content">
+<h1>Argumentos de Linha de Comando</h1><hr>
+
+<style>
+    table {
+        font-family: monospace;
+
+        tbody {
+            tr {
+                td:first-child {
+                    text-align: right;
+                    font-weight: bold;
+                    padding-right: 16px;
+                    vertical-align: top;
+                }
+
+                td:last-child {
+                    text-align: left;
+                    padding-left: 16px;
+                }
+            }
+        }
+    }
+</style>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>ARGUMENTO</span>
+            </th>
+            <th>
+                
+                <span>DESCRIÇÃO</span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>/&#8203;c#</td>
+            <td>
+                
+                <span>
+                    define o modo de jogo, onde # é o modo de jogo<br>
+                    1 = Dukematch (DM)<br>
+                    2 = COOP<br>
+                    3 = Team Dukematch (TDM)<br>
+                    4 = Catch The Flag (CTF)<br>
+                    5 = 1-Flag CTF (1FCTF)<br>
+                    6 = ATK/&#8203;DEF CTF (ADCTF)<br>
+                    7 = Survival<br>
+                    8 = Last Man Standing (LMS)<br>
+                    9 = Team Last Man Standing (TLMS)<br>
+                    10 = Terminator<br>
+                </span>
+            </td>
+        </tr>
+
+        <tr>
+            <td>/&#8203;y##</td>
+            <td>
+                
+                <span>define o limite de pontuação, onde ## é o numero de pontos [1-99]</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;k###</td>
+            <td>
+                
+                <span>define o limite de tempo, onde ### é um numero em minutos, maximo de 240 (4
+                    horas)</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;e#</td>
+            <td>
+                
+                <span>define a quantidade de vidas extras, onde # é o número de vidas extras [0-9]</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;netflagsA#</td>
+            <td>
+                <span>
+                    
+                    <span>habilita e desabilita varios recursos do jogo, onde # é um bitfield, cada bit
+                        corresponde a um recurso, você precisa somar os valores para combina-los:</span><br>
+                    <br>
+                    1 = <span>Armas Pegáveis Apenas Uma
+                        Vez</span><br>
+                    2 = <span>Monstros Renascem</span><br>
+                    4 = <span>Itens Reaparecem</span><br>
+                    8 = <span>Inventário Reaparece</span><br>
+                    16 = <span>Marcadores</span><br>
+                    32 = <span>Sem Monstros no Mapa</span><br>
+                    64 = <span>Sem Cartões no Mapa</span><br>
+                    128 = <span>Habilitar Switches Exclusivos de
+                        MP</span><br>
+                    256 = <span>Habilitar Itens Exclusivos de
+                        MP</span><br>
+                    512 = <span>[COOP/&#8203;TEAMS] Fogo
+                        Amigo</span><br>
+                    1024 = <span>[COOP/&#8203;TEAMS] Mira
+                        Automática nos Aliados</span><br>
+                    2048 = <span>[COOP/&#8203;TEAMS] Sons
+                        Globais de Aliados</span><br>
+                    4096 = <span>[COOP/&#8203;TEAMS]
+                        Desativar Spycam/&#8203;Visão de mapa</span><br>
+                    8192 = <span>Mapa Revelado</span><br>
+                    16384 = <span>Sem Saída do Mapa</span><br>
+                    32768 = <span>Sem Nomes de Alvos</span><br>
+                    65536 = <span>Sempre Derrubar Arma ao
+                        Morrer</span><br>
+                    131072 = <span>Forçar Renascimento</span><br>
+                    262144 = <span>[PVP] Renascer Mais
+                        Distante</span><br>
+                    524288 = <span>[TEAMS] Pontos de
+                        Renascimento de Time Misturados</span><br>
+                    1048576 = <span>Números de Dano</span><br>
+                    2097152 = <span>[COOP/&#8203;TEAMS/&#8203;TERM]
+                        Informações Sobre a Cabeça</span><br>
+                    4194304 = <span>[COOP/&#8203;TEAMS/&#8203;TERM]
+                        Contornos</span><br>
+                    8388608 = <span>[CTF] Contorno nas
+                        Bandeiras</span><br>
+                    16777216 = <span>[CTF] Bandeira Retorna
+                        Instantaneamente</span><br>
+                    33554432 = <span>[CTF] Bandeira se
+                        Autodestrói</span><br>
+                    67108864 = <span>Forçar Gameover ao Virar
+                        Espectador</span><br>
+                    134217728 = <span>Chat de Escpectadores
+                        Isolado</span><br>
+                    268435456 = <span>[COOP] Cartões
+                        Compartilhados</span><br>
+                    536870912 = <span>[SURV/&#8203;TLMS] Vidas
+                        Compartilhadas</span><br>
+                    1073741824 = <span>[COOP] Continuidade de
+                        Episodio</span><br>
+                    <br>
+                    
+                    <span>por exemplo: se você quiser jogar com "Sem Saída Do Mapa" e "Forçar Renascimento",
+                        você deve utilizar o argumento -netflagsA24576 (8192 + 16384)</span>
+                </span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;netflagsB#</td>
+            <td>
+                <span>
+                    
+                    <span>habilita e desabilita varios recursos do jogo, onde # é um bitfield, cada bit
+                        corresponde a um recurso, você precisa somar os valores para combina-los:</span><br>
+                    <br>
+                    1 = <span>[TEAMS] Tripbombs
+                        Coloridas</span><br>
+                    2 = <span>[CTF] Sem Steroids Com
+                        Bandeira</span><br>
+                    4 = <span>[CTF] Sem Jetpack Com
+                        Bandeira</span><br>
+                    8 = <span>[TERM] Sem Jetpack
+                        Infinito</span><br>
+                    16 = <span>[TERM] Sem Imunidade à
+                        Shrinker</span><br>
+                    32 = <span>[TERM] Sem Fraqueza à
+                        Freezer</span><br>
+                    <br>
+                    
+                    <span>por exemplo: se você quiser jogar com "[TEAMS] Tripbombs Coloridas" e "[TERM] Sem
+                        Jetpack Infinito", você deve utilizar o argumento -netflagsB9 (1 + 8)</span>
+                </span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;netflagsC#</td>
+            <td>
+                <span>
+                    
+                    <span>habilita e desabilita varios recursos do jogo, onde # é um bitfield, cada bit
+                        corresponde a um recurso, você precisa somar os valores para combina-los:</span><br>
+                    <br>
+                    1 = <span>Rebalanceamento Do Arsenal</span><br>
+                    2 = <span>Laser Invisivel Sem
+                        Nightvision</span><br>
+                    4 = <span>Freezer Não Danifica O
+                        Dono</span><br>
+                    8 = <span>Cameras Destrutíveis</span><br>
+                    16 = <span>[1.3D] Chute Duplo</span><br>
+                    32 = <span>[1.3D] Sem Expander</span><br>
+                    64 = <span>Corrigir Tripbombs Em
+                        Rampas</span><br>
+                    128 = <span>[DOS] Bugs de Início
+                        de Mapa</span><br>
+                    256 = <span>[DOS] Fogo Amigo desconsidera
+                        a si mesmo</span><br>
+                    512 = <span>[DOS] Pode Renascer
+                        Afogado</span><br>
+                    1024 = <span>[DOS] Estados Inválidos de
+                        Encolhimento</span><br>
+                    2048 = <span>[DOS] Detecção de Hit
+                        da Shrinker com Erro</span><br>
+                    4096 = <span>[DOS] Explosao da
+                        Expander com Erro no Dono</span><br>
+                    8192 = <span>[DOS] Bugs de Troca de
+                        Arma</span><br>
+                    16384 = <span>[DOS] Bugs de Troca de
+                        Player Morto</span><br>
+                    32768 = <span>[DOS] Nightvision
+                        Inútil</span><br>
+                    65536 = <span>[DOS]
+                        Detecção Bugada de RPGs Automiradas</span><br>
+                    <br>
+                    
+                    <span>por exemplo: se você quiser jogar com "Laser Invisivel Sem Nightvision" e "[1.3D]
+                        Chute Duplo", você deve utilizar o argumento -netflagsC18 (2 + 16)</span>
+                </span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;weapflags####</td>
+            <td>
+                <span>
+                    
+                    <span>inicia a partida com as armas selecionadas, onde #### é um bitfield, cada bit
+                        corresponde a uma arma, você deve somar cada bit para combina-los:</span><br>
+                    <br>
+                    1 = Pistol<br>
+                    2 = Shotgun<br>
+                    4 = Chaingun<br>
+                    8 = RPG<br>
+                    16 = Pipebomb<br>
+                    32 = Shrinker<br>
+                    64 = Devastator<br>
+                    128 = Tripbomb<br>
+                    256 = Freezer<br>
+                    512 = + Full Ammo<br>
+                    1024 = Expander<br>
+                    <br>
+                    
+                    <span>por exemplo: se você quiser iniciar com a Shotgun e com a RPG, use o argumento
+                        -weapflags10 (2 + 8)</span>
+                </span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;invflags####</td>
+            <td>
+                <span>
+                    
+                    <span>inicia a partida com os items selecionadas, onde #### é um bitfield, cada bit
+                        corresponde a um item, você deve somar cada bit para combina-los:</span><br>
+                    <br>
+                    1 = Key Cards<br>
+                    2 = Medkit<br>
+                    4 = Steroids<br>
+                    8 = Holoduke<br>
+                    16 = Jetpack<br>
+                    32 = Nightvision<br>
+                    64 = Scuba Gear<br>
+                    128 = Boots<br>
+                    256 = Armor<br>
+                    512 = Atomic Health 1<br>
+                    1024 = Atomic Health 2<br>
+                    <br>
+                    
+                    <span>por exemplo: se você quiser iniciar com Steroids e com 150 de vida, use o argumento
+                        -invflags516 (4 + 512)</span>
+                </span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;teampicker</td>
+            <td>
+                
+                <span>Exibe um seletor de times no terminal antes do jogo começar.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;lockoptions</td>
+            <td>
+                
+                <span>Trava os jogadores de trocaram as netplay options. Apenas um jogador pode utilizar esse
+                    argumento.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;lockplayers</td>
+            <td>
+                
+                <span>Trava os jogadores de trocarem seus nomes, cor e time. Apenas um jogador pode utilizar
+                    esse argumento.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;disableautoaim</td>
+            <td>
+                
+                <span>Desabilita o autoaim, todos os jogadores precisam votar sim para o jogo iniciar.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;exploitmode</td>
+            <td>
+                
+                <span>Habilita o pato mode, todos os jogadores precisam votar sim para o jogo iniciar.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;allowmods</td>
+            <td>
+                
+                <span>Habilita o modo de modificações, todos os jogadores precisam votar sim para o jogo
+                    iniciar.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>-color #</td>
+            <td>
+                
+                <span>Define sua cor, onde # é o indice de uma cor [1-16]</span>
+            </td>
+        </tr>
+        <tr>
+            <td>-team #</td>
+            <td>
+                
+                <span>Define seu time, onde # é o indice de um time [1-4]</span>
+            </td>
+        </tr>
+        <tr>
+            <td>-spec</td>
+            <td>
+                
+                <span>Entra no jogo como espectador.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>-master</td>
+            <td>
+                
+                <span>Força o jogador ser o jogador 0 (usefull for /&#8203;i0)</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>-video #</span>
+                <br>
+                <span>-demo #</span>
+                <br>
+                <span>-camera #</span>
+            </td>
+            <td>
+                
+                <span>Grava um vídeo da demo selecionada.</span>
+            </td>
+        </tr>
+        <tr>
+            <th colspan="2">
+                <h3>
+                    <span>ARGUMENTOS PADRÃO DO JOGO</span>
+                </h3>
+            </th>
+        </tr>
+        <tr>
+            <td>/&#8203;?</td>
+            <td>
+                
+                <span>Exibe a mensagem de ajuda.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;a</td>
+            <td>
+                
+                <span>Habilita a IA dos BOTs.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;dFILE</td>
+            <td>
+                
+                <span>Inicia a reprodução de uma demo, onde FILE é o caminho de um arquivo
+                    <pre>.dmo</pre>.
+                </span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;f#</td>
+            <td>
+                
+                <span>Envia menos pacotes (1, 2, 4) (apenas multiplayer)</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;gFILE</td>
+            <td>
+                
+                <span>Utiliza multiplos arquivos group (precisa ser o ultimo na command line), onde FILE é o
+                    caminho de um arquivo
+                    <pre>.grp</pre>.
+                </span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;i#</td>
+            <td>
+                
+                <span>Network mode (1/&#8203;0) (multiplayer only) (default == 1) (use -master para forçar o jogador
+                    host)</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;l##</td>
+            <td>
+                
+                <span>Mapa do episodeo, onde ## é [1-11]</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;m</td>
+            <td>
+                
+                <span>Sem monstros.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;n#</td>
+            <td>
+                
+                <span>Sem som se # = s. Sem musica se # = m. Removes ambos se # = x</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;q#</td>
+            <td>
+                
+                <span>Quantidade de bots, onde # é o numero total de jogadores na partida [1-15].</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;r</td>
+            <td>
+                
+                <span>Grava demo.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;s#</td>
+            <td>
+                
+                <span>Dificuldade, onde # é [1-4]</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;t#</td>
+            <td>
+                
+                <span>Respawn, 1 = Monstros, 2 = Items, 3 = Inventario, x = Tudo</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;u#########</td>
+            <td>
+                
+                <span>Ordem favorita de armas do usuário (padrão: 3425689071).</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;v#</td>
+            <td>
+                
+                <span>Episodeo, onde # é [1-4].</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;w</td>
+            <td>
+                
+                <span>Coordenadas ligadas.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;xFILE</td>
+            <td>
+                
+                <span>Compile FILE (default GAME.CON)</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;z</td>
+            <td>
+                
+                <span>Pula checagem de memoria.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>/&#8203;#</td>
+            <td>
+                
+                <span>Carrega um jogo salvo (slot 0-9).</span>
+            </td>
+        </tr>
+        <tr>
+            <td>-map FILE</td>
+            <td>
+                
+                <span>Carrega um usermap, onde FILE é o caminho de um arquivo
+                    <pre>.map</pre>.
+                </span>
+            </td>
+        </tr>
+        <tr>
+            <td>-name NAME</td>
+            <td>
+                
+                <span>Define seu nome.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>-net</td>
+            <td>
+                
+                <span>Net mode game.</span>
+            </td>
+        </tr>
+    </tbody>
+</table></div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

@@ -1,0 +1,611 @@
+<html lang="en">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/quality-of-life-improvements/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-qualidade-de-vida/" />
+
+        <!-- metas -->
+        <meta name="description" content="Duke Nukem 3D port based on xDuke 19.7.1. You can play with proDuke on NukemNet.">
+        
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                <a href="https://produke3d.github.io/temporary-website-0.5/en">Home</a>
+                
+
+                <span class="separator"></span>
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/archives/demos/">Archives</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.5/">Changelog</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-dukematch/">Documentation</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/port-+-grp/">Tutorials</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/pro-tips/in-game-tricks/warps/">Pro Tips</a>
+            
+                
+            
+
+            </div>
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>NEW GAME MODES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-dukematch/">Team DukeMatch (TDM)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/catch-the-flag/">Catch The Flag (CTF)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/1-flag-ctf/">1-Flag CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/atk-def-ctf/">ATK/DEF CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/survival/">Survival</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/last-man-standing/">Last Man Standing (LMS)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-lms/">Team LMS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/terminator/">Terminator</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>IMPROVEMENTS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/">Spectator Mode</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/gameplay-improvements/">Gameplay Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/teamplay-improvements/">Teamplay Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/hud-improvements/">HUD Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/quality-of-life-improvements/">Quality of Life Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/demo-improvements/">Demo Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/engine-improvements/">Engine Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/security-improvements/">Security Improvements</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>GAME MODIFIERS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/netflags/">NetFlags</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/arsenal-rebalance/">Arsenal Rebalance</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/restored-legacy-features/">Restored Legacy Features</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>BUG FIXES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/original-dos-bug-fixes/">Original DOS Bug Fixes</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/xduke-bug-fixes/">xDuke Bug Fixes</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>FOR DEVELOPERS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/command-line-arguments/">Command Line Arguments</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/args-builder/">Args Builder</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content"><h1>Quality of Life Improvements</h1><hr>
+
+
+<div>Various improvements at the game menu and command line integrations.</div>
+
+
+                            <section id="score-and-time-limit">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Score and Time Limit <a href="#score-and-time-limit">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>You can define a score or a time limit for a match in the menu <pre>Netplay Options > Score Limit / Time Limit</pre>. Note that the score limit is not compatible with COOP, Survival, LMS and TLMS game modes.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/score-and-time-sliders.png" alt="score-and-time-sliders">
+
+<span>The current score limit for the match are displayed on the top right corner of the screen on yellow. The <a href="#in-game-clock">in-game clock</a> option needs to be enabled for it to show up. Also, note that if a time limit is set, the clock will be colored dark green and will be in countdown mode.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/score-and-time-hud.png" alt="score-and-time-hud">
+
+<span>A banner is displayed and the Duke theme is played when a player reaches the defined score amount or when the time limit is hit. When the banner is displayed, all players scores are blocked, the flag on CTF modes can't be captured, the extra lives amount will not be decreased on respawn and the Terminator status will not be lost when dying. And also, the spycam (coop view) is enabled for everyone.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/score-and-time-banner.png" alt="score-and-time-banner">
+
+<span>If it's a COOP/Survival session with the netflag <pre>[COOP] Episode Continuity</pre> enabled, the color of the clock will be brighter (bright gray or bright green), to better reflect the fact that the elapsed time is cumulative between maps of the same episode.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="user-map-selector">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>User Map Selector <a href="#user-map-selector">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>You can now load an user map directly from the game's menu. In between "Episode 4" and "Episode 1" there will be a new option called <pre>User Map</pre>.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/user-map-menu.png" alt="user map menu" class="screenshot">
+
+<span>Clicking on this new option will show a list of all maps in your configured user maps folder. You can press a character key and the cursor will be positioned at the first entry that begins with that letter.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/user-map-selector.png" alt="user map selector" class="screenshot">
+
+<span>The usermap listing screen can be filtered as well, like the DMO and RTS screens.</span>
+
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/usermap-filter.png" alt="user map filter" class="screenshot">
+
+<span>You can customize where the game looks for usermaps, check the <a href="https://produke3d.github.io/temporary-website-0.5/en/installation/user-maps-folder">configuration guide</a> to learn how to set it up.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="offline-multiplayer">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Offline Multiplayer <a href="#offline-multiplayer">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>If playing offline, you now have the option to start a match with bots via the new menu <pre>New Game > Offline Multiplayer</pre>.</span>
+
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/offline-multiplayer.png" alt="offline-multiplayer" class="screenshot">
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="bots-menu">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>BOTs Menu <a href="#bots-menu">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Now you can configure the BOTs through the menu <pre>Netplay Options > BOTs</pre>.</span>
+
+
+<span>You can set up to 16 bots, enable their AI individually and change their color and team.</span>
+
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/bot-menu.png" alt="bot menu" class="screenshot">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="player-setup">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Player Setup <a href="#player-setup">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Now, under <pre>Options</pre>, there is a new menu called <pre>Player Setup</pre>. You can set your name, team, color and other settings.</span>
+
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/player-setup.png" alt="player-setup" class="screenshot">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="weapon-switch-priority">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Weapon Switch Priority <a href="#weapon-switch-priority">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Now you can toggle the automatic weapon switch as well as set the weapon preference through the menu <pre>Options > Player Setup > Weapon Preference</pre>.</span>
+
+
+<span>The automatic weapon switch (for when picking a new weapon) now has 3 modes:</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>MODE</span>
+                
+            </th>
+            <th>
+                <span>DESCRIPTION</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>OFF</td>
+            <td>
+                <span>When picking a new weapon, the game will NEVER automatically switch to the new one.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>ON</td>
+            <td>
+                <span>In this mode, the game will ALWAYS switch weapons when the weapon you picked is a new one.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>BY PREFERENCE</td>
+            <td>
+                <span>In this mode, the automatic weapon switch will only occur in case the priority of the current weapon is inferior to the new one.</span>
+                
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/weapon-preferences.png" alt="weapon preferences" class="screenshot">
+
+<span>The weapon preference list is relevant in the following cases:</span>
+
+
+<ul>
+    <li>
+        <span>During an automatic empty weapon switch (only use on DOS duke).</span>
+        
+    </li>
+        <li>
+        <span>During an automatic weapon switch when picking a new weapon, if the automatic weapon switch mode is set to <pre>By Preference</pre>.</span>
+        
+    </li>
+    <li>
+        <span>To set the current weapon when (re)spawning. This will be mainly be of relevance in case the current session is using custom <pre>Starting Weapons</pre>, but may be of effect on normal games as well in case Pistol is of lower priority than Knee.</span>
+        
+    </li>
+</ul>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="auto-screenshots">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Auto Screenshots <a href="#auto-screenshots">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>You can configure the game to take screenshots automatically based on some triggers through the menu <pre>OPTIONS > DEMO/SPEC SETUP > AUTO SCREENSHOT TRIGGERS...</pre>.</span>
+
+
+<span>You can also toggle them on/off or enable them only for netplay matches on <pre>OPTIONS > DEMO/SPEC SETUP > AUTO SCREENSHOTS [OFF/ON/NETPLAY ONLY]</pre>.</span>
+
+
+<span>The screenshot will be saved in the screenshots folder with the corresponding trigger suffix.</span>
+
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/auto-screenshots.png" alt="auto screenshots menu" class="screenshot">
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>TRIGGER</span>
+                
+            </th>
+            <th>
+                <span>DESCRIPTION</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>SCORE SCREEN</td>
+            <td>
+                <span>Takes a screenshot when displaying the score screen tally.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>LIMIT HIT</td>
+            <td>
+                <span>Takes a screenshot when the score limit is hit.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>QUIT</td>
+            <td>
+                <span>Takes a screenshot when a player quits from the match.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>NUKEBUTTON</td>
+            <td>
+                <span>Takes a screenshot when a player hits the nuke button.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>PAUSE</td>
+            <td>
+                <span>Takes a screenshot when a player pauses the game.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>UNPAUSE</td>
+            <td>
+                <span>Takes a screenshot when a player unpauses the game.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>AVERAGE LAG</td>
+            <td>
+                <span>Takes a screenshot when any player's ping is average (every 5 seconds).</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>HIGH LAG</td>
+            <td>
+                <span>Takes a screenshot when any player's ping is high (every 5 seconds).</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>KILL</td>
+            <td>
+                <span>Takes a screenshot when you kill another player.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>DEATH</td>
+            <td>
+                <span>Takes a screenshot when another player kills you.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>OBITUARY</td>
+            <td>
+                <span>Takes a screenshot when any player dies.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>FLAG TAKEN</td>
+            <td>
+                <span>Takes a screenshot when a flag is taken.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>FLAG DROPPED</td>
+            <td>
+                <span>Takes a screenshot when a flag is dropped.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>FLAG RETURNED</td>
+            <td>
+                <span>Takes a screenshot when a flag is returned.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>FLAG DELIVERED</td>
+            <td>
+                <span>Takes a screenshot when a flag is delivered.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>GAMEOVER</td>
+            <td>
+                <span>Takes a screenshot when a player runs out of lives.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>TERMINATOR</td>
+            <td>
+                <span>Takes a screenshot when a player becomes the Terminator.</span>
+                
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="macro-editor">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Macro Editor <a href="#macro-editor">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>You can edit your macros in the menu <pre>Options > Player Setup > Combat Macros</pre>.</span>
+
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/macro-editor.png" alt="macro editor" class="screenshot">
+                                </div>
+                            </section>    
+                        </div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

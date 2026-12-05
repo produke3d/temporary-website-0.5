@@ -1,0 +1,13 @@
+div.credits {
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    width: 100%;
+    span {
+        width: 100%;
+        display: block;
+        &:first-of-type {
+            text-align: right;
+        }
+    }
+}

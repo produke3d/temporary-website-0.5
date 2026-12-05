@@ -1,0 +1,417 @@
+<html lang="pt">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.5/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.5/" />
+
+        <!-- metas -->
+        
+        <meta name="description" content="Port de Duke Nukem 3D baseado no xDuke 19.7.1. Você pode jogar com o proDuke no NukemNet.">
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt">Início</a>
+
+                <span class="separator"></span>
+
+                
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/demos/">Acervos</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.5/">Atualizações</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/">Documentação</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/port-+-grp/">Tutoriais</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/segredos-dukais/truques-do-jogo/warps/">Segredos Dukais</a>
+            
+
+            </div>
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>ATUALIZAÇÕES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.5/">Alpha 0.5</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.4/">Alpha 0.4</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.3.1/">Alpha 0.3.1</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.3/">Alpha 0.3</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.2/">Alpha 0.2</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.1/">Alpha 0.1</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content">
+<h1>Alpha 0.5</h1><hr>
+
+<h3>
+    
+    <span>?? de Dezembro de 2026</span>
+</h3>
+
+<a href="https://produke3d.github.io/temporary-website-0.5/$common/res/download/produke-alpha-v0.5.zip" download="produke-alpha-v0.5.zip">
+    <div class="flex-columns flex-gap-16 flex-align-items-center">
+        <img style="width: 16px;" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/zip.png" alt="produke-alpha-v0.5.zip">
+        produke-alpha-v0.5.zip
+    </div>
+</a>
+
+
+<span>Saudações dukais a todos, a v0.5 está lançada! Essa versão possui 2 novas funcionalidades principais: <strong>modo espectador</strong> e o <strong>modo de câmera livre</strong> (para ser usado com o modo espectador ou com o visualizador de demos). Finalmente agora há uma solução para evitar o uso de cores do duke duplicadas. Há também outras melhorias como também correções de bugs.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/updates/produke-0.5.png" alt="produke-0.5">
+
+<h2>
+    
+    <span>Novas Funcionalidades</span>
+</h2>
+
+<ul>        
+    <li>
+        
+        <span>Modo espectador implementado! Agora você pode assistir a partidas sem participar. Você pode até mesmo juntar-se ao meio de uma partida ou voltar ao modo espectador sem precisar reiniciar o jogo.</span>
+    </li>
+    <li>
+        
+        <span>Modo de câmera livre implementado! Agora você pode se mover livremente pelo mapa do jogo enquanto estiver no modo espectador ou também durante a reprodução de demos.</span>
+    </li>
+    <li>
+        
+        <span>O chat do jogo agora possui opções de remetente para jogadores ativos ou jogadores espectadores.</span>
+    </li>
+    <li>
+        
+        <span>O modo F7 (terceira pessoa) agora é chamado de CHASECAM, e, durante uma reprodução de demo ou ao estar como espectador, ele será um ativado de forma global ao invés de ativável em separado para cada player. Quando acionado, será possível dar zoom in/out com a rodinha do mouse, como também orbitar em volta do player com os movimentos do mouse.</span>
+    </li>
+    <li>
+        
+        <span>A opção para (des)ligar a musica agora tem uma terceira opção chamada DEMO/SPEC, que ligará a musica SOMENTE quando não estiver ativamente jogando. Provavelmente um recurso bem nichado, mas é útil para quem gosta das musicas do jogo porém se ve forçado a desabilitá-las para não atrapalhar nas partidas online.</span>
+    </li>
+
+    <li>
+        
+        <span>Nos modos de jogo PVP, a ordem inicial de nascimento dos jogadores será randomicamente misturada no início da partida (e.g. partida 1 conta 1 na Hollywood Holocaust, Jogador 1 poderá nascer no banheiro e, nesse caso, o Jogador 2 nascerá no topo do prédio).</span>
+    </li>
+
+    <li>
+        
+        <span>Nos modos de jogo Survival, LMS e TLMS, a quantidade de vidas de um playuer será exibido no overhead info (visor de informações).</span>
+    </li>
+
+    <li>
+        
+        <span>Nova opção em VIDEO SETUP para setar o FOV.</span>
+    </li>    
+    <li>
+        
+        <span>Nova netflag chamada de Continuidade de Episodio, especialmente feita para os modos de jogo COOP e Survival. Quando ativada, a pontuação dos jogadores (monstros mortos + dano inflingido) e as vidas extras dos jogadores (no caso do SURVIVAL) NÃO serão resetadas ao passar de um mapa para outro. Além disso, o limite de tempo também será para o episodio como um todo, ao invés de ser por mapa.</span>
+    </li>
+    <li>
+        
+        <span>A antiga netflag <pre>[T/LMS] Spycam limitada em gameover</pre> foi retrabalhada, passando a ter novos efeitos e a se chamar<pre>Forçar Gameover ao Virar Espectador</pre>. Quando ativada, espectadores não poderão entrar numa partida em andamento. Para poder entrar de volta na partida, será necessário postergar essa mudança para a próxima patida.</span>
+    </li>
+    <li>
+        
+        <span>A antiga netflag <pre>[T/LMS] Chat limitado em gameover</pre> foi retrabalhada, passando a ter novos efeitos e a se chamar <pre>Chat de espectadores restrito</pre>. Quando ativada, espectadores e jogadores não poderão conversar entre si.</span>
+    </li>    
+</ul>
+
+<h2>
+    
+    <span>Melhorias</span>
+</h2>
+
+<ul>
+    <li>
+        
+        <span>A opção DISABLE PLAYER COLORS [ON/OFF] foi transformada para PLAYER COLORS [CLASSIC/FORCE UNIQUE/UNRESTRICTED]. Lembre-se de que essa é uma opção local, então as cores dos jogadores podem ser exibidas de forma diferente para diferentes usuários.</span>
+    </li>
+    <li>
+        
+        <span>Telas de votação do inicio de jogo (ex: /exploitmode) terão agora uma contagem regressiva que aceita automaticamente quando a contagem acabar.</span>
+    </li>
+    <li>
+        
+        <span>A barra de pontuação moderna agora automaticamente reordena os jogadores por sua pontução (jogadores com pontuaçoes mais altas ficam em cima e os com pontuaçoes baixas ficam abaixo).</span>
+    </li>
+    <li>
+        
+        <span>A barra de pontuação moderna agora mostra as contagens de KILLS e de SECRETS, se nos modos COOP ou Sobrevivência.</span>
+    </li>
+    <li>
+        
+        <span>A barra de pontuação moderna agora mostrará um indicador à esquerda do nome dos jogadores que estejam sendo "filtrados" pelo atalho de chat em uso. Além disso, também será mostrado o ID do jogador à esquerda do seu nome quando o usuário pretender mandar uma mensagem privada.</span>
+    </li>
+    <li>
+        
+        <span>No modo de jogo ADCTF, a pontuação do time de defesa agora será exibida como --- ao invés de 0.</span>
+    </li>
+    <li>
+        
+        <span>Sistema das mensagems de quotes foi melhorado. Agora existem as quotes globais (e.g. "Brightness Level: Six") e as quotes locais (e.g. "Used Steroids"). As globais tem precedência sobre as locais, e apenas as globais serão exibidas durante o modo Câmera livre. Além disso, as mensagens clássicas de frag agora estão devidamente separadas por jogador.</span>
+    </li>
+    <li>
+        
+        <span>Ao adicionar um novo BOT pelo menu, a próxima entrada tentará manter os mesmos valores confirmados na entrada adicionada/modificada anteriormente.</span>
+    </li>
+    <li>
+        
+        <span>O menu RECORDING SETUP foi renomeado para DEMO/SPEC SETUP, pois ele agora possui várias opções relacionadas não só com Demos, mas também com o modo espectador. Vários itens dentro dele também foram reordenados.</span>
+    </li>
+    <li>
+        
+        <span>Existe agora uma opção de (des)ativação global de AUTO SCREENSHOTS, que possui também uma nova opção NETPLAY ONLY para somente tirar os auto screenshots em partidas online.</span>
+    </li>
+    <li>
+        
+        <span>A ordem das funções de teclas dentro do menu KEYBOARD SETUP foram reordenadas para fazerem mais sentido.</span>
+    </li>
+    <li>
+        
+        <span>A opção TO TEAM foi removida do CHAT MODE, pois era inútil. Além disso, a opção foi renomeada para SIMPLIFIED CHAT, com as opções [OFF/ON].</span>
+    </li>
+    <li>
+        
+        <span>As telas de listagem de arquivos agora atualizam automaticamente quando você as abre.</span>
+    </li>
+</ul>
+
+<h2>
+    
+    <span>Correções de Bugs (do proDuke 0.4)</span>
+</h2>
+
+<ul>
+    <li>
+        
+        <span>Pausar o jogo agora parará o relógio, caso estiver jogando com limite de tempo.</span>
+    </li>
+    <li>
+        
+        <span>Apertar para a esquerda ou direita no menu WEAPON PREFFERENCE agora irá funcionar corretamente.</span>
+    </li>
+    <li>
+        
+        <span>Ao iniciar um novo jogo em multiplayer sem parametros de mapa (e.g. quando o jogo começa com o menu aberto e com o fundo alienígena verde), o jogo não irá mais acusar falsamente um Out Of Sync.</span>
+    </li>
+    <li>
+        
+        <span>Linha de comando -color agora funciona corretamente com as cores 13, 14, 15 e 16.</span>
+    </li>
+    <li>
+        
+        <span>Não haverá mais falso positivos para RPGs "auto-aimadas" com bug na detecção de hit na lista de obituários.</span>
+    </li>
+    <li>
+        
+        <span>As informações dos jogadores (ex: cor, time, nome) agora serão corretamente sincronizadas para todos no momento da transição de mapa que ocorra por avanço normal de mapa (ex: aperto de nukebutton).</span>
+    </li>
+    <li>
+        
+        <span>Os novos traçados das pipebombs do FORCE OUTLINES foi removido pois estava resultando em perda de sincronia na reprodução de demos.</span>
+    </li>
+    <li>
+        
+        <span>Corrigido um bug onde os sprites de efeitos de frame (rastro) estavam sendo renderizados incorretamente.</span>
+    </li>
+    <li>
+        
+        <span>Corrigido um bug onde a alinhamento dos caracteres de informações sobre a cabeça estava incorreto.</span>
+    </li>
+</ul>
+
+<h2>
+    
+    <span>Correções de Bugs Originais (do DOS)</span>
+</h2>
+
+<ul>
+    <li>
+        
+        <span>Agora o jogador mais proximo que matar um monstro corretamente receberá a kill, ao invés de ir para o jogador mais proximo (ou, sempre ser atribuida ao pjogador local, no caso do RECON).</span>
+    </li>   
+</ul>
+
+<hr>
+
+
+<span>Durante o desenvolvimento desta atualização, o level designer de Duke Nukem 3D Richard "Levelord" Gray faleceu aos 68 anos no dia 12 de outubro de 2026. Ele criou alguns dos <a href="https://dukenukem.fandom.com/wiki/Levels_in_Duke_Nukem_3D">mapas mais icônicos</a> do jogo, como: The Abyss, L.A. Rumble e Hotel Hell. Seu trabalho permanecerá para sempre em nossas memórias. Que ele descanse em paz.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/updates/levelord.jpg" alt="levelord"></div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

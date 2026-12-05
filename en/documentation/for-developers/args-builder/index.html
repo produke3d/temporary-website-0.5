@@ -1,0 +1,1052 @@
+<html lang="en">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/args-builder/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/para-desenvolvedores/construtor-de-argumentos/" />
+
+        <!-- metas -->
+        <meta name="description" content="Duke Nukem 3D port based on xDuke 19.7.1. You can play with proDuke on NukemNet.">
+        
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                <a href="https://produke3d.github.io/temporary-website-0.5/en">Home</a>
+                
+
+                <span class="separator"></span>
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/archives/demos/">Archives</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.5/">Changelog</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-dukematch/">Documentation</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/port-+-grp/">Tutorials</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/pro-tips/in-game-tricks/warps/">Pro Tips</a>
+            
+                
+            
+
+            </div>
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>NEW GAME MODES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-dukematch/">Team DukeMatch (TDM)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/catch-the-flag/">Catch The Flag (CTF)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/1-flag-ctf/">1-Flag CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/atk-def-ctf/">ATK/DEF CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/survival/">Survival</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/last-man-standing/">Last Man Standing (LMS)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-lms/">Team LMS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/terminator/">Terminator</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>IMPROVEMENTS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/">Spectator Mode</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/gameplay-improvements/">Gameplay Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/teamplay-improvements/">Teamplay Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/hud-improvements/">HUD Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/quality-of-life-improvements/">Quality of Life Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/demo-improvements/">Demo Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/engine-improvements/">Engine Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/security-improvements/">Security Improvements</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>GAME MODIFIERS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/netflags/">NetFlags</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/arsenal-rebalance/">Arsenal Rebalance</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/restored-legacy-features/">Restored Legacy Features</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>BUG FIXES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/original-dos-bug-fixes/">Original DOS Bug Fixes</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/xduke-bug-fixes/">xDuke Bug Fixes</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>FOR DEVELOPERS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/command-line-arguments/">Command Line Arguments</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/args-builder/">Args Builder</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content"><h1>Args Builder</h1><hr>
+
+
+<div class="flex-rows flex-gap-32">
+
+    <div class="flex-columns flex-gap-16">
+        <div class="flex-rows flex-gap-16 flex-grow">
+            <h4>ARGUMENTS</h4>
+            <input type="text" id="arguments" value="" disabled>
+        </div>
+        <div class="flex-rows flex-gap-16">
+            <h4>&nbsp;</h4>
+            <button id="copy" class="copy" style="height: 36px; width: 256px;">
+                <span class="copy">COPY ALL ARGUMENTS</span>
+                
+                <span class="copied">✓ COPIED TO CLIPBOARD!</span>
+                
+            </button>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="flex-rows flex-gap-32 padding-32" style="border: 1px solid var(--progold); border-radius: 10px;">
+
+        <h2>USER SIDE ARGUMENTS</h2>
+
+        <div class="flex-columns flex-gap-16 flex-auto">
+            <div class="flex-rows flex-gap-16">
+                <div class="flex-columns flex-gap-16">
+                    <h4>NAME</h4>
+                </div>
+                <input class="arg" type="text" id="name" value="" maxlength="10" />
+            </div>
+            <div class="flex-rows flex-gap-16">
+                <div class="flex-columns flex-gap-16">
+                    <h4>COLOR</h4>
+                </div>
+                <select class="arg" id="color">
+                    <option value="0">Auto</option>
+                    <option value="1">Blue</option>
+                    <option value="2">Red</option>
+                    <option value="3">Green</option>
+                    <option value="4">Gray</option>
+                    <option value="5">Dark Gray</option>
+                    <option value="6">Dark Green</option>
+                    <option value="7">Brown</option>
+                    <option value="8">Dark Blue</option>
+                    <option value="9">Bright Red</option>
+                    <option value="10">Dark Brown</option>
+                    <option value="11">Cement</option>
+                    <option value="12">Black</option>
+                    <option value="13">Off White</option>
+                    <option value="14">Orange</option>
+                    <option value="15">Yellow</option>
+                    <option value="16">Purple</option>
+                </select>
+            </div>
+            <div class="flex-rows flex-gap-16">
+                <div class="flex-columns flex-gap-16">
+                    <h4>TEAM</h4>
+                </div>
+                <select class="arg" id="team">
+                    <option value="0">---</option>
+                    <option value="1">Blue</option>
+                    <option value="2">Red</option>
+                    <option value="3">Green</option>
+                    <option value="4">Brown</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="flex-columns flex-gap-16 flex-auto">
+            <div class="flex-rows flex-gap-16">
+                <div class="flex-columns flex-gap-16">
+                    <label class="el-switch">
+                        <input type="checkbox" class="arg" id="r" />
+                        <span class="el-switch-style"></span>
+                        <label for="r">RECORD DEMO</label>
+                    </label>
+                </div>
+            </div>
+            <div class="flex-rows flex-gap-16">
+                <label class="el-switch">
+                    <input type="checkbox" class="arg" id="spec" />
+                    <span class="el-switch-style"></span>
+                    <label for="spec">SPECTATOR</label>
+                </label>
+            </div>
+            <div class="flex-rows flex-gap-16">
+                <!-- placeholder -->
+            </div>
+        </div>
+
+        <div class="flex-columns flex-gap-16 flex-auto">
+            <div class="flex-rows flex-gap-16">
+                <label class="el-switch">
+                    <input type="checkbox" class="arg" id="exploitmode" />
+                    <span class="el-switch-style"></span>
+                    <label for="exploitmode">EXPLOIT MODE</label>
+                </label>
+            </div>
+            <div class="flex-rows flex-gap-16">
+                <label class="el-switch">
+                    <input type="checkbox" class="arg" id="allowmods" />
+                    <span class="el-switch-style"></span>
+                    <label for="allowmods">ALLOW MODS</label>
+                </label>
+            </div>
+            <div class="flex-rows flex-gap-16">
+                <label class="el-switch">
+                    <input type="checkbox" class="arg" id="disableautoaim" />
+                    <span class="el-switch-style"></span>
+                    <label for="disableautoaim">DISABLE AUTOAIM</label>
+                </label>
+            </div>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <div class="flex-columns flex-gap-16 flex-auto">
+        <div class="flex-rows flex-gap-16">
+            <div class="flex-columns flex-gap-16">
+                <h4>GAME MODE</h4>
+            </div>
+            <select class="arg" id="c">                    
+                <option value="0">---</option>
+                <option value="1">Dukematch (DM)</option>
+                <option value="2">COOP</option>
+                <option value="3">Team Dukematch (TDM)</option>
+                <option value="4">Catch The Flag (CTF)</option>
+                <option value="5">1-Flag CTF (1FCTF)</option>
+                <option value="6">ATK/DEF CTF (ADCTF)</option>
+                <option value="7">Survival</option>
+                <option value="8">Last Man Standing (LMS)</option>
+                <option value="9">Team Last Man Standing (TLMS)</option>
+                <option value="10">Terminator</option>
+            </select>
+        </div>
+        <div class="flex-rows flex-gap-16">
+            <div class="flex-columns flex-gap-16">
+                <h4>SKILL</h4>
+            </div>
+            <select class="arg" id="s">
+                <option value="0">---</option>
+                <option value="1">Piece Of Cake</option>
+                <option value="2">Let's Rock</option>
+                <option value="3">Come Get Some</option>
+                <option value="4">Damn I'm Good</option>
+            </select>
+        </div>
+        <div class="flex-rows flex-gap-16">
+            <div class="flex-columns flex-gap-16">
+                <h4>BOTS</h4>
+            </div>
+            <input class="arg" type="number" id="q" step="1" min="0" max="15" value="0" />
+        </div>
+    </div>
+
+    <div class="flex-columns flex-gap-16 flex-auto">
+        <div class="flex-rows flex-gap-16">
+            <div class="flex-columns flex-gap-16">
+                <h4>FRAG LIMIT</h4>
+            </div>
+            <input class="arg" type="number" id="y" step="1" min="0" max="99" value="0" />
+        </div>
+        <div class="flex-rows flex-gap-16">
+            <div class="flex-columns flex-gap-16">
+                <h4>TIME LIMIT</h4>
+            </div>
+            <input class="arg" type="number" id="k" step="1" min="0" max="240" value="0" />
+        </div>
+        <div class="flex-rows flex-gap-16">
+            <div class="flex-columns flex-gap-16">
+                <h4>EXTRA LIVES</h4>
+            </div>
+            <input class="arg" type="number" id="e" step="1" min="0" max="9" value="0" />
+        </div>
+    </div>
+
+    <div class="flex-columns flex-gap-16 flex-auto">
+        <div class="flex-rows flex-gap-16">
+            <div class="flex-columns flex-gap-16">
+                <label class="el-switch">
+                    <input type="checkbox" class="arg" id="teampicker" />
+                    <span class="el-switch-style"></span>
+                    <label for="teampicker">TEAM PICKER</label>
+                </label>
+            </div>
+        </div>
+        <div class="flex-rows flex-gap-16">
+            <div class="flex-columns flex-gap-16">
+                <label class="el-switch">
+                    <input type="checkbox" class="arg" id="a" />
+                    <span class="el-switch-style"></span>
+                    <label for="a">ENABLE BOT AI</label>
+                </label>
+            </div>
+        </div>
+        <div class="flex-rows flex-gap-16">
+            <!-- placeholder -->
+        </div>
+    </div>
+
+    <div class="flex-columns flex-gap-16 flex-auto">
+        <div class="flex-rows flex-gap-16">
+            <div class="flex-columns flex-gap-16">
+                <label class="el-switch">
+                    <input type="checkbox" class="arg" id="lockoptions" />
+                    <span class="el-switch-style"></span>
+                    <label for="lockoptions">LOCK OPTIONS</label>
+                </label>
+            </div>
+        </div>
+        <div class="flex-rows flex-gap-16">
+            <div class="flex-columns flex-gap-16">
+                <label class="el-switch">
+                    <input type="checkbox" class="arg" id="lockplayers" />
+                    <span class="el-switch-style"></span>
+                    <label for="lockplayers">LOCK PLAYERS</label>
+                </label>
+            </div>
+        </div>
+        <div class="flex-rows flex-gap-16">
+            <div class="flex-columns flex-gap-16">
+                <label class="el-switch">
+                    <input type="checkbox" class="arg" id="lockspecs" />
+                    <span class="el-switch-style"></span>
+                    <label for="lockspecs">LOCK SPECS</label>
+                </label>
+            </div>
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="flex-columns flex-gap-16 flex-auto">
+        <div class="flex-rows flex-gap-16">
+            <h4>NETFLAGS PRESETS</h4>
+            <select id="preset">                    
+                <option value="---">---</option>
+                <option value="classic" selected>Classic</option>
+                <option value="alternative">Alternative</option>
+                <option value="modern">Modern</option>
+                <option value="hardcore">Hardcore</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="flex-columns flex-gap-16">
+
+        <!-- netflags a -->
+        <div class="flex-rows flex-gap-16">
+
+            <div class="flex-columns flex-gap-16">
+                <h4>NETFLAGS A</h4>
+            </div>
+            
+            <div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-1" title="1" data-flag="netflagsA">
+                    <label for="netflagA-1" title="1">
+                        <span>Weapons Pickable Once</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-2" title="2" data-flag="netflagsA">
+                    <label for="netflagA-2" title="2">
+                        <span>Respawn Monsters</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-4" title="4" data-flag="netflagsA">
+                    <label for="netflagA-4" title="4">
+                        <span>Respawn Items</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-8" title="8" data-flag="netflagsA">
+                    <label for="netflagA-8" title="8">
+                        <span>Respawn Inventory</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-16" title="16" data-flag="netflagsA">
+                    <label for="netflagA-16" title="16">
+                        <span>Markers</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-32" title="32" data-flag="netflagsA">
+                    <label for="netflagA-32" title="32">
+                        <span>Don't Spawn Monsters</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-64" title="64" data-flag="netflagsA">
+                    <label for="netflagA-64" title="64">
+                        <span>Don't Spawn Keycards</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-128" title="128" data-flag="netflagsA">
+                    <label for="netflagA-128" title="128">
+                        <span>Spawn MP Only Switches</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-256" title="256" data-flag="netflagsA">
+                    <label for="netflagA-256" title="256">
+                        <span>Spawn MP Only Items</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-512" title="512" data-flag="netflagsA">
+                    <label for="netflagA-512" title="512">
+                        <span>[COOP/TEAMS] Friendly Fire</span>
+                        
+                    </label>
+                </div>
+
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-1024" title="1024" data-flag="netflagsA">
+                    <label for="netflagA-1024" title="1024">
+                        <span>[COOP/TEAMS] Autoaim On Allies</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-2048" title="2048" data-flag="netflagsA">
+                    <label for="netflagA-2048" title="2048">
+                        <span>[COOP/TEAMS] Global Ally Sounds</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-4096" title="4096" data-flag="netflagsA">
+                    <label for="netflagA-4096" title="4096">
+                        <span>[COOP/TEAMS] Disable Spycam/Mapview</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-8192" title="8192" data-flag="netflagsA">
+                    <label for="netflagA-8192" title="8192">
+                        <span>Revealed Automap</span>
+                        
+                    </label>
+                </div>                    
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-16384" title="16384" data-flag="netflagsA">
+                    <label for="netflagA-16384" title="16384">
+                        <span>No Map Exit</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-32768" title="32768" data-flag="netflagsA">
+                    <label for="netflagA-32768" title="32768">
+                        <span>No Target Names</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-65536" title="65536" data-flag="netflagsA">
+                    <label for="netflagA-65536" title="65536">
+                        <span>Weapon Always Drops On Kill</span>
+                        
+                    </label>
+                </div>                    
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-131072" title="131072" data-flag="netflagsA">
+                    <label for="netflagA-131072" title="131072">
+                        <span>Force Respawn</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-262144" title="262144" data-flag="netflagsA">
+                    <label for="netflagA-262144" title="262144">
+                        <span>[PVP] Respawn Farthest</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-524288" title="524288" data-flag="netflagsA">
+                    <label for="netflagA-524288" title="524288">
+                        <span>[TEAMS] Mixed Team Spawn Points</span>
+                        
+                    </label>
+                </div>                    
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-1048576" title="1048576" data-flag="netflagsA">
+                    <label for="netflagA-1048576" title="1048576">
+                        <span>Damage Numbers</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-2097152" title="2097152" data-flag="netflagsA">
+                    <label for="netflagA-2097152" title="2097152">
+                        <span>[COOP/TEAMS/TERM] Overhead Info</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-4194304" title="4194304" data-flag="netflagsA">
+                    <label for="netflagA-4194304" title="4194304">
+                        <span>[COOP/TEAMS/TERM] Outlines</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-8388608" title="8388608" data-flag="netflagsA">
+                    <label for="netflagA-8388608" title="8388608">
+                        <span>[CTF] Outline On Flags</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-16777216" title="16777216" data-flag="netflagsA">
+                    <label for="netflagA-16777216" title="16777216">
+                        <span>[CTF] Flag Return Instantly</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-33554432" title="33554432" data-flag="netflagsA">
+                    <label for="netflagA-33554432" title="33554432">
+                        <span>[CTF] Flag Auto Detonate</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-67108864" title="67108864" data-flag="netflagsA">
+                    <label for="netflagA-67108864" title="67108864">
+                        <span>Force Gameover on Spec</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-134217728" title="134217728" data-flag="netflagsA">
+                    <label for="netflagA-134217728" title="134217728">
+                        <span>Isolated Spec Chat</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-268435456" title="268435456" data-flag="netflagsA">
+                    <label for="netflagA-268435456" title="268435456">
+                        <span>[COOP] KeyCards Are Shared</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-536870912" title="536870912" data-flag="netflagsA">
+                    <label for="netflagA-536870912" title="536870912">
+                        <span>[SURV/TLMS] Lives Are Shared</span>
+                        
+                    </label>
+                </div>
+                <div class="flex-columns">
+                    <input type="checkbox" class="flag arg" id="netflagA-1073741824" title="1073741824" data-flag="netflagsA">
+                    <label for="netflagA-1073741824" title="1073741824">
+                        <span>[COOP] Episode Continuity</span>
+                        
+                    </label>
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="flex-rows flex-gap-32">
+
+            <!-- netflags b -->
+            <div class="flex-rows flex-gap-16">
+
+                <div class="flex-columns flex-gap-16">
+                    <h4>NETFLAGS B</h4>
+                </div>
+                    
+                <div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagB-1" title="1" data-flag="netflagsB">
+                        <label for="netflagB-1" title="1">
+                            <span>[TEAMS] Colored Tripbombs</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagB-2" title="2" data-flag="netflagsB">
+                        <label for="netflagB-2" title="2">
+                            <span>[CTF] No Steroids If With Flag</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagB-4" title="4" data-flag="netflagsB">
+                        <label for="netflagB-4" title="4">
+                            <span>[CTF] No Jetpack If With Flag</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagB-8" title="8" data-flag="netflagsB">
+                        <label for="netflagB-8" title="8">
+                            <span>[TERM] No Infinite Jetpack</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagB-16" title="16" data-flag="netflagsB">
+                        <label for="netflagB-16" title="16">
+                            <span>[TERM] No Shrinker Immunity</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagB-32" title="32" data-flag="netflagsB">
+                        <label for="netflagB-32" title="32">
+                            <span>[TERM] No Freezer Weakness</span>
+                            
+                        </label>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- netflags c -->
+            <div class="flex-rows flex-gap-16">
+
+                <div class="flex-columns flex-gap-16">
+                    <h4>NETFLAGS C</h4>
+                </div>
+                    
+                <div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagC-1" title="1" data-flag="netflagsC">
+                        <label for="netflagC-1" title="1">
+                            <span>Arsenal Rebalance</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagC-2" title="2" data-flag="netflagsC">
+                        <label for="netflagC-2" title="2">
+                            <span>Laser Invisible W/O Nightvision</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagC-4" title="4" data-flag="netflagsC">
+                        <label for="netflagC-4" title="4">
+                            <span>Freezer Can't Hurt Owner</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagC-8" title="8" data-flag="netflagsC">
+                        <label for="netflagC-8" title="8">
+                            <span>Destructable Cameras</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagC-16" title="16" data-flag="netflagsC">
+                        <label for="netflagC-16" title="16">
+                            <span>[1.3D] Double Kick</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagC-32" title="32" data-flag="netflagsC">
+                        <label for="netflagC-32" title="32">
+                            <span>[1.3D] No Expander</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagC-64" title="64" data-flag="netflagsC">
+                        <label for="netflagC-64" title="64">
+                            <span>Fix Tripbombs On Slopes</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagC-128" title="128" data-flag="netflagsC">
+                        <label for="netflagC-128" title="128">
+                            <span>[DOS] Map Start Bugs</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagC-256" title="256" data-flag="netflagsC">
+                        <label for="netflagC-256" title="256">
+                            <span>[DOS] FFire Excludes Self</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagC-512" title="512" data-flag="netflagsC">
+                        <label for="netflagC-512" title="512">
+                            <span>[DOS] Can Respawn Drowning</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagC-1024" title="1024" data-flag="netflagsC">
+                        <label for="netflagC-1024" title="1024">
+                            <span>[DOS] Can Respawn Shrunked</span>
+                            
+                        </label>
+                    </div>
+
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagC-2048" title="2048" data-flag="netflagsC">
+                        <label for="netflagC-2048" title="2048">
+                            <span>[DOS] Bad Grow Explosion Owner</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagC-4096" title="4096" data-flag="netflagsC">
+                        <label for="netflagC-4096" title="4096">
+                            <span>[DOS] Bad Shrinker Hit Detection</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagC-8192" title="8192" data-flag="netflagsC">
+                        <label for="netflagC-8192" title="8192">
+                            <span>[DOS] Weapon Switching Bugs</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagC-16384" title="16384" data-flag="netflagsC">
+                        <label for="netflagC-16384" title="16384">
+                            <span>[DOS] Dead player swaping bugs</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagC-32768" title="32768" data-flag="netflagsC">
+                        <label for="netflagC-32768" title="32768">
+                            <span>[DOS] Useless Nigthvision</span>
+                            
+                        </label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="netflagC-65536" title="65536" data-flag="netflagsC">
+                        <label for="netflagC-65536" title="65536">
+                            <span>[DOS] Bad Hit Detection on Auto-aimed RPGs</span>
+                            
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="flex-rows flex-gap-32">
+
+            <!-- weapflags -->
+            <div class="flex-rows flex-gap-16">
+
+                <div class="flex-columns flex-gap-16">
+                    <h4>WEAP FLAGS</h4>
+                </div>
+                    
+                <div> 
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="weapflag-1" title="1" data-flag="weapflags">
+                        <label for="weapflag-1" title="1">Pistol</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="weapflag-2" title="2" data-flag="weapflags">
+                        <label for="weapflag-2" title="2">Shotgun</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="weapflag-4" title="4" data-flag="weapflags">
+                        <label for="weapflag-4" title="4">Chaingun</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="weapflag-8" title="8" data-flag="weapflags">
+                        <label for="weapflag-8" title="8">RPG</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="weapflag-16" title="16" data-flag="weapflags">
+                        <label for="weapflag-16" title="16">Pipebomb</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="weapflag-32" title="32" data-flag="weapflags">
+                        <label for="weapflag-32" title="32">Shrinker</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="weapflag-64" title="64" data-flag="weapflags">
+                        <label for="weapflag-64" title="64">Devastator</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="weapflag-128" title="128" data-flag="weapflags">
+                        <label for="weapflag-128" title="128">Tripbomb</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="weapflag-256" title="256" data-flag="weapflags">
+                        <label for="weapflag-256" title="256">Freezer</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="weapflag-512" title="512" data-flag="weapflags">
+                        <label for="weapflag-512" title="512">+ Full Ammo</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="weapflag-1024" title="1024" data-flag="weapflags">
+                        <label for="weapflag-1024" title="1024">Expander</label>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- invflags -->
+            <div class="flex-rows flex-gap-16">
+
+                <div class="flex-columns flex-gap-16">
+                    <h4>INV FLAGS</h4>
+                </div>
+                    
+                <div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="invflag-1" title="1" data-flag="invflags">
+                        <label for="invflag-1" title="1">Key Cards</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="invflag-2" title="2" data-flag="invflags">
+                        <label for="invflag-2" title="2">Medkit</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="invflag-4" title="4" data-flag="invflags">
+                        <label for="invflag-4" title="4">Steroids</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="invflag-8" title="8" data-flag="invflags">
+                        <label for="invflag-8" title="8">Holoduke</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="invflag-16" title="16" data-flag="invflags">
+                        <label for="invflag-16" title="16">Jetpack</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="invflag-32" title="32" data-flag="invflags">
+                        <label for="invflag-32" title="32">Nightvision</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="invflag-64" title="64" data-flag="invflags">
+                        <label for="invflag-64" title="64">Scuba Gear</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="invflag-128" title="128" data-flag="invflags">
+                        <label for="invflag-128" title="128">Boots</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="invflag-256" title="256" data-flag="invflags">
+                        <label for="invflag-256" title="256">Armor</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="invflag-512" title="512" data-flag="invflags">
+                        <label for="invflag-512" title="512">Atomic Health 1</label>
+                    </div>
+                    <div class="flex-columns">
+                        <input type="checkbox" class="flag arg" id="invflag-1024" title="1024" data-flag="invflags">
+                        <label for="invflag-1024" title="1024">Atomic Health 2</label>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/presets.js"></script>
+<script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/args-builder.js"></script></div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

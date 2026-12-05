@@ -1,0 +1,851 @@
+<html lang="en">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/hud-improvements/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-do-hud/" />
+
+        <!-- metas -->
+        <meta name="description" content="Duke Nukem 3D port based on xDuke 19.7.1. You can play with proDuke on NukemNet.">
+        
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                <a href="https://produke3d.github.io/temporary-website-0.5/en">Home</a>
+                
+
+                <span class="separator"></span>
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/archives/demos/">Archives</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.5/">Changelog</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-dukematch/">Documentation</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/port-+-grp/">Tutorials</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/pro-tips/in-game-tricks/warps/">Pro Tips</a>
+            
+                
+            
+
+            </div>
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>NEW GAME MODES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-dukematch/">Team DukeMatch (TDM)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/catch-the-flag/">Catch The Flag (CTF)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/1-flag-ctf/">1-Flag CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/atk-def-ctf/">ATK/DEF CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/survival/">Survival</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/last-man-standing/">Last Man Standing (LMS)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-lms/">Team LMS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/terminator/">Terminator</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>IMPROVEMENTS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/">Spectator Mode</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/gameplay-improvements/">Gameplay Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/teamplay-improvements/">Teamplay Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/hud-improvements/">HUD Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/quality-of-life-improvements/">Quality of Life Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/demo-improvements/">Demo Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/engine-improvements/">Engine Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/security-improvements/">Security Improvements</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>GAME MODIFIERS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/netflags/">NetFlags</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/arsenal-rebalance/">Arsenal Rebalance</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/restored-legacy-features/">Restored Legacy Features</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>BUG FIXES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/original-dos-bug-fixes/">Original DOS Bug Fixes</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/xduke-bug-fixes/">xDuke Bug Fixes</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>FOR DEVELOPERS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/command-line-arguments/">Command Line Arguments</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/args-builder/">Args Builder</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content"><h1>HUD Improvements</h1><hr>
+
+
+<div>Various improvements regarding the game HUD to make it less clutered and more intuitive.</div>
+
+
+                            <section id="obituaries">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Obituaries <a href="#obituaries">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Now the game shows who killed who and what weapon was used in the top left corner of the screen. You can configure how many lines are shown at a time or set it back to classic mode in the menu <pre>Options > HUD/Menu Setup > Obituaries</pre>.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/death-notifications.png" alt="obituaries" class="screenshot">
+
+<span>There are a few options you can choose:</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>MODE</span>
+                                
+            </th>
+            <th>
+                <span>DESCRIPTION</span>
+                  
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>CLASSIC</td>
+            <td>
+                <span>All obituaries are displayed in the center of the screen, like the chat.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>MODERN,#</td>
+            <td>
+                <span>All obituaries will be shown at the top left corner of the screen, The # represents the maximum concurrent obituary lines on the screen.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>HYBRID,#</td>
+            <td>
+                <span>Like MODERN but this will also display the obituary at the center of the screen when you kill someone or someone kills you (but not when someone else kills someone else).</span>
+                
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="colored-chat">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Colored Chat <a href="#colored-chat">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>The chat will be colored according to the player color who sent the message.</span>
+
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/colored-chat.png" alt="colore chat" class="screenshot">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="new-mini-hud">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>New Mini HUD <a href="#new-mini-hud">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>New mini HUD that shows all inventory, all weapons, keycards and your current color.</span>
+
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/mini-hud.png" alt="mini hud" class="screenshot">
+
+<span>The weapon colors means:</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>SPRITE</span>
+                
+            </th>
+            <th>
+                <span>COLOR</span>
+                
+            </th>
+            <th>
+                <span>DESCRIPTION</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/pistol-0.png">
+            </td>
+            <td>
+                <span>Normal</span>
+                
+            </td>
+            <td>
+                <span>Equiped weapon</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/pistol-1.png">
+            </td>
+            <td>
+                <span>Blue</span>
+                
+            </td>
+            <td>
+                <span>Has weapon and ammo</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/pistol-2.png">
+            </td>
+            <td>
+                <span>Red</span>
+                
+            </td>
+            <td>
+                <span>Has weapon no ammo</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/pistol-4.png">
+            </td>
+            <td>
+                <span>Black</span>
+                
+            </td>
+            <td>
+                <span>Doesn't have weapon</span>
+                
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="lattency-indicators">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Lattency Indicators <a href="#lattency-indicators">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>The game will show latency indicators in online modes.</span>
+
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/lagbar-green.png" alt="good lattency" class="screenshot">
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/lagbar-red.png" alt="bad lattency" class="screenshot">
+
+<span>The colored dots indicates how many <pre>tics</pre> that player is behind:</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>SPRITE</span>
+                
+            </th>
+            <th>
+                <span>COLOR</span>
+                
+            </th>
+            <th>
+                <span>TICS</span>
+                
+            </th>
+            <th>
+                <span>MILLISECONDS</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/lag-green.png">
+            </td>
+            <td>
+                <span>GREEN</span>
+                
+            </td>
+            <td>
+                <span>LESS THAN 3 TICS</span>
+                
+            </td>
+            <td>
+                <span>LESS THAN ~100ms</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/lag-yellow.png">
+            </td>
+            <td>
+                <span>YELLOW</span>
+                
+            </td>
+            <td>
+                <span>LESS THAN 10 TICS</span>
+                
+            </td>
+            <td>
+                <span>LESS THAN ~333ms</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/lag-red.png">
+            </td>
+            <td>
+                <span>RED</span>
+                
+            </td>
+            <td>
+                <span>MORE THAN 10 TICS</span>
+                
+            </td>
+            <td>
+                <span>MORE THAN ~333ms</span>
+                
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<span>The game counts <pre>30 tics</pre> per second. So a <pre>tic</pre> would translate to about 0.0333 seconds (33.3 miliseconds).</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="player-name-on-hud">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Player Name on HUD <a href="#player-name-on-hud">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>When peeking on a teammates screen with "see coop view" or when watching a DEMO, the player name will be shown above the health HUD.</span>
+
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/player-name-on-hud.png" alt="new mini hud" class="screenshot">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="crosshair-selector">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Crosshair Selector <a href="#crosshair-selector">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>You can change your crosshair in the menu <pre>Options > HUD/Menu Setup > Crosshair</pre>.</span>
+
+
+<span>The available crosshair tiles are:</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>SPRITE</span>
+                
+            </th>
+            <th>
+                <span>NAME</span>
+                
+            </th>
+            <th>
+                <span>TILE</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/crosshair-cross.png">
+            </td>
+            <td>
+                <span>CROSS</span>
+                
+            </td>
+            <td>#2523</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/crosshair-circle.png">
+            </td>
+            <td>
+                <span>CIRCLE</span>
+                
+            </td>
+            <td>#2527</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/crosshair-dot.png" style="width: 8px;">
+            </td>
+            <td>
+                <span>DOT</span>
+                
+            </td>
+            <td>#199</td>
+        </tr>
+    </tbody>
+</table>
+
+<span>There is a new option called A.A. Tied (AutoAim Tied). This option will make your crosshair change depending on your current autoaim mode.</span>
+
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/aa-tied.png" alt="aa-tied" class="screenshot">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="custom-crosshair">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Custom Crosshair <a href="#custom-crosshair">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>You can use a custom .ART to customize you crosshair.</span>
+
+
+<span>Check the <a href="https://produke3d.github.io/temporary-website-0.5/en/installation/custom-crosshair">configuration guide</a>.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="in-game-clock">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>In-Game Clock <a href="#in-game-clock">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>A simple clock that shows the current match duration. Displayed at the top right corner of the screen. Can be enabled in the menu <pre>Options > HUD/Menu Setup > Show Clock</pre>.</span>
+
+
+<span>In case there's a <pre>time limit</pre> set, the clock will be decremental and will be green colored. Otherwise, it will be gray colored. Also, if the <pre>score limit</pre> was also been set, it wil be displayed below the clock as an yellow number.</span>
+
+
+<span>If it's a COOP/Survival session with the netflag <pre>[COOP] Episode Continuity</pre> enabled, the color of the clock will be brighter (bright gray or bright green), to better reflect the fact that the elapsed time is cumulative between maps of the same episode.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="game-paused-by">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Game Paused By <a href="#game-paused-by">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Now the game shows who paused the match and for how long the game is paused.</span>
+
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/paused-by.png" alt="paused-by" class="screenshot">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="air-display">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Air Display <a href="#air-display">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Now the game shows how much air you have left.</span>
+
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/airleft.png" alt="airleft" class="screenshot">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="scorebar-types">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Scorebar Types <a href="#scorebar-types">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>There is a new scorebar type to free up more screen space.</span>
+
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/modern-scorebar.png" alt="modern-scorebar" class="screenshot">
+
+<span>There are other advantages to the modern score bar. First, the player names are ordered by their scores (higher at the top, lower at the bottom). Also, when typing a message with a shortcut prefix for custom recipients, the game will indicate the recipient of the messages, as well as show the player IDs, in case of a private message.</span>
+
+
+<span>There are a few options you can choose:</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>TYPE</span>
+                                
+            </th>
+            <th>
+                <span>DESCRIPTION</span>
+                  
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>OFF</td>
+            <td>
+                <span>Hides the scorebar entirely.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>CLASSIC</td>
+            <td>
+                <span>At the top like the original game.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>MODERN</td>
+            <td>
+                <span>At the top right corner, without taking up screen space.</span>
+                
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="game-modifier-icons">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Game Modifier Icons <a href="#game-modifier-icons">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>The game will display some icons in the top right corner of the screen indicating which game modifiers are active.</span>
+
+
+<span>These can be disabled through the menu <pre>Options > HUD/Menu Setup > Game Modifier Icons</pre>. These icons are:</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>ICON</span>
+                                
+            </th>
+            <th>
+                <span>DESCRIPTION</span>
+                  
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/rebalance.png">
+            </td>
+            <td>
+                <span>Arsenal rebalance.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/exploitmode.png">
+            </td>
+            <td>
+                <span>Exploit mode.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/disableautoaim.png">
+            </td>
+            <td>
+                <span>Disabled autoaim.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/lockspecs.png">
+            </td>
+            <td>
+                <span>/&#8203;lockspecs</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/gameoveronspec.png">
+            </td>
+            <td>
+                <span>Force gameover on spectator</span>
+                
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="game-feature-icons">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Game Feature Icons <a href="#game-feature-icons">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>The game will display some icons in the top right corner of the screen indicating which game features are active.</span>
+
+
+<span>These can be disabled through the menu <pre>Options > HUD/Menu Setup > Demo Status Icon</pre>. These icons are:</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>ICON</span>
+                                
+            </th>
+            <th>
+                <span>DESCRIPTION</span>
+                  
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/demo-recording.png">
+            </td>
+            <td>
+                <span>Demo recording.</span>
+                
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        </div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

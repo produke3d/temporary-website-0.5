@@ -1,0 +1,119 @@
+div#navbar {
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: #1E1E1E;
+    box-shadow: 0px 5px 5px black;
+    padding: 14px;    
+    font-size: 14px;
+    line-height: 14px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    margin-bottom: 32px;
+    
+    div#links {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        flex-direction: row;
+        gap: 16px;
+        justify-content: center;
+        a.active {
+            text-decoration: underline;
+        }
+        span.separator {
+            border-left: 1px solid var(--progold);
+        }
+    }
+
+    div#suggestion {
+        margin-left: auto;
+        display: flex;
+        flex-direction: row;
+        gap: 16px;
+        span {
+            line-height: 17px;
+            font-weight: bold;
+            color: var(--progold);
+        }
+        img#hand {
+            display: block;
+            height: 17px;
+            margin-right: 8px;
+            animation: point 1s infinite;
+            visibility: hidden;
+        }
+    }
+
+    select#lang {
+        background-color: #1E1E1E;
+        color: lightgrey;
+        border: none;
+        outline: 0px;
+        cursor: pointer;
+        height: 17px;
+    }
+
+    /* hide mobile controls */
+    label[for="hamburger"] {
+        display: none;
+    }
+
+}
+
+@media (pointer: coarse) and (hover: none) {
+
+    div#navbar {
+
+        margin-bottom: 0px !important;
+        flex-wrap: wrap;
+
+        label[for="hamburger"] {
+
+            display: block;
+            flex-grow: 1;
+
+            input {
+                display: none;
+            }
+
+            img {
+                height: 17px;
+            }
+
+        }
+
+        div#links {
+            order: 1;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            transform: none;
+            left: auto;
+            width: 100%;
+            margin-top: 16px;
+            span.separator {
+                border-left: none;
+                border-bottom: 1px solid var(--progold);
+            }
+        }
+
+        &:has(label>input:not(:checked)) {
+            div#links {
+                display: none;
+            }
+        }
+
+    }
+
+}
+
+@keyframes point {
+    0% { transform: translateX(-3px); }
+    50% { transform: translateX(3px); }
+    100% { transform: translateX(-3px); }
+}

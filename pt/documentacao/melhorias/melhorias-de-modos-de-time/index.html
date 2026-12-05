@@ -1,0 +1,911 @@
+<html lang="pt">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/teamplay-improvements/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-modos-de-time/" />
+
+        <!-- metas -->
+        
+        <meta name="description" content="Port de Duke Nukem 3D baseado no xDuke 19.7.1. Você pode jogar com o proDuke no NukemNet.">
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt">Início</a>
+
+                <span class="separator"></span>
+
+                
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/demos/">Acervos</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.5/">Atualizações</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/">Documentação</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/port-+-grp/">Tutoriais</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/segredos-dukais/truques-do-jogo/warps/">Segredos Dukais</a>
+            
+
+            </div>
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>NOVOS MODOS DE JOGO</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/">Team DukeMatch (TDM)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/capture-a-bandeira/">Capture A Bandeira (CTF)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/1-flag-ctf/">1-Flag CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/atk-def-ctf/">ATK/DEF CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/survival/">Survival</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/last-man-standing/">Last Man Standing (LMS)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-lms/">Team LMS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/terminator/">Terminator</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>MELHORIAS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/">Modo Espectador</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-jogabilidade/">Melhorias de Jogabilidade</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-modos-de-time/">Melhorias de Modos de Time</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-do-hud/">Melhorias do HUD</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-qualidade-de-vida/">Melhorias de Qualidade de Vida</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-em-demos/">Melhorias em Demos</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-da-engine/">Melhorias da Engine</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-seguranca/">Melhorias de Segurança</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>MODIFICADORES DO JOGO</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/">NetFlags</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/rebalanceamento-do-arsenal/">Rebalanceamento do Arsenal</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/recursos-legados-restaurados/">Recursos Legados Restaurados</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>CORREÇÕES DE BUGS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/correcoes-de-bugs/correcoes-de-bugs-originais-de-dos/">Correções de Bugs Originais de DOS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/correcoes-de-bugs/correcoes-de-bugs-do-xduke/">Correções de Bugs do xDuke</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>PARA DESENVOLVEDORES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/para-desenvolvedores/argumentos-de-linha-de-comando/">Argumentos de Linha de Comando</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/para-desenvolvedores/construtor-de-argumentos/">Construtor de Argumentos</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content">
+<h1>Melhorias de Modos de Time</h1><hr>
+
+
+<div>Existem vários recursos opcionais para fazer os jogos de times ficarem mais fluidos.</div>
+
+                            <section id="pontos-de-nascimento-por-time">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Pontos de Nascimento por Time <a href="#pontos-de-nascimento-por-time">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>É possivel criar um mapa que irá spawnar cada time em pontos determinados. Confira o <a href="https://produke3d.github.io/temporary-website-0.5/pt/criando-mapas/pontos-de-nascimento-de-time/">guia para criar mapas</a> para aprender como fazer. Você pode desabilitar essa funcionalidade e fazer o jogo funcionar da forma padrão no menu <pre>Netplay Options > NetFlags > [TEAMS] Mixed Team Spawn Points</pre>.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="mira-automatica-inteligente">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Mira Automatica Inteligente <a href="#mira-automatica-inteligente">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Por padrão, quando estiver jogando modos de time, a sua mira automática nunca vai mirar nos seus aliados, assim como já funcionava no modo COOP. Essa função pode ser desativada no menu <pre>Netplay Options > NetFlags > [COOP/TEAMS] Autoaim On Allies</pre>.</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/smart-autoaim.png" alt="smart autoaim">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="nightvision-inteligente">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Nightvision Inteligente <a href="#nightvision-inteligente">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Por padrão, no proDuke o Nightvision não vai fazer os aliados brilharem e também irá dar brilho máximo (i.e. brilho dos players não será afetado pelo shading do setor). O Nightvision original pode ser revertido (i.e. brilho para todos os players igualmente com brilho de intensidade limitada) pela NetFlag <pre>Netplay Options > NetFlags > [DOS] Useless Nightvision</pre>.</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/smart-nightvision.png" alt="smart nightvision">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="contornos-de-time">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Contornos de Time <a href="#contornos-de-time">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Um dos recursos que mais altera o jogo quando se está jogando modos baseados em times são os contornos (ou outlines). Quando este recurso está habilitado, um contorno será exibido em volta dos seus aliados e você será capaz de vê-los <strong style="color: var(--progold);">através das paredes!</strong></span>
+
+<span>Você pode habilitar esse recurso no menu <pre>Netplay Options > NetFlags > [COOP/TEAMS/TERM] Outlines</pre>.</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>SPRITE</span>
+            </th>
+            <th>
+                
+                <span>TIME</span>
+            </th>
+            <th>
+                
+                <span>PALETA</span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-outline-team-1.png">
+            </td>
+            <td>
+                
+                <span>AZUL</span>
+            </td>
+            <td>9</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-outline-team-2.png">
+            </td>
+            <td>
+                
+                <span>VERMELHO</span>
+            </td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-outline-team-3.png">
+            </td>
+            <td>
+                
+                <span>VERDE</span>
+            </td>
+            <td>11</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-outline-team-4.png">
+            </td>
+            <td>
+                
+                <span>MARROM</span>
+            </td>
+            <td>15</td>
+        </tr>
+    </tbody>
+</table>
+
+
+<span>Obviamente, apenas seus aliados terão contornos. A única exceção a isso é no modo Terminator. Nesse caso, se a opção estiver habilitada, o terminator verá seus alvos (os outros players) com contornos, assim como os alvos verão o terminator também com contorno.</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/player-outline.png" alt="player outline">
+
+
+<span>Os contornos são visiveis através de qualquer coisa no jogo. Note que até a arma fica visivel.</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/player-outline-through-wall.png" alt="player outline through wall">
+
+
+<span>Se a netflag <pre>Netplay Options > NetFlags > [TEAMS] Colored Tripbombs</pre> estiver habilitada, as tripbombs do seu time terão um contorno e o laser será visivel através das paredes também!</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/tripbomb-outlines.png" alt="tripbomb outlines">
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/tripbomb-outlines-through-wall.png" alt="tripbomb outlines through wall">
+
+
+<span>Se a netflag <pre>Netplay Options > NetFlags > [CTF] Outline On Flag</pre> estiver habilitada, todas as bandeiras nos modos CTF terão um contorno e <strong style="color: var(--progold);">todos os times</strong> serão capaz de vê-las através das paredes!</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>SPRITE</span>
+            </th>
+            <th>
+                
+                <span>TIME</span>
+            </th>
+            <th>
+                
+                <span>PALETA</span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-1.png">
+            </td>
+            <td>
+                
+                <span>AZUL</span>
+            </td>
+            <td>9</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-2.png">
+            </td>
+            <td>
+                
+                <span>VERMELHO</span>
+            </td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-3.png">
+            </td>
+            <td>
+                
+                <span>VERDE</span>
+            </td>
+            <td>11</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-4.png">
+            </td>
+            <td>
+                
+                <span>MARROM</span>
+            </td>
+            <td>15</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-0.png">
+            </td>
+            <td>
+                
+                <span>CINZA</span>
+            </td>
+            <td>12</td>
+        </tr>
+    </tbody>
+</table>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/flag-outline.png" alt="flag outline">
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/flag-outline-through-wall.png" alt="flag outlines through wall">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="informacoes-de-time">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Informações de Time <a href="#informacoes-de-time">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Exibe o nome dos seus aliados e a quantidade atual de vida. Você pode habilitar este recurso através do menu <pre>Netplay Options > NetFlags > [COOP/TEAMS/TERM] Overhead Info</pre>.</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-visor.png" alt="team overhead info">
+
+
+<span>A exibição de vida pode ser configurada como "cor fixa" ou "cor dinâmica". Você também pode trocar a posição e a fonte da exibição no menu <pre>Options > Game Options > Overhead Info</pre>.</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>MODO</span>
+            </th>
+            <th>
+                
+                <span>FONTE</span>
+            </th>
+            <th>
+                
+                <span>POSIÇÃO DA VIDA</span>
+            </th>
+            <th>
+                
+                <span>COR</span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Mini Font</td>
+            <td>
+                
+                <span>Acima</span>
+            </td>
+            <td>
+                
+                <span>Dinâmica</span>
+            </td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Mini Font</td>
+            <td>
+                
+                <span>Acima</span>
+            </td>
+            <td>
+                
+                <span>Fixa</span>
+            </td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Mini Font</td>
+            <td>
+                
+                <span>Abaixo</span>
+            </td>
+            <td>
+                
+                <span>Dinâmica</span>
+            </td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Mini Font</td>
+            <td>
+                
+                <span>Abaixo</span>
+            </td>
+            <td>
+                
+                <span>Fixa</span>
+            </td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Game Font</td>
+            <td>
+                
+                <span>Acima</span>
+            </td>
+            <td>
+                
+                <span>Dinâmica</span>
+            </td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Game Font</td>
+            <td>
+                
+                <span>Acima</span>
+            </td>
+            <td>
+                
+                <span>Fixa</span>
+            </td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>Game Font</td>
+            <td>
+                
+                <span>Abaixo</span>
+            </td>
+            <td>
+                
+                <span>Dinâmica</span>
+            </td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td>Game Font</td>
+            <td>
+                
+                <span>Abaixo</span>
+            </td>
+            <td>
+                
+                <span>Fixa</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-visor-modes.gif" alt="team overhead info modes">
+
+
+<span>Se os contornos estiverem habilitados, a exibição de informações ficará visivel através das paredes também!</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-visor-through-walls.png" alt="team overhead info through walls">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="chat-por-time">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Chat por Time <a href="#chat-por-time">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Você pode mandar uma mensagem para apenas o seu time ou para um jogador especifico.</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-chat.png" alt="team chat">
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>SPRITE</span>
+            </th>
+            <th>
+                
+                <span>DESCRIÇÃO</span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/team-message.png">
+            </td>
+            <td>
+                
+                <span>Um # ao lado do nome indica que é uma mensagem de time.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/private-message.png">
+            </td>
+            <td>
+                
+                <span>Um @ ao lado do nome indica que é uma mensagem privada.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/spec-message.png">
+            </td>
+            <td>
+                
+                <span>Um $ ao lado do nome indica que é uma mensagem apenas para espectadores.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/activeplayer-message.png">
+            </td>
+            <td>
+            
+            <span>Um ! ao lado do nome indica que é uma mensagem apenas para não-espectadores.</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+
+<span>No proDuke você pode especificar o destinatário por meio de atalhos:</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>ATALHO</span>
+            </th>
+            <th>
+                
+                <span>DESCRIÇÃO</span>  
+            </th>                                
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>*</td>
+            <td>
+                
+                <span>Envia a mensagem para todos. Exemplo:<br/>
+                    Digitar <pre>*proDuke eh o futuro</pre> enviará a mensagem <strong style="color: var(--progold);">proDuke eh o futuro</strong> para todos.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>#</td>
+            <td>
+                
+                <span>Envia a mensagem apenas para o seu time. Exemplo:<br/>
+                    Digitar <pre>#CTF eh dahora!</pre> enviará a mensagem <strong style="color: var(--progold);">CTF eh dahora!</strong> para todos do seu time.</span>
+                    </span>
+            </td>
+        </tr>
+        <tr>
+            <td>@</td>
+            <td>
+                
+                <span>Envia a mensagem apenas para o jogar P, onde P é o número do jogador. Exemplo:<br/>
+                    Digitar <pre>@3Tu eh ruim!</pre> enviará a mensagem <strong style="color: var(--progold);">Tu eh ruim!</strong> para o player 3 (a ordem dos players é a mesma da barra de pontuação, com a contagem começando em 1).</span>
+            </td>
+        </tr>
+        <tr>
+            <td>$</td>
+            <td>
+                
+                <span>Envia a mensagem apenas para espectadores. Exemplo:<br/>
+                    Digitar <pre>$Modo espectador ta foda!</pre> enviará a mensagem <strong style="color: var(--progold);">Modo espectador ta foda!</strong> para todos espectadores.</span>
+                    </span>
+            </td>
+        </tr>
+        <tr>
+            <td>!</td>
+            <td>
+                
+                <span>Envia a mensagem apenas para quem estiver em jogo (não-espectadores). Exemplo:<br/>
+                    Digitar <pre>!Modo espectador ta foda!</pre> enviará a mensagem <strong style="color: var(--progold);">Modo espectador ta foda!</strong> para todos não-espectadores.</span>
+                    </span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+
+<span>Você pode mudar o comportamento do chat para o modo simplificado em <pre>OPTIONS > GAME OPTIONS > SIMPLIFIED CHAT</pre>.</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>OPÇÃO</span>
+            </th>
+            <th>
+                
+                <span>DESCRIÇÃO</span>  
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>OFF</td>
+            <td>
+                
+                <span>Neste modo, antes que a mensagem seja enviada, o jogo perguntará qual o destinatário da mensagem (como na screenshot acima), a não ser que os atalhos de destinatário sejam usados.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>ON</td>
+            <td>
+                
+                <span>Neste modo, o jogo não pergunta para quem você quer enviar a mensagem, ela será enviada para todos por padrão. Se você quiser enviar uma mensagem privada para um destinatário específico, você precisará utilizar os prefixos de atalho.</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="tripboms-coloridas-por-time">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Tripboms Coloridas por Time <a href="#tripboms-coloridas-por-time">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>O laser das tripbombs terá a cor do time que as colocou. Você pode habilitar isso no menu <pre>Netplay Options > NetFlags > [TEAMS] Colored Tripbombs</pre>. Note que, se habilitado, as tripbombs originarias do mapa terão seus lasers na cor cinza, para evitar confusões.</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/colored-tripbombs.png" alt="colored tripbombs">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="time-no-automap">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Time no Automap <a href="#time-no-automap">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Seus aliados serão exibidos no automap. Isso pode ser desabilitado pela opção <pre>Netplay Options > NetFlags > [COOP/TEAMS] Disable Spycam/Mapview</pre>.</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/teammates-on-map.png" alt="team on map">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="tela-do-time">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Tela do Time <a href="#tela-do-time">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Você pode espiar a tela de seus aliados apertando a tecla "see coop view" (View Next Player). Isso pode ser desabilitado pela opção <pre>Netplay Options > NetFlags > [COOP/TEAMS] Disable Spycam/Mapview</pre>.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="fogo-amigo-de-time">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Fogo Amigo de Time <a href="#fogo-amigo-de-time">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>A opção original de Fogo Amigo foi extendida para os modos de time (i.e. se desabilitada, você não infringirá dano em seus aliados). Este recurso pode ser habilitado no menu <pre>Netplay Options > NetFlags > [COOP/TEAMS] Friendly Fire</pre>. Note que no proDuke o bug original de não poder se matar quando o fogo amigo estiver desabilitado foi arrumado, mas esse comportamento pode ser restaurado pela netflag <pre>Netplay Options > NetFlags > [DOS] FFire excludes self</pre>.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="modos-de-scorebar-de-time">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Modos de Scorebar de Time <a href="#modos-de-scorebar-de-time">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Você pode selecionar entre três modos de scorebar de times no menu <pre>Options > HUD/Menu Setup > Team Scorebar</pre>.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/fragbar-1.png" alt="fragbar" class="screenshot">
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>MODO</span>
+            </th>
+            <th>
+                
+                <span>DESCRIÇÃO</span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>FULL</td>
+            <td>
+                
+                <span>Nesse modo você pode ver a pontução de cada jogador e uma barra inferior separada que mostra a pontuação total de cada time.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>SHARED</td>
+            <td>
+                
+                <span>Nesse modo, a pontuação de todos os jogadores será a pontuação do time, como no Shadow Warrior. Não será exibida uma barra separada com pontuação dos times.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>MINIMALIST </td>
+            <td>
+                
+                <span>Nesse modo, e se estiver jogando um modo de time, apenas a barra de pontuação do time fica visível, ocupando menos espaço na tela.</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="seletor-de-time">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Seletor de Time <a href="#seletor-de-time">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Para modos baseados em times, um seletor de times é exibido no terminal. Depois que cada jogador selecionar um time, o jogo é iniciado. O jogo precisa ser iniciado com a linha de comando <pre>/teampicker</pre>.</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-picker.png" alt="team picker">
+                                </div>
+                            </section>    
+                        </div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

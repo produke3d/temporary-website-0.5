@@ -1,0 +1,366 @@
+<html lang="pt">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/arsenal-rebalance/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/rebalanceamento-do-arsenal/" />
+
+        <!-- metas -->
+        
+        <meta name="description" content="Port de Duke Nukem 3D baseado no xDuke 19.7.1. Você pode jogar com o proDuke no NukemNet.">
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt">Início</a>
+
+                <span class="separator"></span>
+
+                
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/demos/">Acervos</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.5/">Atualizações</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/">Documentação</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/port-+-grp/">Tutoriais</a>
+            <span class="separator"></span>
+                
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/pt/segredos-dukais/truques-do-jogo/warps/">Segredos Dukais</a>
+            
+
+            </div>
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>NOVOS MODOS DE JOGO</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/">Team DukeMatch (TDM)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/capture-a-bandeira/">Capture A Bandeira (CTF)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/1-flag-ctf/">1-Flag CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/atk-def-ctf/">ATK/DEF CTF</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/survival/">Survival</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/last-man-standing/">Last Man Standing (LMS)</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-lms/">Team LMS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/terminator/">Terminator</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>MELHORIAS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/">Modo Espectador</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-jogabilidade/">Melhorias de Jogabilidade</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-modos-de-time/">Melhorias de Modos de Time</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-do-hud/">Melhorias do HUD</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-qualidade-de-vida/">Melhorias de Qualidade de Vida</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-em-demos/">Melhorias em Demos</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-da-engine/">Melhorias da Engine</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-seguranca/">Melhorias de Segurança</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>MODIFICADORES DO JOGO</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/">NetFlags</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/rebalanceamento-do-arsenal/">Rebalanceamento do Arsenal</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/recursos-legados-restaurados/">Recursos Legados Restaurados</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>CORREÇÕES DE BUGS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/correcoes-de-bugs/correcoes-de-bugs-originais-de-dos/">Correções de Bugs Originais de DOS</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/correcoes-de-bugs/correcoes-de-bugs-do-xduke/">Correções de Bugs do xDuke</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>PARA DESENVOLVEDORES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/para-desenvolvedores/argumentos-de-linha-de-comando/">Argumentos de Linha de Comando</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/para-desenvolvedores/construtor-de-argumentos/">Construtor de Argumentos</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content">
+<h1>Rebalanceamento do Arsenal</h1><hr>
+
+
+<div>Rebalanceamento opcional de varios elementos do jogo. A idéia é tornar algumas armas e items especificos um pouco mais úteis. Você pode habilitar no menu <pre>Netplay Options > NetFlags > Rebalanced Arsenal</pre>.</div>
+
+<div class="alert attention">
+    <span class="title">
+        
+        <span>ATENÇÃO!</span>
+    </span>
+    <span class="message">
+        
+        <span>Este recurso NÃO é habilitado por padrão. Ele só tem efeito quando a NETFLAG é ativada.</span>
+    </span>
+</div>
+
+                            <section id="visibilidade-maxima-com-nightvision">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Visibilidade Máxima com Nightvision <a href="#visibilidade-maxima-com-nightvision">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>O Nightvision vai ignorar a visibilidade de todos os setores. No jogo original, ela apenas troca a paleta global além de setar a paleta de certas sprites. É recomendado deixar a opção <pre>Netplay Options > NetFlags > [DOS] Useless Nightvision</pre> desligada para melhores resultados (i.e. brilho dos players setados para o valor mínimo para que não seja afetado pelo shading do setor).</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/rebalanced-nightvision.gif" alt="rebalanced nightvision" class="screenshot">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="projeteis-da-devastator-mais-rapidos">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Projéteis da Devastator mais Rápidos <a href="#projeteis-da-devastator-mais-rapidos">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>Os projeteis da devastator vão se mover mais rápido. A velocidade foi alterada de <pre>664</pre> para <pre>1024</pre> (a quantidade de projéteis atirados por segundo continua a mesma). Isso tornará uma arma obviamente inútil em uma arma situcionalmente boa, especialmente em locais apertados.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="debuff-de-velocidade-da-freezer">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Debuff de Velocidade da Freezer <a href="#debuff-de-velocidade-da-freezer">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>A Freezer vai causar um pequeno debuff temporário que reduz pela metade a velocidade de quem for atingido. Após 2 segundos de ter sido acertado, a velocidade de movimentação voltará ao normal. Isso é útil pois assim que um oponente for acertado, acertá-lo mais vezes se tornará muito mais fácil. Essa mudança faz com que a Freezer se torne uma opção razoável em locais apertados. Obviamente será menos efetiva que a RPG, a Shrinker, ou até mesmo a Devastator rebalanceada, mas conseguir o atomic health derrubado por players congelados será um objetivo mais realístico agora.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="botas-negam-o-debuff-da-freezer">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Botas Negam o Debuff da Freezer <a href="#botas-negam-o-debuff-da-freezer">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>As botas te farão imune ao novo debuff da freezer. Como resultado, as botas serão levemente consumidas em cada hit. Isso foi feito para que exista uma contra-medida para o novo debuff de status da Freezer, similar a como o Steroids é com a Shrinker.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="botas-diminuem-o-dano-de-queda-pela-metade">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Botas Diminuem o Dano de Queda pela Metade <a href="#botas-diminuem-o-dano-de-queda-pela-metade">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>As botas vão diminuir o dano de queda pela metade e serão consumidas proporcionalmente com o dano absorvido. As boots eram basicamente um item de inventário quase inútil ( e isso meio que ainda não mudará), mas agora ela ao menos terá um pouco mais de utilidade.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="holoduke-com-angulo-fixo">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Holoduke com Ângulo Fixo <a href="#holoduke-com-angulo-fixo">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>O Holoduke agora irá spawnar com um ângulo fixo: de frente para o jogador. Além disso, ele NÃO irá mudar de ângulo com base no ângulo de visão do jogador (i.e. vai permanecer voltado para o ângulo com que foi spawnado). A ideia é fazer com que o holoduke seja mais parecido com um jogador real.</span>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="frames-adicionais-do-holoduke">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Frames adicionais do Holoduke <a href="#frames-adicionais-do-holoduke">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+
+<span>O estado de animação do holoduke agora será o mesmo do jogador no momento em que for spawnado. Isso significa que agora será possível spawnar um holoduke que permaneça abaixado, voando ou até mesmo diminuído! A idéia é que o holoduke possa ser utilizado como uma distração melhor.</span>
+                                </div>
+                            </section>    
+                        </div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

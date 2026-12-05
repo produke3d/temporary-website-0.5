@@ -1,0 +1,632 @@
+<html lang="en">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.3/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.3/" />
+
+        <!-- metas -->
+        <meta name="description" content="Duke Nukem 3D port based on xDuke 19.7.1. You can play with proDuke on NukemNet.">
+        
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                <a href="https://produke3d.github.io/temporary-website-0.5/en">Home</a>
+                
+
+                <span class="separator"></span>
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/archives/demos/">Archives</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.5/">Changelog</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-dukematch/">Documentation</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/port-+-grp/">Tutorials</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/pro-tips/in-game-tricks/warps/">Pro Tips</a>
+            
+                
+            
+
+            </div>
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">English</option>
+                <option value="pt">Português</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>CHANGELOG</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.5/">Alpha 0.5</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.4/">Alpha 0.4</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.3.1/">Alpha 0.3.1</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.3/">Alpha 0.3</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.2/">Alpha 0.2</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.1/">Alpha 0.1</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content"><h1>Alpha 0.3</h1><hr>
+
+
+<h3>
+    <span>March 28th, 2026</span>
+    
+</h3>
+
+<a href="https://produke3d.github.io/temporary-website-0.5/$common/res/download/produke-alpha-v0.3.zip" download="produke-alpha-v0.3.zip">
+    <div class="flex-columns flex-gap-16 flex-align-items-center">
+        <img style="width: 16px;" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/zip.png" alt="produke-alpha-v0.3.zip">
+        produke-alpha-v0.3.zip
+    </div>
+</a>
+
+<span>First of all, the proDuke team wish to all Duke fans a happy Duke3D 30th anniversary - on January 26, 1996, Duke3D was having its first release as a shareware version.</span>
+
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/updates/produke-0.3.png" class="responsive">
+
+<span>The focus of this update was to make DMOs functional again. It packs a lot of bug fixes and new features for demo playback.</span>
+ 
+
+<span>A very hard work was made to also fix playback of original demos from DOS (Duke Nukem 3D 1.5 Atomic Edition). <b>This is broken in xDuke and all ports that derive from it.</b></span>
+
+
+<span>Another very important feature in this version is the IPv6 native support (full dual-stack).</span>
+ 
+
+<h2>
+    <span>New Features</span>
+    
+</h2>
+
+<ul>
+    <li>
+        <span>Native IPv6 support.</span>
+        
+    </li>
+    <li>
+        <span>Automatic screenshots.</span>
+        
+    </li>            
+    <li>
+        <span>Demo autorecord.</span>
+        
+    </li>
+    <li>
+        <span>New console command <pre>RECORD &lt;0/1/2&gt;</pre> or <pre>RECORD &lt;OFF/ON/AUTO&gt;</pre> to quickly toggle demo recording.</span>
+        
+    </li>
+    <li>
+        <span>New behavior for F8 key: toggle demo recording. Toggling the in game messages/quotes (F8's old behavior) is now moved to the HUD/MENU SETUP.</span>
+        
+    </li>
+    <li>
+        <span>Chat saved inside DMO file.</span>
+        
+    </li>
+    <li>
+        <span>Map CRC saved inside demo file to prevent usermap name conflicts.</span>
+                        
+    </li>
+    <li>
+        <span>Date and time of match saved inside of DMO file.</span>
+                        
+    </li>
+    <li>
+        <span>Open DMO files with proDuke using double click or via drag and drop.</span>
+        
+    </li>
+    <li>
+        <span>Option to display outlines and overhead info while watching DMOs (players, projectiles, markers, holodukes and dropped weapons).</span>
+        
+    </li>
+    <li>
+        <span>Damage numbers (new netflag).</span>
+        
+    </li>
+    <li>
+        <span>Various other new netflags.</span>
+        
+    </li>
+    <li>
+        <span>Support for custom crosshair tiles via crosshair.art.</span>
+        
+    </li>
+    <li>
+        <span>New crosshair option to indicate current autoaim mode (A.A. Tied).</span>
+        
+    </li>
+    <li>
+        <span>New Weapon Auto Switch option based on the weapon preference list.</span>
+        
+    </li>
+    <li>
+        <span>New scorebar modes.</span>
+        
+    </li>
+    <li>
+        <span>Shows a spinning nuke icon above the player's head when he's typing or on the menus.</span>
+        
+    </li>
+    <li>
+        <span>Message hotkeys and chat behavior options.</span>
+        
+    </li>
+    <li>
+        <span>Offline multiplayer menu.</span>
+        
+    </li>
+    <li>
+        <span>Air display on HUD.</span>
+        
+    </li>
+    <li>
+        <span>Indicator for the current team on HUD (can be toggled off via the menus).</span>
+        
+    </li>
+    <li>
+        <span>New obituaries mode (hybrid).</span>
+        
+    </li>
+    <li>
+        <span>Show player who pressed the nuke button.</span>
+        
+    </li>            
+    <li>
+        <span>Secrets and monsters kill count while displaying the map.</span>
+        
+    </li>
+    <li>
+        <span>New console command <pre>MAP &lt;map_name&gt;</pre> to quickly open a given user map.</span>
+        
+    </li>
+    <li>
+        <span>More palette filters so itens/weapons/buttons/cracks are exclusive to certain game modes (similar to how pal 1 makes them exclusive for multiplayer). Check the <a href="https://produke.com.br/?p=mapping-guide">Mapping Guide</a> for more information.</span>
+        
+    </li>
+    <li>
+        <span>The holoduke from the rebalanced mode now has a new effect: instead of triggering the enemies autoaim, it will now always be spawned at the same state that the player is currently in (e.g. standing, crouching, swimming, flying or shrunk) and will have a fixed angle (properly works as a decoy).</span>
+        
+    </li>
+</ul>
+
+<h2>
+    <span>Improvements</span>
+    
+</h2>
+
+<ul>
+    <li>
+        <span>Improved security measures against potential cheaters.</span>
+        
+    </li>
+    <li>
+        <span>Various menu improvements.</span>
+        
+    </li>
+    <li>
+        <span>Static SDL.DLL and SDL_MIXER.DLL embeded inside the produke.exe. No need to have these files in the game directory anymore. This also improves game performance.</span>
+        
+    </li>
+    <li>
+        <span>Now the game reads it's mandatory files from produke.grp. No need to have LOOKUP.DAT and TILES023.ART in the game directory anymore.</span>
+        
+    </li>
+    <li>
+        <span>Screenshots are now saved as 8bit PNG files (smaller disk size).</span>
+        
+    </li>
+    <li>
+        <span>Now demos keep recording even after a player quits.</span>
+        
+    </li>
+    <li>
+        <span>Now the game records a new demo when changing maps (as long RECORD is set to AUTO).</span>
+        
+    </li>
+    <li>
+        <span>Demos now record current items and weapons of each player when advancing levels in COOP modes.</span>
+        
+    </li>
+    <li>
+        <span>Now it's possible to play with up to 15 BOTs. (16 players in total).</span>
+        
+    </li>
+    <li>
+        <span>Yellow latency indicador changed from 5 game tics (~166ms) to 3 games tics (~100ms).</span>
+        
+    </li>
+    <li>
+        <span>Obituaries now detect more death types, like monsters and environment damage.</span>
+        
+    </li>
+    <li>
+        <span>COOP/Survival games now have a scorebar (kill count/damage inflicted to monsters).</span>
+        
+    </li>
+    <li>
+        <span>Offscreen indicators for CTF and Terminator game modes (Outlines must be toggled ON).</span>
+        
+    </li>
+    <li>
+        <span>Game mode specific HUD elements can now be toggled off on the menus.</span>
+        
+    </li>
+    <li>
+        <span>Refactored the score limit display message.</span>
+        
+    </li>
+    <li>
+        <span>Now the game shows who paused the game.</span>
+        
+    </li>
+    <li>
+        <span>New netflag presets.</span>
+        
+    </li>
+    <li>
+        <span>Improved weapon preference menu selection.</span>
+        
+    </li>
+    <li>
+        <span>Smaller font in submenus (Duke 1.3 font art).</span>
+        
+    </li>
+    <li>
+        <span>Purple palette in outlines now show as propper purple instead of orangeish.</span>
+        
+    </li>
+    <li>
+        <span>The game menu won't open up anymore when exiting the console by pressing ESC.</span>
+        
+    </li>
+    <li>
+        <span>Now you can only close the console by pressing ESC. This is done so you can type the configured console key in the terminal if you want. Also, the configured key will not be typed automaticaly into the terminal if you're just opening the console.</span>
+        
+    </li>
+    <li>
+        <span>Enlarging/shrinking the screen is now disabled while typing.</span>
+        
+    </li>
+    <li>
+        <span>Console now supports shifted keys (!, @, #, etc).</span>
+        
+    </li>
+</ul>
+
+<h2>
+    <span>Bug Fixes (from proDuke 0.2)</span>
+    
+</h2>
+
+<ul>
+    <li>
+        <span>Fixed DMO files not being recorded correctly.</span>
+        
+    </li>
+    <li>
+        <span>Fixed playback of xDuke DMOs.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug where the DM spawn points would be used if the map had TEAM spawn points but they were not enough (now the TEAM spawn points can be used more than once per player).</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug where an empty message is sent if you press any key but Enter.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug where an incorrect sprite was shown in overhead info if user nickname contained spaces.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug where infinite player jibs would spawn when the game tried to Force Respawn a player on TLMS that had no lives left.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug where the game would desync while playing Terminator mode with duke talk disabled.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug where weapon preferences was not being saved to CFG.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug where allied weapons would show through walls even with team outlines disabled.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug where default match netflags were not being set during game initialization.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug where player shadows were being rendered in SoS (sector over sector) situations.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug where outlines and overhead info sprites were being affected by the map's global visiblity.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug where the game would close if opened without a duke3d.cfg.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug where the player color would show incorrectly in the menu.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug where some sprites would clip through the walls when widescreen is enabled. This is a bug present in rDuke's code.</span>
+        
+    </li>
+</ul>
+
+<h2>
+    <span>Original Bug Fixes (from xDuke)</span>
+    
+</h2>
+
+<ul>
+    <li>
+        <span><b>Fixed playback of original DOS DMOs (demos 1, 2 and 3 from Duke Nukemm 3D 1.5 Atomic GRP).</b></span>
+        
+    </li>
+    <li>
+        <span><b>Fixed a bug in which the game wouldn't properly release the ALT key (often when doing ALT+TAB), so it would consider it to be pressed while it wasn't, potentially resulting in FullScreen toggling when the user pressed ENTER.</b></span>
+        
+    </li>
+    <li>
+        <span>Demo cams work again (it was disabled in xDuke) and can be toggled on and off.</span>
+        
+    </li>
+    <li>
+        <span>Fixed the famous E4L11 (Area 51) crash that happens when a player goes through the air shaft in the outside area.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a crash that could happen in E1L2 (Red Light District) when viewing the automap near the dark corridor.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug where global palettes (nightvision/underwater) would reset when switching from fullscreen to windowed and vice-versa.</span>
+        
+    </li>
+</ul>
+
+<h2>
+    <span>Original Bug Fixes (from DOS)</span>
+    
+</h2>
+
+<ul>
+    <li>
+        <span>Fixed a bug that happenned on the first spawning if the spawn point's X/Y position is shared between 2 sectors (i.e. SOS), then the player may spawn on the wrong sector instead of spawning on the sector the APLAYER sprite is placed (e.g. E2L11 - Lunatic Fringe(P3, P4, P5, P6), E4L9 - Derelitic(P5, P6), h-32.map(P3)).</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug that happenned on COOP in which every other player would always start with P1's health points.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug that happenned on COOP in which if a player were carrying a weapon with no ammo at the moment the level ended, he would then start the next map carrying that empty weapon and the game wouldn't try to perform a weapon switch.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug where the player would respawn shrunk in some situations.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug in which actors that are hit directly with a shrinker projectile may not actually be shrunk. On the original game, when the Shrinker projectile hits something it spawns a small radius/area of effect and actors inside that area will be shrunk (the hit by itself had no effect). Most of the time the radius is big enough to reach the actor that was hit, but that wasn't always the case . The most famous example was auto aimed Shrinker shots against mini blatlelords, but the bug could happen against most actors, including other players in a Dukematch.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug where the crane would pick the closest player when the grabbed player dies.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug that happened after a Player is eaten up by a Greenslime, the slime would instantly warp to the nearest player and would immediately start eating him up.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug related to weapon switching, in which the game wouldn't even consider the Expander when doing an automatic switch when out of ammo OR when cancelling the recoil animation for a fast-switch.</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug related to weapon switching, in which the game would perform an invonluntary weapon switches due to having another weapon key being pressed during the end of the firing animation.(e.g fire with the Shotgun, wait for the middle of the firing animation (doing it sooner will result in a fire animation cancel for a fast weapon switch, and that won't trigger the bug), then press the RPG key and keep it held until the firing animation ends. Now, fire again with the Shotgun: after firing, the game will perform an involuntary fast switch into the RPG - what happens is that, due to a bug, thee game kept the RPG key stored, and will use it for the animation cancel, since that's not cleared).</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug related to weapon switching, in which the game would perform a buggy empty auto switch when performing the previous bug (c) if the stored weapon is also the current weapon and that weapon has only 1 ammo left, like it was in DOS (e.g. first, get an RPG and spend its ammo until it has only 1 shot left. Now, fire with a Shotgun and "store" the RPG wepaon switch "stored" (like explained on the case (c)), but do not fire with the Shotgun again, instead, press the RPG key yourself to switch weapons and only press the fire key - the game will fire the last RPG rocket and will try to do the same invonluntary switch as the previous bug, but that will fail since the weapon it's trying to switch to has no ammo - leaving the game without knowing what to do, resulting in the player getting stuck with the RPG and unable to fire).</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug related to weapon switching, in which the game would perform a buggy empty auto switch after stomping a shrunk player (e.g. if shooting twice from point-blank (without releasing fire) with a Shrinker with exactly 2 ammo, after the stomp the player would be stuck with a non-flashing Shrinker and would be unable to shoot).</span>
+        
+    </li>
+    <li>
+        <span>Fixed a bug where the game would default to P1's global palette (e.g. underwater palette) when performing screen flashes (e.g. when picking up an item) while displaying other player's screen from watching demos OR from peeking and ally's screen.</span>
+        
+    </li>
+    <li>
+        <span>Fixed various bugs with the display of steroids trail.</span>
+        
+    </li>
+    <li>
+        <span>The <pre>DNSKILL0</pre> cheat now properly sets the game to the NO MONSTERS (by enabling the netflag) instead of getting rid of all actors (monsters, itens, weapons, etc).</span>
+        
+    </li>
+</ul></div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>
