@@ -195,7 +195,7 @@
 <span>Agora você pode assistir partidas online ou offline no modo espectador.</span>
 
 
-<span>Seja usando o argumento de linha de comando<pre>-spec</pre> para já começar a partida como espectadorou pelo jogo através do menu principal.</span>
+<span>Seja usando o argumento de linha de comando<pre>-spec</pre> para já começar a partida como espectador ou pelo jogo através do menu principal.</span>
 
 
 <span>Se você estiver no NukemNet, pode configurar para iniciar o jogo como espectador diretamente da sala do jogo:</span>
@@ -473,11 +473,15 @@
 
 <span>Enquanto estiver no modo espectador, você poderá livremente ver as telas dos demais jogadores com a função <pre>View Next Player</pre> (o antigo K/coopview). <strong>Certifique-se de configurar uma tecla para essa função novamente</strong>, pois nós tivemos que alterar essa definição de tecla no proDuke.</span>
 
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/view-next-player.png" alt="view next player">
+
+
+<span>Mensagens de chat enviadas por espectadores serão transparentes para melhor sinalizar sua condição de espectador.</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/spectator-message.png" alt="spectator message">
+
 
 <span>As opções de <pre>FORCE DAMAGE NUMBERS</pre>, <pre>FORCE OUTLINES</pre> e <pre>FORCE OVERHEAD INFO</pre> foram expandidas para o modo espectador também (agora valem tanto para o modo espectador quanto para o Player de Demos).</span>
-
-
-<span>Mensagens de chat enviadas por espectadores serão transparentes para melhor sinalizar sua condição de espectador. Na barra de pontuação um pequeno ícone de câmera será exibido à esquerda dos nomes dos jogadores que estiverem como espectador.</span>
 
                             <section id="camera-livre">
                                 <div class="flex-rows flex-gap-32">
@@ -486,35 +490,74 @@
                                     
 
 
-<li>
-    
-    <span>Como complemento ao modo espectador, há agora o modo de <strong>Câmera Livre</strong>. Esse modo poderá ser utilizado enquanto assistindo uma partida como espectador ou também ao utilizar o Player de Demos.</span>
 
-    
-    <span>Para ativar esse modo enquanto estiver de espectador (ou enquanto estiver vendo uma demo pelo Player de Demos), você deverá acionar a tecla <pre>Toggle Freecam</pre>, que vem setada por padrão na tecla <pre>Backspace</pre>. Você pode mudar as binds da Câmera Livre em <pre>OPTIONS > DEMO/SPEC SETUP > FREECAM OPTIONS > FREECAN HOTKEYS...</pre>, caso desejar.</span>
+<span>Como complemento ao modo espectador, há agora o modo de <strong>Câmera Livre</strong>. Esse modo poderá ser utilizado enquanto assistindo uma partida como espectador ou também ao utilizar o Player de Demos.</span>
 
-    
-    <span>Também há a tecla de <pre>Freecam Speed</pre>. Você pode dobrar a velocidade de movimentação da Câmera Livre com ela. A tecla padrão vem setada no <pre>R</pre> (mesma tecla padrão do Steroids).</span>
-
-    
-    
-    <span>Finalmente, há também a tecla de <pre>Freecam Mode</pre>. Ela permite você trocar o modo de movimentação. A tecla padrão vem setada no <pre>J</pre> (mesma tecla padrão do JetPack). As opções são:</span>
-    <span>
-        <ul>
-            <li><strong>Normal:</strong> respeita a colisão normal da geometrica do mapa;</li>
-            <li><strong>Smart (padrão):</strong> estilo de movimentação análogo aoeditor de mapas;</li>
-            <li><strong>No-Clip:</strong> totalmente livre das limitações impostas pela geometria do mapa.</li>
-        </ul>
-    </span>
-
-    
-    <span>Por padrão, as transições de teleportes (e.g. teletransportes normais, setores de água, teleportes estilo bueiro) serão automaticas, mas você pode mudar a opção em <pre>OPTIONS > DEMO/SPEC SETUP > FREECAM OPTIONS > TELEPORT TRANSITIONS</pre> para que seja necessário apertar a tecla [OPEN].</span>
-
-    
-    <span>Ao entrar no modo espectador, a visão inicial será setada para o modo Câmera Livre, porém você pode configurar para que aponte para um jogador (se disponível) ao trocar a opção em <pre>OPTIONS > DEMO/SPEC SETUP > DEFAULT SPECTATOR VIEW</pre>.</span>
+<video controls="" poster="">
+    <source src="https://produke3d.github.io/temporary-website-0.5/$common/res/videos/freecam-showcase.mp4" type="video/mp4">
+</video>
 
 
-</li>
+<span>Para ativar esse modo enquanto estiver de espectador (ou enquanto estiver vendo uma demo pelo Player de Demos), você deverá acionar a tecla <pre>Toggle Freecam</pre>, que vem setada por padrão na tecla <pre>Backspace</pre>. Você pode mudar as binds da Câmera Livre em <pre>OPTIONS > DEMO/SPEC SETUP > FREECAM OPTIONS > FREECAN HOTKEYS...</pre>, caso desejar.</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/freecam-bindings.png" alt="freecam bindings">
+
+
+<span>Também há a tecla de <pre>Freecam Speed</pre>. Você pode dobrar a velocidade de movimentação da Câmera Livre com ela. A tecla padrão vem setada no <pre>R</pre> (mesma tecla padrão do Steroids).</span>
+
+
+<span>Finalmente, há também a tecla de <pre>Freecam Mode</pre>. Ela permite você trocar o modo de movimentação. A tecla padrão vem setada no <pre>J</pre> (mesma tecla padrão do JetPack). As opções são:</span>
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>MODO</span>
+            </th>
+            <th>
+                
+                <span>DESCRIÇÃO</span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Normal</td>
+            <td>
+                
+                <span>Respeita a colisão normal da geometrica do mapa.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                
+                <span>Smart (padrão)</span>
+            </td>
+            <td>
+                
+                <span>Estilo de movimentação análogo ao editor de mapas.</span>
+            </td>
+        </tr>
+        <tr>
+            <td>No-Clip</td>
+            <td>
+                
+                <span>Totalmente livre das limitações impostas pela geometria do mapa.</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+
+<span>Por padrão, as transições de teleportes (e.g. teletransportes normais, setores de água, teleportes estilo bueiro) serão automaticas, mas você pode mudar a opção em <pre>OPTIONS > DEMO/SPEC SETUP > FREECAM OPTIONS > TELEPORT TRANSITIONS</pre> para que seja necessário apertar a tecla [OPEN].</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/teleport-transitions.png" alt="teleporter transitions">
+
+
+<span>Ao entrar no modo espectador, a visão inicial será setada para o modo Câmera Livre, porém você pode configurar para que aponte para um jogador (se disponível) ao trocar a opção em <pre>OPTIONS > DEMO/SPEC SETUP > DEFAULT SPECTATOR VIEW</pre>.</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/default-spectator-view.png" alt="defgault spectator view">
                                 </div>
                             </section>    
                         
