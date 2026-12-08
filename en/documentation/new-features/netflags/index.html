@@ -1,0 +1,924 @@
+<html lang="en">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/netflags/" />
+
+        <!-- metas -->
+        <meta name="description" content="Duke Nukem 3D port based on xDuke 19.7.1. You can play with proDuke on NukemNet.">
+        
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                <a href="https://produke3d.github.io/temporary-website-0.5/en">Home</a>
+                
+
+                <span class="separator"></span>
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/archives/demos/">Archives</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.5/">Changelog</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/">Documentation</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/port-+-grp/">Tutorials</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/pro-tips/in-game-tricks/warps/">Pro Tips</a>
+            
+                
+            
+
+            </div>
+
+            <img id="icon" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="logo">
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">EN</option>
+                <option value="pt">PT</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>NEW FEATURES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/">New Game Modes</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/">Spectator Mode</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/">NetFlags</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>IMPROVEMENTS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/gameplay-improvements/">Gameplay Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/teamplay-improvements/">Teamplay Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/hud-improvements/">HUD Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/quality-of-life-improvements/">Quality of Life Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/demo-improvements/">Demo Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/engine-improvements/">Engine Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/security-improvements/">Security Improvements</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>GAME MODIFIERS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/arsenal-rebalance/">Arsenal Rebalance</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/restored-legacy-features/">Restored Legacy Features</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>BUG FIXES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/original-dos-bug-fixes/">Original DOS Bug Fixes</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/xduke-bug-fixes/">xDuke Bug Fixes</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>FOR DEVELOPERS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/command-line-arguments/">Command Line Arguments</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/args-builder/">Args Builder</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content"><h1>NetFlags</h1><hr>
+
+
+<span>All of proDuke's new features and modifications are toggled via NetFlags. These are a collection of options that can be toggled in-game through the menu or on start-up through command line arguments.</span>
+
+
+                            <section id="netflags">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>NetFlags <a href="#netflags">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Now, under <pre>Netplay Options</pre>, there is a new menu called <pre>NetFlags</pre>. You can toggle on/off most of the new features through here. Also, some of the original game options (shown in blue) have been moved to here, like setting wheter the match will be "spawn" or "no spawn", coop friendly fire, starting with keycards or not, etc.</span>
+
+<span>The number shown above the menu is a <strong style="color: var(--progold);">bitfield</strong> representing all enabled flags, go to <a href="#command-line-arguments">command line arguments</a> to learn more. You can use the <a href="#args-builder">args builder</a> to generate the argument.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/netflags.gif" alt="netflags" class="screenshot">
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>IN GAME NAME</span>
+                
+            </th>
+            <th>
+                <span>DESCRIPTION</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td colspan="2"><strong style="color: var(--progold);">NETFLAGS A</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <span>Weapons Pickable Once</span>
+                
+            </td>
+            <td>
+                <span>Originally a built-in behavior of COOP and DM(NO SPAWN).<br/>
+                    Makes it impossible to pick again a weapon that you already have.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Respawn Monsters</span>
+                
+            </td>
+            <td>
+                <span>Dead monsters will respawn after being dead for 30 in game seconds.<br/>
+                    Usually, but not necessarily, coupled with the Damn I'm Good skill.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Respawn Items</span>
+                
+            </td>
+            <td>
+                <span>Items (health items, armor, weapons and ammo) will respawn in 30 seconds after being picked.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Respawn Inventory</span>
+                
+            </td>
+            <td>
+                <span>Inventory items (Medkit, Steroids, Holoduke, Jetpack, Nightvision, Scuba Gear and Boots) will respawn in 30 seconds after being picked.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Markers</span>
+                
+            </td>
+            <td>
+                <span>In case the netflags <strong style="color: var(--progold);">Respawn Items</strong> and/&#8203;or <strong style="color: var(--progold);">Respawn Inventory</strong> netflag(s) is(are) enabled, a spinning icon will spawn on the map to display how long it will take for the item to respawn.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Don't Spawn Monsters</span>
+                
+            </td>
+            <td>
+                <span>No monster will be spawned. Recommended for PVP modes.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Don't Spawn Keycards</span>
+                
+            </td>
+            <td>
+                <span>Originally a built-in behavior of DM(SPAWN) and DM(NO SPAWN).<br/>
+                    No keycard will be spawned on the map.<br/>
+                    Not to be confused with players spawning already having the keycards on PVP modes, that is now part of the <a href="#starting-inventory"><b>Starting Inventory</b></a> options.</span>
+                
+            </td>
+        </tr>        
+        <tr>
+            <td>
+                <span>Spawn DM Only Switches</span>
+                
+            </td>
+            <td>
+                <span>Originally a built-in behavior of DM(SPAWN) and DM(NO SPAWN).<br/>
+                    Makes it so DM only switches will spawn on the map.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Spawn MP Only Items</span>
+                
+            </td>
+            <td>
+                <span>Originally a built-in behavior of all online modes.<br/>
+                    Makes it so MP only items will spawn on the map.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[COOP/&#8203;TEAMS] Friendly Fire</span>
+                
+            </td>
+            <td>
+                <span>If enabled, it will be possible to hurt allies (COOP/&#8203;Survival as well as on team based modes).<br/>
+                    Originally, if disabled, this would also make it impossible to hurt yourself with your own weapons, but this was fixed in proDuke.<br/>
+                    This original behavior can be restored by enabling the NetFlagsC <strong style="color: var(--progold);">[DOS] FFire Excludes Self</strong>.
+                </span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[COOP/&#8203;TEAMS] Autoaim On Allies</span>
+                
+            </td>
+            <td>
+                <span>The autoaim will also work on allies.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[COOP/&#8203;TEAMS] Global Ally Sounds</span>
+                
+            </td>
+            <td>
+                <span>Originally a built-in behavior of COOP.<br/>
+                    Ally emitted sounds will be global (e.g. Duke Talk).</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[COOP/&#8203;TEAMS] Disable Spycam/&#8203;Mapview</span>
+                
+            </td>
+            <td>
+                <span>Disables the Spycam/&#8203;Coop view in cooperative and team-based modes for all players. Will also not show allies on the map.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Revealed Automap</span>
+                
+            </td>
+            <td>
+                <span>The automap will be fully revelead from start.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>No Map Exit</span>
+                
+            </td>
+            <td>
+                <span>Makes it so it's impossible to normally exit the map (e.g. hitting the nuke button). It's still possible to change maps through the menus.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>No Target Names</span>
+                
+            </td>
+            <td>
+                <span>Global toggle of Target Names (disables it from the match, regardless of individual player local settings').</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Weapon Always Drops On Kill</span>
+                
+            </td>
+            <td>
+                <span>The player will <b>always</b> drop its weapon upon dying, instead of only doing it #% of the time (original behavior).</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Force Respawn</span>
+                
+            </td>
+            <td>
+                <span>Makes it so you'll respawn immediatelly upon dying. Highly recommended for the Last Man Standing (LMS) game mode.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[PVP] Respawn Farthest</span>
+                
+            </td>
+            <td>
+                <span>Makes it so you'll always respawn on the farthest available respawn point relative to where you just died, instead of respawning at one random spawn point available. Has no effect on COOP and Survival modes.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[TEAMS] Mixed Team Spawn Points</span>
+                
+            </td>
+            <td>
+                <span>If the current game mode is a Team mode AND in case the map has team spawn points, these spawn points will be assigned regardless of which team each player is on.<br/>
+                    This option must stay disabled for the CTF modes to work properly. Its main use is to play TDM/&#8203;TLMS on CTF maps (so spawns can happen anywhere)</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Damage Numbers</span>
+                
+            </td>
+            <td>
+                <span>Displays the inflicted damage on players and on monsters.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[COOP/&#8203;TEAMS/&#8203;TERM] Overhead Info</span>
+                
+            </td>
+            <td>
+                <span>Allied players (or the Terminator itself and its targets, in case of the Terminator mode) will have an overhead text showing their name and current health.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[COOP/&#8203;TEAMS/&#8203;TERM] Outlines</span>
+                
+            </td>
+            <td>
+                <span>Allied players (or the Terminator itself and its targets, in case of the Terminator mode) will have an outline that can be seen through walls.<br/>
+                    Will also be seen through walls:<br/>
+                    (a)The overhead info, the player weapon and the typing/&#8203;menu icon (if <strong style="color: var(--progold);">[COOP/&#8203;TEAMS/&#8203;TERM] Overhead Info</strong> is enabled);<br/>
+                    (b)The allied tripbombs (if <strong style="color: var(--progold);">[TEAMS] Colored Tripbombs</strong> is enabled);</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[CTF] Outline On Flags</span>
+                
+            </td>
+            <td>
+                <span>All CTF flags will have an outline (that can be seen through walls).</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[CTF] Flag Returns Instantly</span>
+                
+            </td>
+            <td>
+                <span>The CTF flag will return instantly upon being dropped, instead of requiring an allied player to touch it for it to be returned (or having to wait for the countdown to be depleted).</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[CTF] Flag Auto Detonate</span>
+                
+            </td>
+            <td>
+                <span>Upon being captured, the CTF flag will have a countdown of 30 in game seconds for it to be delivered. It will auto detonate if not delivered in time, forcing it to be dropped by killing the carrying player.<br/>
+                    This setting simulates the CTF mode from Shadow Warrior.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Force Gameover on Spec</span>
+                
+            </td>
+            <td>
+                <span>Switching to Spectator mode will immediatelly force the gameover condition (i.e. blocks the player from joining back into the current match).</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Isolated Seec Chat</span>
+                
+            </td>
+            <td>
+                <span>Active players and Spectators can't chat with each other.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[COOP] KeyCards Are Shared</span>
+                
+            </td>
+            <td>
+                <span>Makes it so the access keycards are shared by you and your allies. That is, when someone picks/&#8203;expends one, everyone will simultaneously gain/&#8203;expend it.<br/>
+                    Highly recommended for the Survival mode, otherwise a player dying with a keycard will potentially break the map.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[SURV/&#8203;TLMS] Lives Are Shared</span>
+                
+            </td>
+            <td>
+                <span>Makes it so the <strong style="color: var(--progold);">Extra Lives</strong> amount is shared by you and your allies, instead of being per player.<br/>
+                    Only for the game modes with allies and limited respawning (Survival/&#8203;TLMS).</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[COOP] Episode Continuity</span>
+                
+            </td>
+            <td>
+                <span>Makes it so the <strong style="color: var(--progold);">Extra Lives</strong>, the elapsed time as well as the player's current scores/&#8203;damage inflicted will pass to the next map of an episode.<br/>
+                    Note that this also makes the <strong style="color: var(--progold);">time limit</strong> be for the whole episode instead of being per map.<br/>
+                    Only for the game modes against monsters (COOP/&#8203;Survival).</span>
+                
+            </td>
+        </tr>
+
+        <tr> 
+            <td colspan="2"><strong style="color: var(--progold);">NETFLAGS B</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <span>[TEAMS] Colored Tripbombs</span>
+                
+            </td>
+            <td>
+                <span>Enables the team colored trip bombs.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[CTF] No Steroids If With Flag</span>
+                
+            </td>
+            <td>
+                <span>Disables the use of Steroids by the player carrying the flag. In case it's being used on the moment a flag is picked, the Steroids will be depleted instantly.<br/>
+                    Serves as a balance measure for certain maps.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[CTF] No Jetpack If With Flag</span>
+                
+            </td>
+            <td>
+                <span>Disables the use of Jetpack by the player carrying the flag. In case it's being used on the moment a flag is picked, the Jetpack will be deactivated instantly.<br/>
+                    Serves as a balance measure for certain maps.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[TERM] No Infinite Jetpack</span>
+                
+            </td>
+            <td>
+                <span>Disables the natural Terminator ability of having infinite Jetpack.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[TERM] No Shrinker Immunity</span>
+                
+            </td>
+            <td>
+                <span>Disables the natural Terminator ability of having Shrinker Immunity.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[TERM] No Freezer Weakness</span>
+                
+            </td>
+            <td>
+                <span>Disables the natural Terminator weakness of receiving 4x Freezer damage.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2"><strong style="color: var(--progold);">NETFLAGS C</strong></td>
+        </tr>
+        <tr>
+            <td>
+                <span>Arsenal Rebalance</span>
+                
+            </td>
+            <td>
+                <span>Rebalance of certain weapons/&#8203;items so they are more useful. For the complete list of changes, see <a href="#nightvision-full-visibility">this</a>.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Laser Invisible W/&#8203;O Nightvision</span>
+                
+            </td>
+            <td>
+                <span>Tripbomb lasers will only be visible if Nightvision is on.<br/>
+                    Same effect as line 90 from USER.CON.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Freezer Can't Hurt Owner</span>
+                
+            </td>
+            <td>
+                <span>Players will be invulnerable from freezer projectiles shot by themselves.<br/>
+                    Same effect as line 55 from USER.CON.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Destructable Cameras</span>
+                
+            </td>
+            <td>
+                <span>Cameras are now destructable.<br/>
+                    Same effect as line 54 from USER.CON.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[1.3D] Double Kick</span>
+                
+            </td>
+            <td>
+                <span>Allows kicking with both legs at the same time, like on version 1.3d.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[1.3D] No Expander</span>
+                
+            </td>
+            <td>
+                <span>Disables the Expander, like on version 1.3d.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Fix Tripbombs On Slopes</span>
+                
+            </td>
+            <td>
+                <span>Fixes the infamous bug of invisible tripbombs on inverted slopes.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[DOS] Classic Map Start Behaviors</span>
+                
+            </td>
+            <td>
+                <span>Recreates certain bugs/&#8203;behaviors that occurred during game start in DOS Duke:<br/>
+                    (a) proDuke TEAM spawn points (i.e. APLAYER sprites with a non-zero hitag) are now treated as normal DM Spawn points (to keep compatibility with bad designed older maps, e.g. warhouse.map);<br/>
+                    (b) proDuke palette filters for itens/&#8203;weapons/&#8203;buttons/&#8203;cracks to be exclusive to certain game modes (similar to how pal 1 makes them exclusive for multiplayer) will behave like normal mp-only filters (e.g. pal 1);<br/>
+                    (c) If a spawn point's X/&#8203;Y position is shared between 2 sectors (i.e. SOS), then the player may spawn on the wrong sector (only for the 1st spawn), instead of spawning on the sector the APLAYER sprite is placed (e.g. E2L11 - Lunatic Fringe(P3, P4, P5, P6), E4L9 - Derelitic(P5, P6), h-32.map(P3));<br/>
+                    (d) In COOP, everyone starts the next map with P1's health points;<br/>
+                    (e) In COOP, when passing to the next map while holding a weapon with no ammo, the player start holding that weapon and the game will NOT switch automatically to another weapon with ammo;
+                </span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[DOS] FFire Excludes Self</span>
+                
+            </td>
+            <td>
+                <span>Prevents self-inflicted damage if friendly fire is disabled, like in the DOS version.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[DOS] Can Respawn Drowning</span>
+                
+            </td>
+            <td>
+                <span>If a player drowns and respawns on an underwater sector, he'll respawn already receiving drowning damage, matching the DOS behavior (e.g. COOP on E2L9 - Overlord).</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[DOS] Invalid Shrink States</span>
+                
+            </td>
+            <td>
+                <span>Recreates certain bugs related to when the players can be shrinked:<br/>
+                    (a) If a player is stomped before the shrinking animation is completed AND if he respawn immediately after, he will respawn on a shrinking state (and may be stomped again), like it was on the original game;<br/>
+                    (b) When a player gets hit by a shrinker shot while shrinking (got hit twice, one hit right after the other), when growing back to normal he would immediately shrink again, due to the 2nd hit being stored/&#8203;queued;
+                </span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[DOS] Bad Shrinker Hit Detection</span>
+                
+            </td>
+            <td>
+                <span>Enables a DOS Duke bug in which actors that are hit directly with a shrinker projectile may not actually be shrunk. On the original game, when the Shrinker projectile hits something it spawns a small radius/&#8203;area of effect and actors inside that area will be shrunk (the hit by itself had no effect). Most of the time the radius is big enough to reach the actor that was hit, but that wasn't always the case. The most famous example was auto aimed Shrinker shots against mini blatlelords, but the bug could happen against most actors, including other players in a Dukematch.</span>
+                
+            </td>
+        </tr>        
+        <tr>
+            <td>
+                <span>[DOS] Bad Grow Explosion Owner</span>
+                
+            </td>
+            <td>
+                <span>Recreates the original DOS bug where the Expander's explosion kills would count frags for the player who exploded, instead of counting for who fired the Expander.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[DOS] Weapon Switching Bugs</span>
+                
+            </td>
+            <td>
+                <span>Recreates certain bugs related to weapon switching that happened on DOS duke:<br/>
+                    (a) No fast weapon switching (i.e. recoil animation cancel) into an alternate weapon, like it was in DOS (e.g. canceling post-fire shotgun animation into a slot7 weapon would always switch to Shrinker if you have ammo for both Shrinker and Expander, instead of switching to the last used weapon of that slot);<br/>
+                    (b) No automatic switch into an alternate weapon when the the ammo of the current weapon is depleted, like it was in DOS (e.g. the game doesn't even look if the Expander has ammo or not; when looking for the slot7 it only checks for the Shrinker);<br/>
+                    (c) Next/&#8203;Previous Weapon will NOT work when the current weapon is the Pipebomb's Hand Detonator;<br/>
+                    (d) Next Weapon will switch to empty Pistol when you don't have ammo for anything, instead of doing nothing;<br/>
+                    (e) Attempting to do a fast weapon switch into Next/&#8203;Previous Weapon will always result into Expander/&#8203;NOTHING, respectivelly, instead of the expected behavior;<br/>
+                    (f) Involuntary weapon switches due to having another weapon key being pressed during the end of the firing animation, like it was in DOS (e.g fire with the Shotgun, wait for the middle of the firing animation (doing it sooner will result in a fire animation cancel for a fast weapon switch, and that won't trigger the bug), then press the RPG key and keep it held until the firing animation ends. Now, fire again with the Shotgun: after firing, the game will perform an involuntary fast switch into the RPG - what happens is that, due to a bug, thee game kept the RPG key stored, and will use it for the animation cancel, since that's not cleared);<br/>
+                    (g) Buggy empty auto switch when performing the previous bug (c) if the stored weapon is also the current weapon and that weapon has only 1 ammo left, like it was in DOS (e.g. first, get an RPG and spend its ammo until it has only 1 shot left. Now, fire with a Shotgun and "store" the RPG wepaon switch "stored" (like explained on the case (c)), but do not fire with the Shotgun again, instead, press the RPG key yourself to switch weapons and only press the fire key - the game will fire the last RPG rocket and will try to do the same invonluntary switch as the previous bug, but that will fail since the weapon it's trying to switch to has no ammo - leaving the game without knowing what to do, resulting in the player getting stuck with the RPG and unable to fire);<br/>
+                    (h) Buggy empty auto switch after stomping a shrunk player (e.g. if shooting twice from point-blank (without releasing fire) with a Shrinker with exactly 2 ammo, after the stomp the player will be stuck with a non-flashing Shrinker and will be unable to fire);
+                </span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[DOS] Dead player swaping bugs</span>
+                
+            </td>
+            <td>
+                <span>Enables some original DOS duke bugs in which the game, on some contexts, confounds the dead player with the nearest player when:<br/>
+                    (a) Player is killed while being carried by a crane, then the nearest player would warp to the crane to be carried on his place;<br/>
+                    (b) Player is eaten up by a Greenslime, then the slime will instantly warp to the nearest player and will immediately start eating him up;
+                </span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[DOS] Useless Nightvision</span>
+                
+            </td>
+            <td>
+                <span>Restores the original Nightvision behavior:<br/>
+                    (a) Limited glow (sprite shading set to 0 instead of -127(proDuke default));<br/>
+                    (b) Allies/&#8203;yourself will also glow;
+                </span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>[DOS] Bad Hit Detection on Auto-aimed RPGs</span>
+                
+            </td>
+            <td>
+                <span>Restores the bug of auto-aimed RPGs having infinite vertical reach on its auto-aim target, due to the projectile detonating prematurely when inside a 256 unit wide X/&#8203;Y radius (Z coordinates were ignored, that's why the bug exists).</span>
+                
+            </td>
+        </tr>
+    </tbody>
+</table>
+                                </div>
+                            </section>    
+                        
+
+                            <section id="starting-weapons">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Starting Weapons <a href="#starting-weapons">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>You can make players always spawn with certain weapons by enabling the flags at the menu <pre>Netplay Options > Starting Weapon</pre>.</span>
+
+
+<span>The number shown above the menu is a <strong style="color: var(--progold);">bitfield</strong> representing the selected weapons, go to <a href="#command-line-arguments">command line arguments</a> to learn more. You can use the <a href="#args-builder">args builder</a> to generate the argument.</span>
+
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/starting-weapon.png" alt="staring weapon" class="screenshot">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="starting-inventory">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Starting Inventory <a href="#starting-inventory">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>You can make players always spawn with inventory items by enabling the flags at the menu <pre>Netplay Options > Starting Inventory</pre>.</span>
+
+
+<span>The number shown above the menu is a <strong style="color: var(--progold);">bitfield</strong> representing the selected inventory items, go to <a href="#command-line-arguments">command line arguments</a> to learn more. You can use the <a href="#args-builder">args builder</a> to generate the argument.</span>
+
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/starting-inventory.png" alt="staring inventory" class="screenshot">
+                                </div>
+                            </section>    
+                        </div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

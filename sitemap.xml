@@ -208,111 +208,231 @@
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-dukematch/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-dukematch/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-dukematch/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-dukematch/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/catch-the-flag/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/catch-the-flag/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/capture-a-bandeira/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/team-dukematch/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/team-dukematch/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/team-dukematch/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/capture-a-bandeira/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/catch-the-flag/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/capture-a-bandeira/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/team-dukematch/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/team-dukematch/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/team-dukematch/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/1-flag-ctf/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/1-flag-ctf/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/1-flag-ctf/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/catch-the-flag/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/catch-the-flag/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/capture-a-bandeira/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/1-flag-ctf/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/1-flag-ctf/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/1-flag-ctf/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/capture-a-bandeira/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/catch-the-flag/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/capture-a-bandeira/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/atk-def-ctf/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/atk-def-ctf/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/atk-def-ctf/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/1-flag-ctf/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/1-flag-ctf/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/1-flag-ctf/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/atk-def-ctf/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/atk-def-ctf/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/atk-def-ctf/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/1-flag-ctf/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/1-flag-ctf/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/1-flag-ctf/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/survival/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/survival/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/survival/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/atk-def-ctf/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/atk-def-ctf/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/atk-def-ctf/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/survival/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/survival/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/survival/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/atk-def-ctf/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/atk-def-ctf/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/atk-def-ctf/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/last-man-standing/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/last-man-standing/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/last-man-standing/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/survival/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/survival/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/survival/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/last-man-standing/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/last-man-standing/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/last-man-standing/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/survival/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/survival/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/survival/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-lms/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-lms/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-lms/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/last-man-standing/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/last-man-standing/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/last-man-standing/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-lms/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/team-lms/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/team-lms/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/last-man-standing/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/last-man-standing/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/last-man-standing/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/terminator/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/terminator/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/terminator/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/team-lms/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/team-lms/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/team-lms/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/terminator/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-game-modes/terminator/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novos-modos-de-jogo/terminator/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/team-lms/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/team-lms/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/team-lms/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/terminator/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/terminator/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/terminator/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/terminator/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/terminator/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/terminator/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/modo-espectador/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/modo-espectador/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/modo-espectador/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/freecam/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/freecam/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/modo-espectador/camera-livre/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/modo-espectador/camera-livre/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/freecam/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/modo-espectador/camera-livre/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/lock-spectators/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/lock-spectators/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/modo-espectador/travar-espectadores/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/modo-espectador/travar-espectadores/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/lock-spectators/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/modo-espectador/travar-espectadores/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/force-gameover-on-spectator/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/force-gameover-on-spectator/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/modo-espectador/orcar-gameover-ao-virar-espectador/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/modo-espectador/orcar-gameover-ao-virar-espectador/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/force-gameover-on-spectator/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/modo-espectador/orcar-gameover-ao-virar-espectador/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/restricted-spectator-chat/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/restricted-spectator-chat/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/modo-espectador/chat-de-espectadores-restrito/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/modo-espectador/chat-de-espectadores-restrito/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/restricted-spectator-chat/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/modo-espectador/chat-de-espectadores-restrito/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/netflags/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/netflags/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/netflags/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/netflags/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/netflags/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/netflags/netflags/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/netflags/netflags/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/netflags/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/netflags/netflags/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/starting-weapons/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/starting-weapons/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/netflags/armas-iniciais/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/netflags/armas-iniciais/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/starting-weapons/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/netflags/armas-iniciais/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/starting-inventory/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/starting-inventory/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/netflags/inventario-inicial/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/netflags/inventario-inicial/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/starting-inventory/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/netflags/inventario-inicial/" />
     </url>
 
     <url>
@@ -325,66 +445,6 @@
         <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/</loc>
             <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/freecam/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/freecam/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/camera-livre/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/camera-livre/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/freecam/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/camera-livre/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/lock-spectators/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/lock-spectators/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/travar-espectadores/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/travar-espectadores/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/lock-spectators/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/travar-espectadores/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/force-gameover-on-spectator/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/force-gameover-on-spectator/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/orcar-gameover-ao-virar-espectador/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/orcar-gameover-ao-virar-espectador/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/force-gameover-on-spectator/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/orcar-gameover-ao-virar-espectador/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/restricted-spectator-chat/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/restricted-spectator-chat/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/chat-de-espectadores-restrito/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/chat-de-espectadores-restrito/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/spectator-mode/restricted-spectator-chat/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/modo-espectador/chat-de-espectadores-restrito/" />
     </url>
 
     <url>
@@ -1333,54 +1393,6 @@
         <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/</loc>
             <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/netflags/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/netflags/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/netflags/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/netflags/netflags/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/netflags/netflags/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/netflags/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/netflags/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/netflags/netflags/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/netflags/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/netflags/starting-weapons/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/netflags/starting-weapons/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/armas-iniciais/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/armas-iniciais/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/netflags/starting-weapons/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/armas-iniciais/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/netflags/starting-inventory/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/netflags/starting-inventory/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/inventario-inicial/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/inventario-inicial/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/netflags/starting-inventory/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/netflags/inventario-inicial/" />
     </url>
 
     <url>

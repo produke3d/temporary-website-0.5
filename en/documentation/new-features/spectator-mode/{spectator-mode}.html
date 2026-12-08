@@ -1,0 +1,546 @@
+<html lang="en">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/modo-espectador/" />
+
+        <!-- metas -->
+        <meta name="description" content="Duke Nukem 3D port based on xDuke 19.7.1. You can play with proDuke on NukemNet.">
+        
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                <a href="https://produke3d.github.io/temporary-website-0.5/en">Home</a>
+                
+
+                <span class="separator"></span>
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/archives/demos/">Archives</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.5/">Changelog</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/">Documentation</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/port-+-grp/">Tutorials</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/pro-tips/in-game-tricks/warps/">Pro Tips</a>
+            
+                
+            
+
+            </div>
+
+            <img id="icon" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="logo">
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">EN</option>
+                <option value="pt">PT</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>NEW FEATURES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/">New Game Modes</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/">Spectator Mode</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/">NetFlags</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>IMPROVEMENTS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/gameplay-improvements/">Gameplay Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/teamplay-improvements/">Teamplay Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/hud-improvements/">HUD Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/quality-of-life-improvements/">Quality of Life Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/demo-improvements/">Demo Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/engine-improvements/">Engine Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/security-improvements/">Security Improvements</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>GAME MODIFIERS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/arsenal-rebalance/">Arsenal Rebalance</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/restored-legacy-features/">Restored Legacy Features</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>BUG FIXES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/original-dos-bug-fixes/">Original DOS Bug Fixes</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/xduke-bug-fixes/">xDuke Bug Fixes</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>FOR DEVELOPERS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/command-line-arguments/">Command Line Arguments</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/args-builder/">Args Builder</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content"><h1>Spectator Mode</h1><hr>
+
+
+<span>Now you can watch matches online or offline in spectator mode.</span>
+
+
+<span>Either by using the <pre>-spec</pre> command line argument to start the match already as spectator or ingame through the main menu.</span>
+
+
+<span>If you are on NukemNet, you can set to start the game as spectator directly from the game room:</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/nukemnet-spectator.gif" alt="nukemnet spectator">
+
+<span>NukemNet will indicate which players have choosen to start the game as spectator by showing an eye emoji next to the nickname:</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/nukemnet-spectator-eye-emoji.png" alt="nukemnet spectator eye emoji">
+
+<span>If you are already in-game, you can switch to spectator through the main menu:</span>
+
+
+<div class="alert tip">
+    <span class="title">
+        <span>ATTENTION!</span>
+        
+    </span>
+    <span class="message">
+        <span>If you're in-game and chose to become spectator immediately, it will count as a suicide. So you will get a -1 point penalty (unless you are already dead).</span>
+        
+    </span>
+</div>
+
+<span>If you're currently an active player, the entry will be named <pre>SPECTATE GAME</pre>:</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/spectate-game.png" alt="spectate game" />
+
+<span>Clicking this entry will give you the following options:</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>HOTKEY</span>
+                
+            </th>
+            <th>
+                <span>DESCRIPTION</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <span><pre>Y</pre> or <pre>ENTER</pre></span>
+                
+            </td>
+            <td>
+                <span>Enter spectator mode immediately.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span><pre>N</pre> or <pre>ESC</pre></span>
+                
+            </td>
+            <td>
+                <span>Go back to main menu.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span><pre>D</pre></span>
+                
+            </td>
+            <td>
+                <span>Postpone the switch to spectator mode until your next death.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span><pre>M</pre></span>
+                
+            </td>
+            <td>
+                <span>Postpone the switch to spectator mode until the next match.</span>
+                
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/spectate-options.png" alt="spectate options" />
+
+<span>If you're currently already spectating, the option will be named <pre>JOIN GAME</pre>:</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/join-game.png" alt="join game" />
+
+<span>Clicking this entry will give you the following options:</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>HOTKEY</span>
+                
+            </th>
+            <th>
+                <span>DESCRIPTION</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <span><pre>Y</pre> or <pre>ENTER</pre></span>
+                
+            </td>
+            <td>
+                <span>Join the match immediatelly.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span><pre>N</pre> or <pre>ESC</pre></span>
+                
+            </td>
+            <td>
+                <span>Go back to main menu.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span><pre>M</pre></span>
+                
+            </td>
+            <td>
+                <span>Postpone the switch to player until the next match.</span>
+                
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/join-options.png" alt="join options" />
+
+<span>If you have a postponed transition queued, the option will be named ABORT SPEC SWITCH, which will allow you to undo the postponing.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/abort-spec-switch.png" alt="join options" />
+
+<span>Also, an icon will be displayed on your HUD, on the lower left side of the screen, to better signal the scheduled switch.</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>ICON</span>
+                
+            </th>
+            <th>
+                <span>DESCRIPTION</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <div class="flex-columns flex-justify-content-center">
+                    <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/skull.png" />
+                    <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/arrow.png" />
+                    <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/camera.png" />
+                </div>
+            </td>
+            <td>
+                <span>You will become spectator on next death.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div class="flex-columns flex-justify-content-center">
+                    <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/nukebutton.png" />
+                    <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/arrow.png" />
+                    <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/camera.png" />
+                </div>
+            </td>
+            <td>
+                <span>You will become spectator on next match.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <div class="flex-columns flex-justify-content-center">
+                    <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/nukebutton.png" />
+                    <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/arrow.png" />
+                    <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/duke-face-icon.png" />
+                </div>
+            </td>
+            <td>
+                <span>You will join as a player on next match.</span>
+                
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<span>It's also possible to change your spectator status with the <pre>SPEC</pre> console command.</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>COMMAND</span>
+                
+            </th>
+            <th>
+                <span>DESCRIPTION</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <pre>SPEC 0</pre>
+            </td>
+            <td>
+                <span>Exit spectator mode if possible.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <pre>SPEC 1</pre>
+            </td>
+            <td>
+                <span>Switch to spectator immediatelly.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <pre>SPEC 2</pre>
+            </td>
+            <td>
+                <span>Switch to spectator on next death.</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <pre>SPEC 3</pre>
+            </td>
+            <td>
+                <span>Switch to spectator on next match.</span>
+                
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<span>The game will display an icon next to the nickname of the players who are currently in spectator mode:</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/spectator-icon-in-fragbar.png" alt="spectator icon in fragbar">
+
+<span>While spectating you're free to see the other players screens with the <pre>View Next Player</pre> function (the old coop view/K option). <strong>Make sure to configure a key for it again</strong>, since we had to change the key definition in proDuke.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/view-next-player.png" alt="view next player">
+
+<span>Chat messages sent by spectators will be transparent to better reflect their spectator condition.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/spectator-message.png" alt="spectator message">
+
+<span>The options <pre>FORCE DAMAGE NUMBERS</pre>, <pre>FORCE OUTLINES</pre> and <pre>FORCE OVERHEAD INFO</pre> were expanded to spectator mode as well (they're now both for Spectator and Demo Player).</span>
+</div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

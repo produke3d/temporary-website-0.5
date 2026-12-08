@@ -1,0 +1,675 @@
+<html lang="en">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/" />
+
+        <!-- metas -->
+        <meta name="description" content="Duke Nukem 3D port based on xDuke 19.7.1. You can play with proDuke on NukemNet.">
+        
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/back-to-top.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                <a href="https://produke3d.github.io/temporary-website-0.5/en">Home</a>
+                
+
+                <span class="separator"></span>
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/archives/demos/">Archives</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.5/">Changelog</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/">Documentation</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/port-+-grp/">Tutorials</a>
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/pro-tips/in-game-tricks/warps/">Pro Tips</a>
+            
+                
+            
+
+            </div>
+
+            <img id="icon" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="logo">
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">EN</option>
+                <option value="pt">PT</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>NEW FEATURES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/">New Game Modes</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/">Spectator Mode</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/">NetFlags</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>IMPROVEMENTS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/gameplay-improvements/">Gameplay Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/teamplay-improvements/">Teamplay Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/hud-improvements/">HUD Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/quality-of-life-improvements/">Quality of Life Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/demo-improvements/">Demo Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/engine-improvements/">Engine Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/security-improvements/">Security Improvements</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>GAME MODIFIERS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/arsenal-rebalance/">Arsenal Rebalance</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/restored-legacy-features/">Restored Legacy Features</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>BUG FIXES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/original-dos-bug-fixes/">Original DOS Bug Fixes</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/xduke-bug-fixes/">xDuke Bug Fixes</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>FOR DEVELOPERS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/command-line-arguments/">Command Line Arguments</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/args-builder/">Args Builder</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            <div id="content"><h1>New Game Modes</h1><hr>
+
+
+<div>There are a lot of new game modes now.</div>
+
+
+                            <section id="team-dukematch">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Team DukeMatch (TDM) <a href="#team-dukematch">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Just like normal Dukematch, but in this mode the score is the sum of each player's score in the team. If you kill a player from your own team, you (and your team) will lose a point.</span>
+
+
+<span>There are 4 teams you can choose:</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>SPRITE</span>
+                
+            </th>
+            <th>
+                <span>TEAM</span>
+                
+            </th>
+            <th>
+                <span>PALETTE</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-team-1.png">
+            </td>
+            <td>
+                <span>BLUE</span>
+                
+            </td>
+            <td>9</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-team-2.png">
+            </td>
+            <td>
+                <span>RED</span>
+                
+            </td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-team-3.png">
+            </td>
+            <td>
+                <span>GREEN</span>
+                
+            </td>
+            <td>11</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-team-4.png">
+            </td>
+            <td>
+                <span>BROWN</span>
+                
+            </td>
+            <td>15</td>
+        </tr>
+    </tbody>
+</table>
+
+<span>You can select your team in the menu <pre>Options > Player Setup > Team</pre>. You can also set your team using the <pre>TEAM</pre> console command (e.g. typing <pre>TEAM 1</pre> or <pre>TEAM BLUE</pre> will set your team to BLUE). Note that you CANNOT change your team for the current match, a match restart is needed for it to take effect, and that is only if the session is not using <a href="#lock-players">Lock Players</a> option.</span>
+
+
+<span>By default, the team score is displayed in a separate row in the fragbar so it's possible to see exactly how many points each player has made in that round. For more information regarding that, take a look at the <a href="#team-scorebar-modes">team scorebar modes</a>.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/fragbar.png" alt="fragbar">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="catch-the-flag">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Catch The Flag (CTF) <a href="#catch-the-flag">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>In this mode, the team will score a point when one of its players brings to their base the captured enemy flag. The place to deliver a captured flag is the initial spawn position of your team's flag. If your flag is not in its initial position (it was captured), it won't be possible to "deliver" the enemy flag to score a point. In that case, it's necessary to recover your team's flag first. Killing other players does not add or subtract points from the team.</span>
+
+
+<span>Each team has it's own flag:</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>SPRITE</span>
+                
+            </th>
+            <th>
+                <span>TEAM</span>
+                
+            </th>
+            <th>
+                <span>PALETTE</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-team-1.png">
+            </td>
+            <td>
+                <span>BLUE</span>
+                
+            </td>
+            <td>9</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-team-2.png">
+            </td>
+            <td>
+                <span>RED</span>
+                
+            </td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-team-3.png"></td>
+            <td>
+                <span>GREEN</span>
+                
+            </td>
+            <td>11</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-team-4.png">
+            </td>
+            <td>
+                <span>BROWN</span>
+                
+            </td>
+            <td>15</td>
+        </tr>
+    </tbody>
+</table>
+
+<span>Arrows pointing to each flag are displayed in the bottom right corner of the screen.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/flag-arrows.png" alt="flag arrows">
+
+<span>If the netflag <pre>Outline on Flag</pre> is enabled, the game will display arrows at the corners of the screen pointing to the flag when it gets out of view. This can be disabled individually at the menu <pre>Options > Game Options > Offscreen Markers</pre>.</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/offscreen-markers.png" alt="offscreen markers">
+
+<span>If the flag is being carried by someone that isn't yourself, a hand icon with that player's color will be displayed on top of the flag icon.</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>SPRITE</span>
+                
+            </th>
+            <th>
+                <span>DESCRIPTION</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/hand-team-1.png">
+            </td>
+            <td>
+                <span>TAKEN BY BLUE TEAM</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/hand-team-2.png">
+            </td>
+            <td>
+                <span>TAKEN BY RED TEAM</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/hand-team-3.png">
+            </td>
+            <td>
+                <span>TAKEN BY GREEN TEAM</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/hand-team-4.png">
+            </td>
+            <td>
+                <span>TAKEN BY BROWN TEAM</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/duke-face-icon.png">
+            </td>
+            <td>
+            <span>TAKEN BY YOURSELF</span>
+            
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<span>The flag is dropped on the floor when the player carrying it dies or if the player is shrinked. By default, the flag returns to its original position when an allied player touches it or when it stays dropped on the ground for 30 seconds. If the flag is dropped on a damaging floor (lava/acid/rail/purple lava), the period is reduced to a mere 5 seconds. That timer will be displayed on top of the flag icon.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/flag-counter.png" alt="flag counter">
+
+<span>Optionally, by enabling the netflag <pre>Netplay Options > NetFlags > [CTF] Flag Returns Instantly</pre> the flag will return instantly after being dropped.</span>
+
+
+<span>It's also possible to set the flag to auto detonate after 30 seconds of being carried (which will kill the carrying player, forcing the flag to be dropped), just like in Shadow Warrior. To do that, enable the netflag <pre>Netplay Options > NetFlags > [CTF] Flag Detonation Timer</pre>.</span>
+
+
+<span>Deppending on the map balance, it may also be interesting to restrict the usage of steroids and/or jetpack by the player carrying the flag. You can set these options by enabling the netflags <pre>Netplay Options > NetFlags > [CTF] No Steroids if with Flag</pre> and <pre>Netplay Options > NetFlags > [CTF] No Jetpack if with Flag</pre>, respectively.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="1-flag-ctf">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>1-Flag CTF <a href="#1-flag-ctf">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Just like normal CTF, but instead of having to capture the opponent's flag, you have to capture the neutral gray flag and then bring it back to your base.</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>SPRITE</span>
+                
+            </th>
+            <th>
+                <span>TEAM</span>
+                
+            </th>
+            <th>
+                <span>PALETTE</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-team-0.png">
+            </td>
+            <td>
+                <span>GRAY FLAG</span>
+                
+            </td>
+            <td>12</td>
+        </tr>
+    </tbody>
+</table>
+
+<span>Your "base" in this mode is the same as the normal CTF, but the teams' flags are set to stationary mode and can't be captured. They will be semi-transparent to show that.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/stationary-flag.png" alt="stationary flag">
+                                </div>
+                            </section>    
+                        
+
+                            <section id="atk-def-ctf">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>ATK/DEF CTF <a href="#atk-def-ctf">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>This mode is another CTF variant. The main difference is that the teams' roles are assymetrical: one of the teams' flag is set to stationary mode: this is the team that has to "attack" and try to capture the opponent's flag. The other team will have a pickable flag: this will be the defense team.</span>
+
+
+<span>Only the "attacking" team can score in this mode. The "defending" team can only win if the <pre style="color: var(--progold);">time limit</pre> is hit before the attacking team can reach the <pre style="color: var(--progold);">score limit</pre>.</span>
+
+
+<span>Both score limit and time limit are necessary for this mode to work. If any of them are not setted, the game will use default values.</span>
+
+
+<span>This mode is intended for assymetrical maps (e.g. the defense team having to defend the flag inside a fort, while the attacking team spawns outside it). But it can also be used as a way to balance very unbalanced teams by putting the stronger team on "defense" (e.g. 2 vs 1, or when some players are way better than others).</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="survival">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Survival <a href="#survival">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Survival mode is just like COOP mode, the only difference is that each player has limited lives. Once a player loses all lives, he won't be able to respawn anymore.</span>
+
+
+<span>The ammount of extra lives each player will have can be set at the menu <pre>Netplay Options > Extra Lives</pre>.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/extra-lives.png" alt="extra lives">
+
+<span>The ammount of extra lives a player has is shown at the bottom right corner of the screen.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/player-lives.png" alt="player lives">
+
+<span>By default, each player will have its own ammount of lives, but the ammount can be shared by the players by enabling the flag <pre>Netplay Options > NetFlags > Lives Are Shared</pre>. On that case, respawning means that everyone will have one less extra life available.</span>
+
+
+<span>It's highly recommended for this mode to played with the <pre>Netplay Options > NetFlags > [COOP] KeyCards Are Shared</pre>, otherwise a player dying with a keycard will potentially break the map.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="last-man-standing">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Last Man Standing (LMS) <a href="#last-man-standing">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Last Man Standing mode is just like DM mode, but each player has limited lives. Once a player loses all lives, he won't be able to respawn anymore. The last remaining player wins the match.</span>
+
+
+<span>The ammount of extra lives each player will have can be set at the menu <pre>Netplay Options > Extra Lives</pre>.</span>
+
+
+<span>If the extra lives ammount is higher than 1, it's highly recommended for this mode to be played with <pre>force respawn</pre>, otherwise delaying the respawn will be an obvious winning strategy. This option can be toggled on <pre>Netplay Options > NetFlags > Force Respawn</pre>.</span>
+
+
+<span>The ammount of lives each player has is shown in the fragbar with a plus sign (+). If a player is dead and has no extra lives left to be able to respawn (game over), a <pre>-X-</pre> sign will be shown.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/lms-fragbar.png" alt="lms fragbar">
+
+<span>It is also possible to restrict dead players' messages to only be visible by other dead players by enabling the netflag <pre>Netplay Options > NetFlags > Isolated Spec Chat</pre>.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="team-lms">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Team LMS <a href="#team-lms">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Team LMS mode is just like TDM mode, the only difference is that each player has limited lives. Once a player loses all lives, he won't be able to respawn anymore. The last remaining team wins the match.</span>
+
+
+<span>The ammount of extra lives each player will have can be set at the menu <pre>Netplay Options > Extra Lives</pre>.</span>
+
+
+<span>The ammount of lives each player has is shown in the fragbar with a plus sign (+). If a player is dead and has no extra lives left to be able to respawn (game over), a <pre>-X-</pre> sign will be shown.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/tlms-fragbar.png" alt="tlms fragbar">
+
+<span>By default, each player will have its own ammount of lives, but the ammount can be shared by the players by enabling the flag <pre>Netplay Options > NetFlags > Lives Are Shared</pre>. On that case, respawning means everyone on a given team will have one less extra life available.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/tlms-shared-lives.png" alt="shared lives">
+
+<span>It is also possible to restrict dead players' messages to only be visible by other dead players by enabling the netflag <pre>Netplay Options > NetFlags > Isolated Spec Chat</pre>. On that case, note that dead players chat will not be visible even to your own team.</span>
+
+                                </div>
+                            </section>    
+                        
+
+                            <section id="terminator">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Terminator <a href="#terminator">#</a></h2>
+                                    <hr style="margin: 0px;">
+                                    
+
+
+<span>Terminator</span>
+
+                                </div>
+                            </section>    
+                        </div>
+        </div>
+
+        <!-- hack to top -->
+        <button id="back-to-top"></button>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>
