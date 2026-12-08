@@ -1252,6 +1252,18 @@
     </url>
 
     <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/engine-improvements/fov-slider/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/engine-improvements/fov-slider/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-da-engine/seletor-de-fov/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-da-engine/seletor-de-fov/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/engine-improvements/fov-slider/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-da-engine/seletor-de-fov/" />
+    </url>
+
+    <url>
         <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/security-improvements/</loc>
             <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/security-improvements/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-seguranca/" />
