@@ -192,7 +192,11 @@
         
                     </div>
                 
-            <div id="content"><h1>Spawn Order</h1><hr>
+            
+                    <div id="content">
+                        <section id="spawn-order">
+                            <div class="flex-rows flex-gap-32">
+                                <h1>Spawn Order</h1><hr>
 
 
 <span>On Duke3D, respawns spots are random (except in COOP), but the first spawns spots are not! They follow a specific order, and that order is an integral part of the map's balance. Just think about the most famous map for 1v1 of all time: Hollywood Holocaust - the balance of it wouldn't be the same if P2 spawned in some other place other than the bathroom... Because of that, P2 ends up having the Medkit and Steroids advantage, since P1 has to spend his Steroids in order to secure his Jetpack, while P2 can take his own without having to spend his Steroids.</span>
@@ -311,7 +315,11 @@
 </table>
 
 <span>It's not the objective now to go over every routine above. What we'll take a look at now are <pre>po_get</pre> and <pre>po_set</pre>. So, as explained above, <pre>po_get</pre> will set the extra of every APLAYER sprite to their current order. If you run <pre>po_get</pre> (by openning the console and typing <pre>do po_get</pre>) on E1L1.map for example, it will set the extra of the APLAYER sprite from the bathroom to 1 (since that's P2's start point), the one on the exit to 2 (since that's P3 start point), and so on... The idea is to get the extra of every APLAYER sprite to a value that you choose (first by calling <pre>po_get</pre> and after that editing each one individually when needed by the <pre>ALT + M</pre> hotkey), and then run <pre>po_set</pre> to reorder them based on the values you choose.</span>
-</div>
+
+                            </div>
+                        </section>
+                    </div>
+                
         </div>
 
         <!-- hack to top -->
