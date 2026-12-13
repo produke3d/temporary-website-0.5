@@ -252,14 +252,14 @@
 <span>Correção de bugs relacionados à troca para uma arma alternativa:
     <ul>
         <li>(a) Quando você fizer um cancelamento de animação de tiro, trocar de uma arma de volta a arma 7 (shrinker/expander) não mais irá sempre trocar para a shrinker. Agora poderá também, trocar para a expander, se a expander for a última arma que você utilizou entre essas duas;</li>
-        <li>(b) Quando acabar a munição da arma atual, ao realizar a troa automática de arma o jogo irá priorizar a arma alternativa se ela for a ultima arma usada de seu slot;</li>
+        <li>(b) Quando a arma atual ficar sem munição, o jogo priorizará a arma alternativa na troca automática se ela tiver sido a última arma usada naquele slot;</li>
     </ul>
     Também foi corrigido:
     <ul>
         <li>(c) Trocas de arma involuntárias devido a ter a tecla de outra arma ser apertada durante o fim de animação de tiro, como era no DOS (e.g. atire com a Shotgun, espere pelo meio da animação de tiro (se feito antes resultará no cancelamento de animação de tiro para uma troca rápida de armas, e isso não resultará no bug), então aperte a tecla da RPG e mantenha pressionada até o fim da animação de tiro. Agora, atire novamente com a Shotgun: após atirar, o jogo irá realizar uma troca de arma rápida de forma involuntária para a RPG - o que ocorre é que, devido a um bug, o jogo manteve "guardada" a troca para a RPG, e o jogo usa ela para o cancelamento de animação de tiro, já que essa troca não foi apagada);</li>
-        <li>(d) Troca automatica por arma vazia bugada ao fazer o bug anterior (c) caso a arma "guardada" também for a arma atual e essa arma tenha exatamente 1 de munição, como era no DOS (e.g. primeiro, pegue uma RPG e agste sua munição até restar exatamente só 1 tiro. Agora, atire com a Shotgun e"tenha a troca para a RPG "guardada" (como explicado no bug (c)), mas não atire com a Shotgun novamente, ao invés disso, aperta a tecla da RPG para você mesmo trocar de arma e só agora aperte para atirar - o jogo irá atirar o ultimo tiro restante da RPG e tentará realizar a mesma troca invonlutária do bug anterior, mas isso falhará pois a arma que ele está tentando trocar para não tem munição - o jogo não saberá o que fazer, o que resultará no jogador ficando preso com a RPG e incapaz de atirar);</li>
-        <li>(e) Troca automatica por arma vazia bugada após pisar num jogador encolhido (e.g. com a Shrinker com exatamente 2 tiros restantes, ao atirar 2 tiros em seguida a queima-roupa: após o pisão o jogador ficará preso segurando uma Shrinker bugada sem animaçao e ficará incapaz de atirar.</li>
-        <li>(f) Comandos de proxima arma / arma anterior agora funcionam corretamente quando se está segurando o controle de remóto da pipebomb.</li>
+        <li>(d) Uma troca automática incorreta para uma arma sem munição podia ocorrer ao fazer o bug anterior (c), caso a arma armazenada também fosse a arma atual e tivesse exatamente 1 tiro restante, como ocorria no DOS. Por exemplo: pegue uma RPG e use sua munição até restar apenas 1 tiro. Atire com a Shotgun e armazene a troca para a RPG conforme explicado em (c), mas não atire novamente com a Shotgun. Em vez disso, pressione a tecla da RPG para trocar de arma e, então, atire. O jogo disparará o último foguete e tentará fazer a mesma troca involuntária. Como a arma de destino está sem munição, a troca falha e o jogador fica preso com a RPG, sem conseguir atirar;</li>
+        <li>(e) Uma troca automática incorreta para uma arma sem munição podia ocorrer após pisar em um jogador encolhido. Por exemplo, ao disparar dois tiros à queima-roupa com a Shrinker tendo exatamente dois tiros restantes, o jogador pisoteado podia ficar com uma Shrinker sem animação e incapaz de atirar.</li>
+        <li>(f) Os comandos de próxima arma/anterior agora funcionam corretamente enquanto o controle remoto da pipebomb está selecionado.</li>
         <li>(g) Cancelar um tiro com "Next Weapon" não vai mais tentar trocar para a Expander e cancelar com "Prev Weapon" não vai mais não fazer nada.</li>
         <li>(h) Se o jogador não tiver munição para nenhum arma, o comando Next Weapon agora não fara nada.</li>
     </ul>
@@ -316,7 +316,7 @@
 
 
 
-<span>Correção de um bug que ocorria após um Jogador ser comido por uma Greenslime, a slime teleportava instantaneamente para o jogador mais proximo já o atacando. Isso pode ser desabilitado para ficar como era no jogo original pelo menu <pre>Netplay Options > NetFlags > [DOS] Dead player swaping bugs</pre>.</span>
+<span>Correção de um bug que ocorria após um jogador ser devorado por uma Greenslime: a criatura se teleportava para o jogador mais próximo e começava a atacá-lo imediatamente. Isso pode ser desabilitado para restaurar o comportamento original pelo menu <pre>Netplay Options > NetFlags > [DOS] Dead player swaping bugs</pre>.</span>
                                 </div>
                             </section>    
                         
@@ -358,7 +358,7 @@
 <span>Correção de bugs relacionados ao início de mapa ao jogar o modo COOP:
     <ul>
         <li>(a) Todo mundo iniciará o próximo mapa com os pontos de vida do P1;</li>
-        <li>(b) Ao passar para o proximo mapa segurando uma arma sem munição, o player começará segurando essa mesma arma e o jogo NÃO trocará sozinho para outra arma que tenha munição;</li>
+        <li>(b) Ao passar para o próximo mapa segurando uma arma sem munição, o jogador continuará com essa arma, e o jogo NÃO trocará automaticamente para outra arma que tenha munição;</li>
     </ul>
     Essas correções podem ser desabilitadas para ficar como era no jogo original pelo menu <pre>Netplay Options > NetFlags > [DOS] ORIGINAL MAP START BEHAVIORS</pre>.
 </span>
@@ -496,7 +496,7 @@
 
 
 
-<span>RPGs atiradas com auto aim não irão mais se auto detonar quando dentro de uma distância radial de 256 unidades em relação às coordenadas X/Y (eixo Z era ignorado) de seu alvo de auto aim. Esse comportamento resultava em RPGs que se detonavam sem encostar em nada, e para fazer as coisas piores, o dano em área originava nas coordenadas do actor alvo!</span>
+<span>RPGs com mira automática não detonam mais ao se aproximarem das coordenadas X/Y do alvo (o eixo Z era ignorado). Isso fazia com que explodissem sem atingir nada; pior ainda, o dano em área continuava se originando nas coordenadas dos atores atingidos!</span>
 
 
 <span>Como visto no seguinte vídeo:</span>
@@ -504,7 +504,7 @@
 <iframe src="https://www.youtube.com/embed/EckqF0g9xXo"></iframe>
 
 
-<span>Agora, essa checagem de detonaçao antecipada foi totalmente removida.</span>
+<span>Essa verificação de detonação antecipada foi totalmente removida.</span>
 
 
 <span>Essa correção pode ser desabilitada pela netflag <pre>Netplay Options > NetFlags > [DOS] BAD HIT DETECTION ON AUTO AIMED RPGS</pre>.</span>
@@ -555,7 +555,7 @@
 
 
 
-<span>No jogo original, quando um monstro morre, sua kill era atribuida ao jogador mais proximo dele ao invés de ir para o jogador que acertou o ultimo tiro (a única exceção era o RECON, que era bugado de outra forma: o jogador local sempre ganhava a kill - e em reprodução de demo ela sempre ia ao jogador 1). Agora, a kill irá para o jogador que de fato acertar o último tiro.</span>
+<span>No jogo original, quando um monstro morria, a eliminação era atribuída ao jogador mais próximo, e não àquele que acertava o último tiro. A única exceção era o RECON, que tinha outro bug: o jogador local sempre recebia a eliminação — durante a reprodução de uma demo, ela era atribuída ao jogador 1. Agora, a eliminação é atribuída ao jogador que realmente acerta o último tiro.</span>
                                 </div>
                             </section>    
                         

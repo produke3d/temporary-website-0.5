@@ -192,7 +192,7 @@
     </div>
 </a>
 
-<span>First of all, the proDuke team wish to all Duke fans a happy Duke3D 30th anniversary - on January 26, 1996, Duke3D was having its first release as a shareware version.</span>
+<span>First of all, the proDuke team wishes all Duke fans a happy 30th anniversary of Duke3D. Duke3D was first released as shareware on January 26, 1996.</span>
 
 
 <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/updates/produke-0.3.png" class="responsive">
@@ -374,7 +374,7 @@
         
     </li>
     <li>
-        <span>Yellow latency indicador changed from 5 game tics (~166ms) to 3 games tics (~100ms).</span>
+        <span>The yellow latency indicator changed from 5 game tics (~166ms) to 3 game tics (~100ms).</span>
         
     </li>
     <li>
@@ -422,7 +422,7 @@
         
     </li>
     <li>
-        <span>Now you can only close the console by pressing ESC. This is done so you can type the configured console key in the terminal if you want. Also, the configured key will not be typed automaticaly into the terminal if you're just opening the console.</span>
+        <span>You can now close the console only by pressing ESC. This allows you to type the configured console key in the terminal. Also, the configured key will not be typed automatically into the terminal when you are just opening the console.</span>
         
     </li>
     <li>
@@ -576,7 +576,7 @@
         
     </li>
     <li>
-        <span>Fixed a bug in which actors that are hit directly with a shrinker projectile may not actually be shrunk. On the original game, when the Shrinker projectile hits something it spawns a small radius/area of effect and actors inside that area will be shrunk (the hit by itself had no effect). Most of the time the radius is big enough to reach the actor that was hit, but that wasn't always the case . The most famous example was auto aimed Shrinker shots against mini blatlelords, but the bug could happen against most actors, including other players in a Dukematch.</span>
+        <span>Fixed a bug that could prevent actors hit directly by a Shrinker projectile from being shrunk. In the original game, the projectile created a small area-of-effect when it hit something, shrinking any actors within that area; the direct hit itself had no effect. Usually, the area was large enough to reach the actor that was hit, but not always. This was most noticeable when using auto-aim to shoot mini Battlelords with the Shrinker, but it could affect most actors, including other players in a Dukematch.</span>
         
     </li>
     <li>
@@ -592,11 +592,11 @@
         
     </li>
     <li>
-        <span>Fixed a bug related to weapon switching, in which the game would perform an invonluntary weapon switches due to having another weapon key being pressed during the end of the firing animation.(e.g fire with the Shotgun, wait for the middle of the firing animation (doing it sooner will result in a fire animation cancel for a fast weapon switch, and that won't trigger the bug), then press the RPG key and keep it held until the firing animation ends. Now, fire again with the Shotgun: after firing, the game will perform an involuntary fast switch into the RPG - what happens is that, due to a bug, thee game kept the RPG key stored, and will use it for the animation cancel, since that's not cleared).</span>
+        <span>Fixed a weapon-switching bug that caused an involuntary switch when another weapon key was pressed near the end of the firing animation, as in DOS (e.g., fire the Shotgun, wait until midway through its firing animation—doing this sooner cancels the animation and triggers a fast weapon switch instead—then press and hold the RPG key until the animation ends. Fire the Shotgun again: the game will quickly switch to the RPG because a bug leaves the RPG key stored and uses it to cancel the animation).</span>
         
     </li>
     <li>
-        <span>Fixed a bug related to weapon switching, in which the game would perform a buggy empty auto switch when performing the previous bug (c) if the stored weapon is also the current weapon and that weapon has only 1 ammo left, like it was in DOS (e.g. first, get an RPG and spend its ammo until it has only 1 shot left. Now, fire with a Shotgun and "store" the RPG wepaon switch "stored" (like explained on the case (c)), but do not fire with the Shotgun again, instead, press the RPG key yourself to switch weapons and only press the fire key - the game will fire the last RPG rocket and will try to do the same invonluntary switch as the previous bug, but that will fail since the weapon it's trying to switch to has no ammo - leaving the game without knowing what to do, resulting in the player getting stuck with the RPG and unable to fire).</span>
+        <span>Fixed a bug that could cause an empty auto-switch after the previous bug (c) if the stored weapon was also the current weapon and had only 1 round left, as in DOS (e.g., get an RPG and use its ammo until only 1 shot remains. Fire the Shotgun and store the RPG switch as described in (c), but do not fire the Shotgun again. Instead, press the RPG key to switch weapons, then fire. The game will fire the last RPG rocket and attempt the same involuntary switch. Because the target weapon has no ammo, the switch fails, leaving the player stuck with the RPG and unable to fire).</span>
         
     </li>
     <li>

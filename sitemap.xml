@@ -726,13 +726,13 @@
     <url>
         <loc>https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/multi-rts/</loc>
             <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/multi-rts/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/multiplos-rts/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/multiplos-arquivos-rts/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/multiplos-rts/</loc>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/multiplos-arquivos-rts/</loc>
             <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/multi-rts/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/multiplos-rts/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/instalacao/multiplos-arquivos-rts/" />
     </url>
 
     <url>
@@ -916,14 +916,14 @@
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/hud-improvements/lattency-indicators/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/hud-improvements/lattency-indicators/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/hud-improvements/latency-indicators/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/hud-improvements/latency-indicators/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-do-hud/indicadores-de-latencia/" />
     </url>
 
     <url>
         <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-do-hud/indicadores-de-latencia/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/hud-improvements/lattency-indicators/" />
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/hud-improvements/latency-indicators/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-do-hud/indicadores-de-latencia/" />
     </url>
 
@@ -1588,14 +1588,14 @@
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/restored-legacy-features/destructable-cameras/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/restored-legacy-features/destructable-cameras/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/restored-legacy-features/destructible-cameras/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/restored-legacy-features/destructible-cameras/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/recursos-legados-restaurados/cameras-destrutiveis/" />
     </url>
 
     <url>
         <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/recursos-legados-restaurados/cameras-destrutiveis/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/restored-legacy-features/destructable-cameras/" />
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/restored-legacy-features/destructible-cameras/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/modificadores-do-jogo/recursos-legados-restaurados/cameras-destrutiveis/" />
     </url>
 
@@ -1792,14 +1792,14 @@
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/original-dos-bug-fixes/insuficient-spawn-points-fix/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/original-dos-bug-fixes/insuficient-spawn-points-fix/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/original-dos-bug-fixes/insufficient-spawn-points-fix/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/original-dos-bug-fixes/insufficient-spawn-points-fix/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/correcoes-de-bugs/correcoes-de-bugs-originais-de-dos/correcao-dos-pontos-de-renascimento-insuficientes/" />
     </url>
 
     <url>
         <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/correcoes-de-bugs/correcoes-de-bugs-originais-de-dos/correcao-dos-pontos-de-renascimento-insuficientes/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/original-dos-bug-fixes/insuficient-spawn-points-fix/" />
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/original-dos-bug-fixes/insufficient-spawn-points-fix/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/correcoes-de-bugs/correcoes-de-bugs-originais-de-dos/correcao-dos-pontos-de-renascimento-insuficientes/" />
     </url>
 
@@ -2212,14 +2212,14 @@
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/tutorials/mapping-guide/indestructable-mirrors/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/mapping-guide/indestructable-mirrors/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/tutorials/mapping-guide/indestructible-mirrors/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/mapping-guide/indestructible-mirrors/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/criando-mapas/espelhos-indestrutiveis/" />
     </url>
 
     <url>
         <loc>https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/criando-mapas/espelhos-indestrutiveis/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/mapping-guide/indestructable-mirrors/" />
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/mapping-guide/indestructible-mirrors/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/tutoriais/criando-mapas/espelhos-indestrutiveis/" />
     </url>
 

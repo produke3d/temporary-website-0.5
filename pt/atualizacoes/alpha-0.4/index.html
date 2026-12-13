@@ -238,7 +238,7 @@
     </li>
     <li>
         
-        <span>Suporte para <strong>Multiplos RTS carregados</strong>. Cada jogador poderá ter selecionado um arquivo RTS distinto e na hora de tocar os sons de um RTS o jogo o carregará sob demanda. O resultado final é que todos serão capazes de escutar os sons do seu RTS, mesmo que os outros estejam com outra RTS selecionada! Sim, isso significa que será possível, por exemplo, ter um som do DUKE.RTS tocando ao mesmo tempo em que um som do SW.RTS também esteja! Porém, obviamente é necessário que todos compartilhem os mesmos arquivos RTS em suas pastas /rts. Você poderá selecionar sua RTS pelo menu <pre>OPTIONS > PLAYER OPTIONS > REMOTE RIDICULE</pre>. A tecla F8 servirá de atalho para isso. Ou, você também poderá utilizar o comando "RTS" no console. Certifique-se de habilitar os sons RTS trocando a opção em <pre>OPTIONS > SOUND SETUP > VOICE QUOTES</pre> para FULL.</span>
+        <span>Suporte para <strong>múltiplos arquivos RTS carregados</strong>. Cada jogador pode selecionar um arquivo RTS diferente, que será carregado sob demanda durante a reprodução dos sons. Assim, todos poderão ouvir os sons do RTS selecionado, mesmo que os outros jogadores tenham escolhido arquivos diferentes. Isso permite, por exemplo, reproduzir sons de DUKE.RTS e SW.RTS ao mesmo tempo. Todos os jogadores precisam ter os mesmos arquivos .rts na pasta /rts. Você pode selecionar seu arquivo RTS no menu <pre>OPTIONS > PLAYER OPTIONS > REMOTE RIDICULE</pre>, usar a tecla F8 como atalho ou executar o comando "RTS" no console. Para habilitar a reprodução dos sons RTS, defina <pre>OPTIONS > SOUND SETUP > VOICE QUOTES</pre> como FULL.</span>
     </li>
     <li>
         
@@ -254,7 +254,7 @@
     </li>
     <li>
         
-        <span>A tela de pontuaçao no fim de partida agora possui uma contagem regressiva de 5 segundos, para que jogadores AFK náo impeçam a próxima partida de iniciar.</span>
+        <span>A tela de pontuação ao fim da partida agora exibe uma contagem regressiva de 5 segundos, para que jogadores AFK não impeçam o início da próxima partida.</span>
     </li>
     <li>
         
@@ -296,15 +296,15 @@
     </li>
     <li>
         
-        <span>As novas demos agroa terão informações adicionais nos metadados: pontuaçao final dos jogadores/times, obituarios, eventos de announcer e o momento em que ocorreu o out of sync, se for o caso.</span>
+        <span>As novas demos terão informações adicionais nos metadados: pontuação final dos jogadores e times, obituários, eventos do anunciador e o momento em que ocorreu uma dessincronização, se houver.</span>
     </li>
     <li>
         
-        <span>Novas mensagens de obituario para misseis de RPG/Devistator bugados (veja a nova NetFlagC [DOS] BAD HIT DETECTION ON AUTO AIMED RPGS) para entender.</span>
+        <span>Novas mensagens de obituário para mísseis bugados de RPG/Devastator (consulte a nova NetFlagC [DOS] BAD HIT DETECTION ON AUTO AIMED RPGS para mais detalhes).</span>
     </li>
     <li>
         
-        <span>Nova NetFlagC <pre>[DOS] BAD HIT DETECTION ON AUTO AIMED RPGS</pre>, que restaura o bug no qual RPGs com auto-aim possuem alcance vertical infinito em relação ao alvo da auto-aim, devido ao projetil detonar prematuramente quando dentro de uma distancia de 256 units nas coordanas X/Y (coordenadas Z eram ignoradas, daí a origem do bug).</span>
+        <span>A nova NetFlagC <pre>[DOS] BAD HIT DETECTION ON AUTO AIMED RPGS</pre> restaura o bug que dava alcance vertical ilimitado às RPGs com mira automática. O bug ocorria porque os projéteis detonavam dentro de um raio de 256 unidades nas coordenadas X/Y, enquanto as coordenadas Z eram ignoradas.</span>
     </li>
     <li>
         
@@ -420,7 +420,7 @@
 <ul>
     <li>
         
-        <span>RPGs atiradas com auto aim não irão mais se auto detonar quando dentro de uma distância radial de 256 unidades em relação às coordenadas X/Y (eixo Z era ignorado) de seu alvo de auto aim. Esse comportamento resultava em RPGs que se detonavam sem encostar em nada, e para fazer as coisas piores, o dano em área originava nas coordenadas do actor alvo! Agora, essa checagem de detonaçao antecipada foi totalmente removida (o comportamento original pode ser revertido ao ligar a NetFlagC <pre>[DOS] BAD HIT DETECTION ON AUTO AIMED RPGS</pre>).</span>
+        <span>RPGs com mira automática não detonam mais ao se aproximarem das coordenadas X/Y do alvo (o eixo Z era ignorado). Isso fazia com que explodissem sem atingir nada; pior ainda, o dano em área continuava se originando nas coordenadas dos atores atingidos. Essa verificação de detonação antecipada foi removida (o comportamento original pode ser restaurado ao ativar a NetFlagC <pre>[DOS] BAD HIT DETECTION ON AUTO AIMED RPGS</pre>).</span>
     </li>
     <li>
         
@@ -432,7 +432,7 @@
     </li>
     <li>
         
-        <span>Caso você nao tenha munição para nada, a função Next Weapon agora corretamente não fará nada. No jogo original, ela trocaria para sua pistola vazia, para então trocar de volta para o chute (o comportamento original pode ser revertido ao ligar a NetFlagC <pre>[DOS] WEAPON SWITCHING BUGS</pre>).</span>
+        <span>Caso você não tenha munição para nenhuma arma, a função Next Weapon agora não fará nada, como deveria. No jogo original, ela trocava para a pistola sem munição e, em seguida, voltava para o chute (o comportamento original pode ser restaurado ao ativar a NetFlagC <pre>[DOS] WEAPON SWITCHING BUGS</pre>).</span>
     </li>
     <li>
         

@@ -249,13 +249,13 @@
 
 <span>Fixed bugs related to switching to alt weapons:
     <ul>
-        <li>(a) When performing an firing animation cancel, switching from a weapon back to slot 7 (shrinker/expander) will no longer always switch to the shrinker. Now it may also switch to the expander, if that was the last weapon used of its slot;</li>
-        <li>(b) When running out of ammo, when going for the automatic weapon switch the game will priorize the alt-weapon if that was the lastly used weapon of its slot;</li>
+        <li>(a) When canceling a firing animation, switching from a weapon back to slot 7 (shrinker/expander) will no longer always switch to the shrinker. It may also switch to the expander if that was the last weapon used in that slot;</li>
+        <li>(b) When the player runs out of ammo and the game automatically switches weapons, it will prioritize the alternate weapon if that was the last weapon used in its slot;</li>
     </ul>
     It was also fixed:
     <ul>
-        <li>(c) Invonluntary weapon switches due to having another weapon key being pressed during the end of the firing animation, like it was in DOS (e.g fire with the Shotgun, wait for the middle of the firing animation (doing it sooner will result in a fire animation cancel for a fast weapon switch, and that won't trigger the bug), then press the RPG key and keep it held until the firing animation ends. Now, fire again with the Shotgun: after firing, the game will perform an involuntary fast switch into the RPG - what happens is that, due to a bug, thee game kept the RPG key stored, and will use it for the animation cancel, since that's not cleared);</li>
-        <li>(d) Buggy empty auto switch when performing the previous bug (c) if the stored weapon is also the current weapon and that weapon has only 1 ammo left, like it was in DOS (e.g. first, get an RPG and spend its ammo until it has only 1 shot left. Now, fire with a Shotgun and "store" the RPG wepaon switch "stored" (like explained on the case (c)), but do not fire with the Shotgun again, instead, press the RPG key yourself to switch weapons and only press the fire key - the game will fire the last RPG rocket and will try to do the same invonluntary switch as the previous bug, but that will fail since the weapon it's trying to switch to has no ammo - leaving the game without knowing what to do, resulting in the player getting stuck with the RPG and unable to fire);</li>
+        <li>(c) Involuntary weapon switches caused by pressing another weapon key near the end of the firing animation, as in DOS (e.g., fire the Shotgun, wait until midway through the firing animation—doing this sooner will cancel the animation and trigger a fast weapon switch instead—then press and hold the RPG key until the firing animation ends. Fire the Shotgun again: after firing, the game will quickly switch to the RPG. This happens because a bug leaves the RPG key stored and uses it to cancel the animation);</li>
+        <li>(d) A buggy empty auto-switch can occur when performing the previous bug (c) if the stored weapon is also the current weapon and has only 1 ammo left, as in DOS (e.g., get an RPG and use its ammo until only 1 shot remains. Fire the Shotgun and store the RPG switch as described in (c), but do not fire the Shotgun again. Instead, press the RPG key to switch weapons, then fire. The game will fire the last RPG rocket and attempt the same involuntary switch as in the previous bug. Because the weapon it tries to switch to has no ammo, the switch fails, leaving the player stuck with the RPG and unable to fire);</li>
         <li>(e) Buggy empty auto switch after stomping a shrunk player (e.g. if shooting twice from point-blank (without releasing fire) with a Shrinker with exactly 2 ammo, after the stomp the player will be stuck with a non-flashing Shrinker and will be unable to fire).</li>
         <li>(f) Next/Prev weapon commands now work properly while holding the pipebomb remote.</li>
         <li>(g) Canceling fire into Next Weapon no longer always attempts to switch to the Expander, and Prev Weapon no longer does nothing.</li>
@@ -277,7 +277,7 @@
                                     
 
 
-<span>Fixed a bug where the player would respawn shrunk in some situations. Also fixed another bug where the player could get shrinked again right after growing back. This can be disabled to match the original DOS behavior at the menu <pre>Netplay Options > NetFlags > [DOS] Invalid Shrink States</pre>.</span>
+<span>Fixed a bug that caused the player to respawn shrunk in some situations. Also fixed a bug that could shrink the player again immediately after they had grown back. This can be disabled to match the original DOS behavior in <pre>Netplay Options > NetFlags > [DOS] Invalid Shrink States</pre>.</span>
 
                                 </div>
                             </section>    
@@ -381,9 +381,9 @@
                         
 
                             <hr>
-                            <section id="insuficient-spawn-points-fix" title="Insuficient Spawn Points Fix">
+                            <section id="insufficient-spawn-points-fix" title="Insufficient Spawn Points Fix">
                                 <div class="flex-rows flex-gap-32">
-                                    <h2>Insuficient Spawn Points Fix <a href="#insuficient-spawn-points-fix">#</a></h2>
+                                    <h2>Insufficient Spawn Points Fix <a href="#insufficient-spawn-points-fix">#</a></h2>
                                     
 
 
@@ -496,7 +496,7 @@
                                     
 
 
-<span>Auto aimed RPGs will not detonate when inside the 256 units radius of the X/Y coordinates (Z axis was ignored) of its auto aim target. This behavior would result on the RPGs detonating without touching anything, and to make things worse, the RPG projectiles splash damage would still originate at the targeted actors coordinates!</span>
+<span>Auto-aimed RPGs will no longer detonate within a 256-unit radius of their target's X/Y coordinates (the Z axis was ignored). This could cause RPGs to detonate without hitting anything. Worse, the projectiles' splash damage still originated at the targeted actors' coordinates!</span>
 
 
 <span>As seen in the following video:</span>
@@ -579,7 +579,7 @@
 <li><a  href="#friendly-fire-fix">Friendly Fire Fix</a></li>
 <li><a  href="#coop-map-start-fixes">COOP Map Start Fixes</a></li>
 <li><a  href="#too-many-spawn-points-fix">Too Many Spawn Points Fix</a></li>
-<li><a  href="#insuficient-spawn-points-fix">Insuficient Spawn Points Fix</a></li>
+<li><a  href="#insufficient-spawn-points-fix">Insufficient Spawn Points Fix</a></li>
 <li><a  href="#first-spawn-on-wrong-sector-fix">First Spawn on Wrong Sector Fix</a></li>
 <li><a  href="#wrong-global-palette-fix">Wrong Global Palette Fix</a></li>
 <li><a  href="#steroids-trail-fixes">Steroids Trail Fixes</a></li>
