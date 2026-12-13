@@ -1,0 +1,596 @@
+<html lang="en">
+
+    <head>
+
+        <!-- title / favicon / alternates -->
+        <title>PRODUKE</title>
+        <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/" />
+
+        <!-- metas -->
+        <meta name="description" content="Duke Nukem 3D port based on xDuke 19.7.1. You can play with proDuke on NukemNet.">
+        
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8"> 
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- schema -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "WebSite",
+                    "@id": "https://produke.com.br/#website",
+                    "name": "proDuke",
+                    "alternateName": "produke",
+                    "url": "https://produke.com.br/"
+                },
+                {
+                    "@type": "SoftwareApplication",
+                    "@id": "https://produke.com.br/#software",
+                    "url": "https://produke.com.br/",
+                    "sameAs": [
+                        "https://github.com/produke3d",
+                        "https://youtube.com/@produke3d",
+                        "https://discord.com/invite/PAm3CqGc6Y",
+                        "https://nukemnet.com/home"
+                    ],
+                    "logo": "https://produke.com.br/$common/res/favicon.png",
+                    "name": "produke",
+                    "alternateName": "proDuke",
+                    "description": "Duke Nukem 3D port based on xDuke 19.7.1",
+                    "email": "produke3d@gmail.com"
+                }
+            ]
+        }
+        </script>
+
+        <!-- libs -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/lib/el-checkbox/el-checkbox.css">
+
+        <!-- styles -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/alert.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/anchors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/colors.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/credits.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/container.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/flex.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/grid.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/header.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/layout.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/menu.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/mobile.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/navbar.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/spacing.css">
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/$common/src/styles/style.css">
+
+        <!-- scripts -->
+        <script src="https://produke3d.github.io/temporary-website-0.5/$common/src/scripts/prototype.js"></script>
+        
+        <!-- index -->
+        <link rel="stylesheet" href="https://produke3d.github.io/temporary-website-0.5/index.css">
+        <script src="https://produke3d.github.io/temporary-website-0.5/index.js"></script>
+
+    </head>
+
+    <body>
+
+        <!-- header -->
+        <div id="header">
+            <img id="symbol" src="https://produke3d.github.io/temporary-website-0.5/$common/res/symbol.gif" alt="produke">
+            <img id="logo" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="produke">
+            <div id="stamp">ALPHA 0.5</div>
+        </div>
+
+        <!-- navbar -->
+        <div id="navbar">
+
+            <label for="hamburger">
+                <input type="checkbox" name="hamburger" id="hamburger">
+                <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hamburger.svg" alt="menu">
+            </label>
+
+            <div id="links">
+
+                <a href="https://produke3d.github.io/temporary-website-0.5/en" class="home">Home</a>
+                
+
+                <span class="separator"></span>
+
+                
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/archives/demos/">Archives</a>
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/archives/demos/#menu" class="mobile">Archives</a>
+            
+                
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.5/">Changelog</a>
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.5/#menu" class="mobile">Changelog</a>
+            
+                
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/">Documentation</a>
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/#menu" class="mobile">Documentation</a>
+            
+                
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/port-+-grp/">Tutorials</a>
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/tutorials/installation/port-+-grp/#menu" class="mobile">Tutorials</a>
+            
+                
+            
+                
+            <span class="separator"></span>
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/pro-tips/in-game-tricks/warps/">Pro Tips</a>
+            
+                <a href="https://produke3d.github.io/temporary-website-0.5/en/pro-tips/in-game-tricks/warps/#menu" class="mobile">Pro Tips</a>
+            
+                
+            
+                
+            
+
+            </div>
+
+            <img id="icon" src="https://produke3d.github.io/temporary-website-0.5/$common/res/logo.png" alt="logo">
+
+            <div id="suggestion">
+                <span></span>
+                <img id="hand" src="https://produke3d.github.io/temporary-website-0.5/$common/res/icons/hand.svg" alt="hand">
+            </div>
+
+            <select id="lang">
+                <option value="en">EN</option>
+                <option value="pt">PT</option>
+            </select>
+
+        </div>
+    
+        <!-- container -->
+        <div id="container">
+            
+                    <div id="menu">
+                        
+            <div>
+                <strong>NEW FEATURES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/">New Game Modes</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/">Spectator Mode</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/">Outlines</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/">NetFlags</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>IMPROVEMENTS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/gameplay-improvements/">Gameplay Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/teamplay-improvements/">Teamplay Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/hud-improvements/">HUD Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/quality-of-life-improvements/">Quality of Life Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/demo-improvements/">Demo Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/engine-improvements/">Engine Improvements</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/security-improvements/">Security Improvements</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>GAME MODIFIERS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/arsenal-rebalance/">Arsenal Rebalance</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/restored-legacy-features/">Restored Legacy Features</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>BUG FIXES</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/original-dos-bug-fixes/">Original DOS Bug Fixes</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/bug-fixes/xduke-bug-fixes/">xDuke Bug Fixes</a></li></ul>
+            </div>
+        
+
+            <div>
+                <strong>FOR DEVELOPERS</strong>
+                <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/command-line-arguments/">Command Line Arguments</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/args-builder/">Args Builder</a></li></ul>
+            </div>
+        
+                    </div>
+                
+            
+                    <div id="content">
+                        <section id="outlines" title="Outlines">
+                            <div class="flex-rows flex-gap-32">
+                                <h1>Outlines</h1>
+
+
+<span>One of the most game changing features when playing team based modes is the team outlines. With this feature enabled, a glowing outline will be displayed arround your teammates and you will be able to see them <strong style="color: var(--progold);">through walls!</strong></span>
+
+<span>You can enable this feature in the menu <pre>Netplay Options > NetFlags > [COOP/TEAMS/TERM] Outlines</pre>.</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>SPRITE</span>
+                
+            </th>
+            <th>
+                <span>TEAM</span>
+                
+            </th>
+            <th>
+                <span>PALETTE</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-outline-team-1.png">
+            </td>
+            <td>
+                <span>BLUE</span>
+                
+            </td>
+            <td>9</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-outline-team-2.png">
+            </td>
+            <td>
+                <span>RED</span>
+                
+            </td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-outline-team-3.png">
+            </td>
+            <td>
+                <span>GREEN</span>
+                
+            </td>
+            <td>11</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-outline-team-4.png">
+            </td>
+            <td>
+                <span>BROWN</span>
+                
+            </td>
+            <td>15</td>
+        </tr>
+    </tbody>
+</table>
+
+<span>Obviously, only your allies will be outlined. The only exception to that is on the Terminator mode. On that case, if the feature is enabled, the terminator will see his targets (i.e. the other players) with outlines, as well as the targets will see the terminator with an outline.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/player-outline.png" alt="player outline">
+
+<span>The outlines are visible through everything in the game. Note how even the weapon will be visible.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/player-outline-through-wall.png" alt="player outline through wall">
+
+<span>If the netflag <pre>Netplay Options > NetFlags > [TEAMS] Colored Tripbombs</pre> is enabled, your team's tripbombs will also have an outline and the laser will be visible through walls too!</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/tripbomb-outlines.png" alt="tripbomb outlines">
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/tripbomb-outlines-through-wall.png" alt="tripbomb outlines through wall">
+
+<span>If the netflag <pre>Netplay Options > NetFlags > [CTF] Outline On Flag</pre> is enabled, all flags in CTF modes will have an outline and <strong style="color: var(--progold);">all teams</strong> will be able to see it through walls!</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>SPRITE</span>
+                
+            </th>
+            <th>
+                <span>TEAM</span>
+                
+            </th>
+            <th>
+                <span>PALETTE</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-1.png">
+            </td>
+            <td>
+                <span>BLUE</span>
+                
+            </td>
+            <td>9</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-2.png">
+            </td>
+            <td>
+                <span>RED</span>
+                
+            </td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-3.png">
+            </td>
+            <td>
+                <span>GREEN</span>
+                
+            </td>
+            <td>11</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-4.png">
+            </td>
+            <td>
+                <span>BROWN</span>
+                
+            </td>
+            <td>15</td>
+        </tr>
+        <tr>
+            <td>
+                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-0.png">
+            </td>
+            <td>
+                <span>GRAY</span>
+                
+            </td>
+            <td>12</td>
+        </tr>
+    </tbody>
+</table>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/flag-outline.png" alt="flag outline">
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/flag-outline-through-wall.png" alt="flag outlines through wall">
+
+                            <hr>
+                            <section id="overhead-info" title="Overhead Info">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Overhead Info <a href="#overhead-info">#</a></h2>
+                                    
+
+
+<span>Displays your allies nickname and current health. You can enable this feature at the menu <pre>Netplay Options > NetFlags > [COOP/TEAMS/TERM] Overhead Info</pre>.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-visor.png" alt="team overhead info">
+
+<span>The health display can be set to "fixed color" or "dynamic color". You can also change the position and font of the display in the menu <pre>Options > Game Options > Overhead Info</pre>.</span>
+
+
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>MODE</span>
+                
+            </th>
+            <th>
+                <span>FONT</span>
+                
+            </th>
+            <th>
+                <span>HEALTH POSITION</span>
+                
+            </th>
+            <th>
+                <span>COLOR</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Mini Font</td>
+            <td>
+                <span>Above</span>
+                
+            </td>
+            <td>
+                <span>Dynamic</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Mini Font</td>
+            <td>
+                <span>Above</span>
+                
+            </td>
+            <td>
+                <span>Fixed</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Mini Font</td>
+            <td>
+                <span>Beneath</span>
+                
+            </td>
+            <td>
+                <span>Dynamic</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Mini Font</td>
+            <td>
+                <span>Beneath</span>
+                
+            </td>
+            <td>
+                <span>Fixed</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Game Font</td>
+            <td>
+                <span>Above</span>
+                
+            </td>
+            <td>
+                <span>Dynamic</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Game Font</td>
+            <td>
+                <span>Above</span>
+                
+            </td>
+            <td>
+                <span>Fixed</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>Game Font</td>
+            <td>
+                <span>Beneath</span>
+                
+            </td>
+            <td>
+                <span>Dynamic</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td>Game Font</td>
+            <td>
+                <span>Beneath</span>
+                
+            </td>
+            <td>
+                <span>Fixed</span>
+                
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-visor-modes.gif" alt="team overhead info modes">
+
+<span>If the outlines are enabled, the info display will be visible through walls as well!</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-visor-through-walls.png" alt="team overhead info through walls">
+                                </div>
+                            </section>    
+                        
+                            </div>
+                        </section>
+                    </div>
+                
+            
+                    <div id="anchors">
+                        <span>OUTLINES</span>
+                        <ul>
+                            <li><a  href="#overhead-info">Overhead Info</a></li>
+<li><a id="back-to-top" href="javascript:;"></a></li>
+                        </ul>
+                    </div>
+                
+        </div>
+
+        <!-- svg texture filters -->
+        <svg xmlns="http://www.w3.org/2000/svg" style="position: absolute; width: 0; height: 0;">
+
+            <!-- stamp border texture -->
+            <filter id="stamp-border-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.6"
+                    numOctaves="3"
+                    seed="12"
+                    result="noise"
+                />
+
+                <feColorMatrix
+                    in="noise"
+                    type="saturate"
+                    values="0"
+                    result="grayNoise"
+                />
+
+                <feComponentTransfer in="grayNoise" result="threshold">
+                    <feFuncA
+                        type="discrete"
+                        tableValues="1 0 1 1 1"
+                    />
+                </feComponentTransfer>
+
+                <feComposite
+                    in="SourceGraphic"
+                    in2="threshold"
+                    operator="in"
+                />
+
+            </filter>
+
+            <!-- stamp text texture -->
+            <filter id="stamp-text-texture">
+
+                <feTurbulence
+                    type="fractalNoise"
+                    baseFrequency="0.7"
+                    numOctaves="3"
+                    seed="8"
+                    result="noise"
+                />
+
+                <feDisplacementMap
+                    in="SourceGraphic"
+                    in2="noise"
+                    scale="2"
+                    xChannelSelector="R"
+                    yChannelSelector="G"
+                />
+
+            </filter>
+
+        </svg>
+
+    </body>
+
+</html>

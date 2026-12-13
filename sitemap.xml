@@ -52,27 +52,27 @@
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/archives/statistics/top-maps/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/archives/statistics/top-maps/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/estatisticas/principais-mapas/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/archives/statistics/player-statistics/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/archives/statistics/player-statistics/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/estatisticas/estatisticas-de-jogadores/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/acervos/estatisticas/principais-mapas/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/archives/statistics/top-maps/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/estatisticas/principais-mapas/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/acervos/estatisticas/estatisticas-de-jogadores/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/archives/statistics/player-statistics/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/estatisticas/estatisticas-de-jogadores/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/archives/statistics/player-ranking/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/archives/statistics/player-ranking/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/estatisticas/ranking-de-jogadores/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/archives/statistics/map-statistics/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/archives/statistics/map-statistics/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/estatisticas/estatisticas-de-mapas/" />
     </url>
 
     <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/acervos/estatisticas/ranking-de-jogadores/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/archives/statistics/player-ranking/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/estatisticas/ranking-de-jogadores/" />
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/acervos/estatisticas/estatisticas-de-mapas/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/archives/statistics/map-statistics/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/acervos/estatisticas/estatisticas-de-mapas/" />
     </url>
 
     <url>
@@ -388,6 +388,30 @@
     </url>
 
     <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/overhead-info/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/overhead-info/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/informacoes-flutuantes/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/informacoes-flutuantes/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/overhead-info/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/informacoes-flutuantes/" />
+    </url>
+
+    <url>
         <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/</loc>
             <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/netflags/" />
@@ -661,30 +685,6 @@
         <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-modos-de-time/nightvision-inteligente/</loc>
             <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/teamplay-improvements/team-smart-nightvision/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-modos-de-time/nightvision-inteligente/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/teamplay-improvements/team-outlines/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/teamplay-improvements/team-outlines/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-modos-de-time/contornos-de-time/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-modos-de-time/contornos-de-time/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/teamplay-improvements/team-outlines/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-modos-de-time/contornos-de-time/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/teamplay-improvements/team-overhead-info/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/teamplay-improvements/team-overhead-info/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-modos-de-time/informacoes-de-time/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-modos-de-time/informacoes-de-time/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/teamplay-improvements/team-overhead-info/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-de-modos-de-time/informacoes-de-time/" />
     </url>
 
     <url>
