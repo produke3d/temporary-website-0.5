@@ -212,75 +212,103 @@
 <h1>Contornos</h1>
 
 
-<span>Um dos recursos que mais altera o jogo quando se está jogando modos baseados em times são os contornos (ou outlines). Quando este recurso está habilitado, um contorno será exibido em volta dos seus aliados e você será capaz de vê-los <strong style="color: var(--progold);">através das paredes!</strong></span>
+<span>O jogo agora pode exibir um contorno brilhante em algumas sprites que fica visivel através das paredes. Também é possivel exibir informações sobre uma determinada sprite dentro do mundo do jogo, como o nome e a vida de um jogador.</span>
 
-<span>Você pode habilitar esse recurso no menu <pre>Netplay Options > NetFlags > [COOP/TEAMS/TERM] Outlines</pre>.</span>
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/outlines.png" alt="outlines">
+
+
+<span>Os contornos e as informações são exibidos em algumas situações especificas:</span>
 
 <table>
     <thead>
         <tr>
             <th>
                 
-                <span>SPRITE</span>
+                <span>SITUAÇÃO</span>
             </th>
             <th>
                 
-                <span>TIME</span>
+                <span>DESCRIÇÃO</span>
             </th>
             <th>
                 
-                <span>PALETA</span>
+                <span>ATIVAÇÃO</span>
             </th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td>
-                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-outline-team-1.png">
+                
+                <span>ESPECTADOR</span>
             </td>
             <td>
                 
-                <span>AZUL</span>
+                <span>Enquanto estiver no modo espectador de uma partida online.</span>
             </td>
-            <td>9</td>
+            <td>
+                
+                <span>Options</span>
+            </td>
         </tr>
         <tr>
             <td>
-                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-outline-team-2.png">
+                
+                <span>PLAYER DE DEMOS</span>
             </td>
             <td>
                 
-                <span>VERMELHO</span>
+                <span>Enquanto estiver assistindo demos pelo player de demos.</span>
             </td>
-            <td>10</td>
+            <td>
+                
+                <span>Options</span>
+            </td>
         </tr>
         <tr>
             <td>
-                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-outline-team-3.png">
+                
+                <span>COOP /&#8203; SURV /&#8203; TDM /&#8203; TLMS</span>
             </td>
             <td>
                 
-                <span>VERDE</span>
+                <span>Enquanto estiver jogando modos baseados em times com a netflag ativada.</span>
             </td>
-            <td>11</td>
+            <td>
+                
+                <span>NetFlag</span>
+            </td>
         </tr>
         <tr>
             <td>
-                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-outline-team-4.png">
+                
+                <span>CTF /&#8203; ADCTF /&#8203; 1FCTF</span>
             </td>
             <td>
                 
-                <span>MARROM</span>
+                <span>Enquanto estiver jogando modos baseados em bandeiras com a netflag <pre>CONTORNO NAS BANDEIRAS</pre> ativada.</span>
             </td>
-            <td>15</td>
+            <td>
+                
+                <span>NetFlag</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                
+                <span>TERMINATOR</span>
+            </td>
+            <td>
+                
+                <span>Enquanto estiver jogando o modo terminator com a netflag ativada.</span>
+            </td>
+            <td>
+                
+                <span>NetFlag</span>
+            </td>
         </tr>
     </tbody>
 </table>
-
-
-<span>Obviamente, apenas seus aliados terão contornos. A única exceção a isso é no modo Terminator. Nesse caso, se a opção estiver habilitada, o terminator verá seus alvos (os outros players) com contornos, assim como os alvos verão o terminator também com contorno.</span>
-
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/player-outline.png" alt="player outline">
 
 
 <span>Os contornos são visiveis através de qualquer coisa no jogo. Note que até a arma fica visivel.</span>
@@ -288,89 +316,151 @@
 <img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/player-outline-through-wall.png" alt="player outline through wall">
 
 
-<span>Se a netflag <pre>Netplay Options > NetFlags > [TEAMS] Colored Tripbombs</pre> estiver habilitada, as tripbombs do seu time terão um contorno e o laser será visivel através das paredes também!</span>
+<span>Se ambos os contornos e informações estiverem habilitados, a exibição de informações ficará visivel através das paredes também!</span>
 
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/tripbomb-outlines.png" alt="tripbomb outlines">
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-visor-through-walls.png" alt="team overhead info through walls">
 
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/tripbomb-outlines-through-wall.png" alt="tripbomb outlines through wall">
+                            <hr>
+                            <section id="contornos-no-spec-e-demos" title="Contornos no Spec e Demos">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Contornos no Spec e Demos <a href="#contornos-no-spec-e-demos">#</a></h2>
+                                    
 
 
-<span>Se a netflag <pre>Netplay Options > NetFlags > [CTF] Outline On Flag</pre> estiver habilitada, todas as bandeiras nos modos CTF terão um contorno e <strong style="color: var(--progold);">todos os times</strong> serão capaz de vê-las através das paredes!</span>
+
+<span>Para o modo espectador e para o player de demos, os contornos e informações podem ser ativados pelo menu <pre>Options > Demo/Spec Setup > Force Outlines</pre> e <pre>Options > Demo/Spec Setup > Force Overhead</pre>.</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/outlines-options.png" alt="outlines options">
+
+
+<span>Cada opção tem três configurations:</span>
 
 <table>
     <thead>
         <tr>
             <th>
                 
-                <span>SPRITE</span>
+                <span>OPÇÃO</span>
             </th>
             <th>
                 
-                <span>TIME</span>
+                <span>CONFIGURAÇÃO</span>
             </th>
             <th>
                 
-                <span>PALETA</span>
+                <span>DESCRIÇÃO</span>
             </th>
         </tr>
     </thead>
     <tbody>
         <tr>
-            <td>
-                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-1.png">
-            </td>
+            <td>Force Outlines</td>
+            <td>OFF</td>
             <td>
                 
-                <span>AZUL</span>
+                <span>Não exibir contornos.</span>
             </td>
-            <td>9</td>
         </tr>
         <tr>
-            <td>
-                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-2.png">
-            </td>
+            <td>Force Outlines</td>
+            <td>ON</td>
             <td>
                 
-                <span>VERMELHO</span>
+                <span>Exibe contornos em jogadores e bandeiras.</span>
             </td>
-            <td>10</td>
         </tr>
         <tr>
-            <td>
-                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-3.png">
-            </td>
+            <td>Force Outlines</td>
+            <td>EXTRA</td>
             <td>
                 
-                <span>VERDE</span>
+                <span>Exibe contornos em jogadores, bandeiras, projéteis, tripbombs, holodukes, armas derrubadas e marcadores de items.</span>
             </td>
-            <td>11</td>
         </tr>
         <tr>
-            <td>
-                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-4.png">
-            </td>
+            <td>Force Overhead</td>
+            <td>OFF</td>
             <td>
                 
-                <span>MARROM</span>
+                <span>Não exibir informações.</span>
             </td>
-            <td>15</td>
         </tr>
         <tr>
-            <td>
-                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-0.png">
-            </td>
+            <td>Force Overhead</td>
+            <td>ON</td>
             <td>
                 
-                <span>CINZA</span>
+                <span>Exibe informações em jogadores (nome e vida).</span>
             </td>
-            <td>12</td>
+        </tr>
+        <tr>
+            <td>Force Overhead</td>
+            <td>EXTRA</td>
+            <td>
+                
+                <span>Exibe informações em jogadores (nome e vida) e em marcadores de items (tempo restante para o item reaparecer).</span>
+            </td>
         </tr>
     </tbody>
 </table>
 
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/flag-outline.png" alt="flag outline">
 
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/flag-outline-through-wall.png" alt="flag outlines through wall">
+<span>Os contornos dos holodukes ficam piscando para distinguir de um jogador real. No caso dos marcadores, a cor do contorno é a do player que pegou o item por último.</span>
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/demo-outlines.png" alt="demo outlines" class="screenshot">
+                                </div>
+                            </section>    
+                        
+
+                            <hr>
+                            <section id="contornos-em-aliados" title="Contornos em Aliados">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Contornos em Aliados <a href="#contornos-em-aliados">#</a></h2>
+                                    
+
+
+
+<span>Se a netflag <pre>Netplay Options > NetFlags > [COOP/TEAMS/TERM] Outlines</pre> estiver ligada, o jogo vai exibir contornos em seus aliados.</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/player-outline.png" alt="player outline">
+
+
+<span>Se a netflag <pre>Netplay Options > NetFlags > [TEAMS] Colored Tripbombs</pre> estiver habilitada, as tripbombs do seu time terão um contorno e o laser será visivel através das paredes também!</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/tripbomb-outlines.png" alt="tripbomb outlines">
+                                </div>
+                            </section>    
+                        
+
+                            <hr>
+                            <section id="contornos-em-bandeiras" title="Contornos em Bandeiras">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Contornos em Bandeiras <a href="#contornos-em-bandeiras">#</a></h2>
+                                    
+
+
+
+<span>Se a netflag <pre>Netplay Options > NetFlags > [CTF] Outline On Flag</pre> estiver habilitada, todas as bandeiras nos modos CTF terão um contorno e <strong style="color: var(--progold);">todos os times</strong> serão capaz de vê-las através das paredes!</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/flag-outline.png" alt="flag outline">
+                                </div>
+                            </section>    
+                        
+
+                            <hr>
+                            <section id="contornos-no-terminator" title="Contornos no Terminator">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Contornos no Terminator <a href="#contornos-no-terminator">#</a></h2>
+                                    
+
+
+
+<span>Se a netflag <pre>Netplay Options > NetFlags > [COOP/TEAMS/TERM] Outlines</pre> estiver ligada, o jogo vai exibir contornos no Terminator. Mas se VOCÊ for o Terminator, o jogo irá exibir contornos em seus alvos.</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/terminator-outlines.png" alt="terminator outlines">
+                                </div>
+                            </section>    
+                        
 
                             <hr>
                             <section id="informacoes-flutuantes" title="Informações Flutuantes">
@@ -378,11 +468,6 @@
                                     <h2>Informações Flutuantes <a href="#informacoes-flutuantes">#</a></h2>
                                     
 
-
-
-<span>Exibe o nome dos seus aliados e a quantidade atual de vida. Você pode habilitar este recurso através do menu <pre>Netplay Options > NetFlags > [COOP/TEAMS/TERM] Overhead Info</pre>.</span>
-
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-visor.png" alt="team overhead info">
 
 
 <span>A exibição de vida pode ser configurada como "cor fixa" ou "cor dinâmica". Você também pode trocar a posição e a fonte da exibição no menu <pre>Options > Game Options > Overhead Info</pre>.</span>
@@ -509,11 +594,6 @@
 </table>
 
 <img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-visor-modes.gif" alt="team overhead info modes">
-
-
-<span>Se os contornos estiverem habilitados, a exibição de informações ficará visivel através das paredes também!</span>
-
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-visor-through-walls.png" alt="team overhead info through walls">
                                 </div>
                             </section>    
                         
@@ -525,7 +605,11 @@
                     <div id="anchors">
                         <span>CONTORNOS</span>
                         <ul>
-                            <li><a  href="#informacoes-flutuantes">Informações Flutuantes</a></li>
+                            <li><a  href="#contornos-no-spec-e-demos">Contornos no Spec e Demos</a></li>
+<li><a  href="#contornos-em-aliados">Contornos em Aliados</a></li>
+<li><a  href="#contornos-em-bandeiras">Contornos em Bandeiras</a></li>
+<li><a  href="#contornos-no-terminator">Contornos no Terminator</a></li>
+<li><a  href="#informacoes-flutuantes">Informações Flutuantes</a></li>
 <li><a id="back-to-top" href="javascript:;"></a></li>
                         </ul>
                     </div>

@@ -211,24 +211,27 @@
                                 <h1>Outlines</h1>
 
 
-<span>One of the most game changing features when playing team based modes is the team outlines. With this feature enabled, a glowing outline will be displayed arround your teammates and you will be able to see them <strong style="color: var(--progold);">through walls!</strong></span>
+<span>The game can now render a glowing outline on sprites that is visible through walls. It is also able to render information about that sprite on the game world, like the player name and health.</span>
 
-<span>You can enable this feature in the menu <pre>Netplay Options > NetFlags > [COOP/TEAMS/TERM] Outlines</pre>.</span>
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/outlines.png" alt="outlines">
+
+<span>The outlines and overhead info are rendered in some specific situations:</span>
 
 
 <table>
     <thead>
         <tr>
             <th>
-                <span>SPRITE</span>
+                <span>SITUATION</span>
                 
             </th>
             <th>
-                <span>TEAM</span>
+                <span>DESCRIPTION</span>
                 
             </th>
             <th>
-                <span>PALETTE</span>
+                <span>ACTIVATION</span>
                 
             </th>
         </tr>
@@ -236,141 +239,228 @@
     <tbody>
         <tr>
             <td>
-                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-outline-team-1.png">
-            </td>
-            <td>
-                <span>BLUE</span>
+                <span>SPECTATOR</span>
                 
             </td>
-            <td>9</td>
+            <td>
+                <span>While on spectator mode during an online match.</span>
+                
+            </td>
+            <td>
+                <span>Options</span>
+                
+            </td>
         </tr>
         <tr>
             <td>
-                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-outline-team-2.png">
-            </td>
-            <td>
-                <span>RED</span>
+                <span>DEMO PLAYER</span>
                 
             </td>
-            <td>10</td>
+            <td>
+                <span>While wacthing demos through the demo player.</span>
+                
+            </td>
+            <td>
+                <span>Options</span>
+                
+            </td>
         </tr>
         <tr>
             <td>
-                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-outline-team-3.png">
-            </td>
-            <td>
-                <span>GREEN</span>
+                <span>COOP /&#8203; SURV /&#8203; TDM /&#8203; TLMS</span>
                 
             </td>
-            <td>11</td>
+            <td>
+                <span>While playing team based modes with the outline netflag enabled.</span>
+                
+            </td>
+            <td>
+                <span>NetFlag</span>
+                
+            </td>
         </tr>
         <tr>
             <td>
-                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/player-outline-team-4.png">
-            </td>
-            <td>
-                <span>BROWN</span>
+                <span>CTF /&#8203; ADCTF /&#8203; 1FCTF</span>
                 
             </td>
-            <td>15</td>
+            <td>
+                <span>While playing flag based modes with the netflag <pre>OUTLINE ON FLAGS</pre> enabled.</span>
+                
+            </td>
+            <td>
+                <span>NetFlag</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>TERMINATOR</span>
+                
+            </td>
+            <td>
+                <span>While playing Terminator with the outline netflag enabled.</span>
+                
+            </td>
+            <td>
+                <span>NetFlag</span>
+                
+            </td>
         </tr>
     </tbody>
 </table>
-
-<span>Obviously, only your allies will be outlined. The only exception to that is on the Terminator mode. On that case, if the feature is enabled, the terminator will see his targets (i.e. the other players) with outlines, as well as the targets will see the terminator with an outline.</span>
-
-
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/player-outline.png" alt="player outline">
 
 <span>The outlines are visible through everything in the game. Note how even the weapon will be visible.</span>
 
 
 <img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/player-outline-through-wall.png" alt="player outline through wall">
 
-<span>If the netflag <pre>Netplay Options > NetFlags > [TEAMS] Colored Tripbombs</pre> is enabled, your team's tripbombs will also have an outline and the laser will be visible through walls too!</span>
+<span>If both outlines and overhead info are enabled, the info display will be visible through walls as well.</span>
 
 
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/tripbomb-outlines.png" alt="tripbomb outlines">
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-visor-through-walls.png" alt="team overhead info through walls">
 
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/tripbomb-outlines-through-wall.png" alt="tripbomb outlines through wall">
+                            <hr>
+                            <section id="outlines-on-spec-and-demos" title="Outlines on Spec and Demos">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Outlines on Spec and Demos <a href="#outlines-on-spec-and-demos">#</a></h2>
+                                    
 
-<span>If the netflag <pre>Netplay Options > NetFlags > [CTF] Outline On Flag</pre> is enabled, all flags in CTF modes will have an outline and <strong style="color: var(--progold);">all teams</strong> will be able to see it through walls!</span>
+
+<span>For spectator and demo player, the outlines and overhead info can be enabled at the menu <pre>Options > Demo/Spec Setup > Force Outlines</pre> and <pre>Options > Demo/Spec Setup > Force Overhead</pre>.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/outlines-options.png" alt="outlines options">
+
+<span>Each option has three configurations:</span>
 
 
 <table>
     <thead>
         <tr>
             <th>
-                <span>SPRITE</span>
+                <span>OPTION</span>
                 
             </th>
             <th>
-                <span>TEAM</span>
+                <span>CONFIGURATION</span>
                 
             </th>
             <th>
-                <span>PALETTE</span>
+                <span>DESCRIPTION</span>
                 
             </th>
         </tr>
     </thead>
     <tbody>
         <tr>
+            <td>Force Outlines</td>
+            <td>OFF</td>
             <td>
-                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-1.png">
-            </td>
-            <td>
-                <span>BLUE</span>
+                <span>Don't render outlines.</span>
                 
             </td>
-            <td>9</td>
         </tr>
         <tr>
+            <td>Force Outlines</td>
+            <td>ON</td>
             <td>
-                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-2.png">
-            </td>
-            <td>
-                <span>RED</span>
+                <span>Render outlines on players and flags.</span>
                 
             </td>
-            <td>10</td>
         </tr>
         <tr>
+            <td>Force Outlines</td>
+            <td>EXTRA</td>
             <td>
-                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-3.png">
-            </td>
-            <td>
-                <span>GREEN</span>
+                <span>Render outlines on players, flags, projectiles, tripbombs, holodukes, dropped weapons and spawn markers.</span>
                 
             </td>
-            <td>11</td>
         </tr>
         <tr>
+            <td>Force Overhead</td>
+            <td>OFF</td>
             <td>
-                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-4.png">
-            </td>
-            <td>
-                <span>BROWN</span>
+                <span>Don't render overhead info.</span>
                 
             </td>
-            <td>15</td>
         </tr>
         <tr>
+            <td>Force Overhead</td>
+            <td>ON</td>
             <td>
-                <img class="sprite" src="https://produke3d.github.io/temporary-website-0.5/$common/res/sprites/flag-outline-team-0.png">
-            </td>
-            <td>
-                <span>GRAY</span>
+                <span>Render overhead info on players (name and health).</span>
                 
             </td>
-            <td>12</td>
+        </tr>
+        <tr>
+            <td>Force Overhead</td>
+            <td>EXTRA</td>
+            <td>
+                <span>Render overhead info on players (name and health) and spawn markers (time left for item do respawn).</span>
+                
+            </td>
         </tr>
     </tbody>
 </table>
 
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/flag-outline.png" alt="flag outline">
+<span>Holoduke outlines blink to distinguish from real players. And for markers, the outline color will be corresponding to the last player who picked the item.</span>
 
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/flag-outline-through-wall.png" alt="flag outlines through wall">
+
+<img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/demo-outlines.png" alt="demo outlines" class="screenshot">
+                                </div>
+                            </section>    
+                        
+
+                            <hr>
+                            <section id="outlines-on-teammates" title="Outlines on Teammates">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Outlines on Teammates <a href="#outlines-on-teammates">#</a></h2>
+                                    
+
+
+<span>If the netflag <pre>Netplay Options > NetFlags > [COOP/TEAMS/TERM] Outlines</pre> is enabled, the game will render outlines on your teammates.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/player-outline.png" alt="player outline">
+
+<span>If the netflag <pre>Netplay Options > NetFlags > [TEAMS] Colored Tripbombs</pre> is enabled, your team's tripbombs will also have an outline and the laser will be visible through walls too!</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/tripbomb-outlines.png" alt="tripbomb outlines">
+                                </div>
+                            </section>    
+                        
+
+                            <hr>
+                            <section id="outlines-on-flags" title="Outlines on Flags">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Outlines on Flags <a href="#outlines-on-flags">#</a></h2>
+                                    
+
+
+<span>If the netflag <pre>Netplay Options > NetFlags > [CTF] Outline On Flag</pre> is enabled, all flags in CTF modes will have an outline and <strong style="color: var(--progold);">all teams</strong> will be able to see it through walls!</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/flag-outline.png" alt="flag outline">
+                                </div>
+                            </section>    
+                        
+
+                            <hr>
+                            <section id="outlines-on-terminator" title="Outlines on Terminator">
+                                <div class="flex-rows flex-gap-32">
+                                    <h2>Outlines on Terminator <a href="#outlines-on-terminator">#</a></h2>
+                                    
+
+
+<span>If the netflag <pre>Netplay Options > NetFlags > [COOP/TEAMS/TERM] Outlines</pre> is enabled, the game will render outlines on the Terminator. But if YOU are the Terminator, the game will render outlines on your targets.</span>
+
+
+<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/terminator-outlines.png" alt="terminator outlines">
+                                </div>
+                            </section>    
+                        
 
                             <hr>
                             <section id="overhead-info" title="Overhead Info">
@@ -378,11 +468,6 @@
                                     <h2>Overhead Info <a href="#overhead-info">#</a></h2>
                                     
 
-
-<span>Displays your allies nickname and current health. You can enable this feature at the menu <pre>Netplay Options > NetFlags > [COOP/TEAMS/TERM] Overhead Info</pre>.</span>
-
-
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-visor.png" alt="team overhead info">
 
 <span>The health display can be set to "fixed color" or "dynamic color". You can also change the position and font of the display in the menu <pre>Options > Game Options > Overhead Info</pre>.</span>
 
@@ -509,11 +594,6 @@
 </table>
 
 <img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-visor-modes.gif" alt="team overhead info modes">
-
-<span>If the outlines are enabled, the info display will be visible through walls as well!</span>
-
-
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-visor-through-walls.png" alt="team overhead info through walls">
                                 </div>
                             </section>    
                         
@@ -525,7 +605,11 @@
                     <div id="anchors">
                         <span>OUTLINES</span>
                         <ul>
-                            <li><a  href="#overhead-info">Overhead Info</a></li>
+                            <li><a  href="#outlines-on-spec-and-demos">Outlines on Spec and Demos</a></li>
+<li><a  href="#outlines-on-teammates">Outlines on Teammates</a></li>
+<li><a  href="#outlines-on-flags">Outlines on Flags</a></li>
+<li><a  href="#outlines-on-terminator">Outlines on Terminator</a></li>
+<li><a  href="#overhead-info">Overhead Info</a></li>
 <li><a id="back-to-top" href="javascript:;"></a></li>
                         </ul>
                     </div>

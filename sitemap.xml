@@ -460,6 +460,54 @@
     </url>
 
     <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/outlines-on-spec-and-demos/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/outlines-on-spec-and-demos/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/contornos-no-spec-e-demos/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/contornos-no-spec-e-demos/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/outlines-on-spec-and-demos/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/contornos-no-spec-e-demos/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/outlines-on-teammates/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/outlines-on-teammates/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/contornos-em-aliados/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/contornos-em-aliados/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/outlines-on-teammates/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/contornos-em-aliados/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/outlines-on-flags/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/outlines-on-flags/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/contornos-em-bandeiras/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/contornos-em-bandeiras/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/outlines-on-flags/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/contornos-em-bandeiras/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/outlines-on-terminator/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/outlines-on-terminator/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/contornos-no-terminator/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/contornos-no-terminator/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/outlines-on-terminator/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/contornos-no-terminator/" />
+    </url>
+
+    <url>
         <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/overhead-info/</loc>
             <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/overhead-info/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/informacoes-flutuantes/" />
@@ -1213,18 +1261,6 @@
         <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-em-demos/cameras-de-demo/</loc>
             <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/demo-improvements/demo-cams/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-em-demos/cameras-de-demo/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/demo-improvements/demo-outlines/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/demo-improvements/demo-outlines/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-em-demos/contornos-em-demos/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-em-demos/contornos-em-demos/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/demo-improvements/demo-outlines/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/melhorias-em-demos/contornos-em-demos/" />
     </url>
 
     <url>
