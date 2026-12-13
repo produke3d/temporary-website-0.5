@@ -136,6 +136,66 @@
     </url>
 
     <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.3/produke-bug-fixes/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.3/produke-bug-fixes/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.3/correcoes-de-bugs-do-produke/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.3/correcoes-de-bugs-do-produke/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.3/produke-bug-fixes/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.3/correcoes-de-bugs-do-produke/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.3/original-bug-fixes/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.3/original-bug-fixes/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.3/correcoes-de-bugs-originais/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.3/correcoes-de-bugs-originais/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.3/original-bug-fixes/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.3/correcoes-de-bugs-originais/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.5/r.i.p-levelord/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.5/r.i.p-levelord/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.5/r.i.p-levelord/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.5/r.i.p-levelord/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.5/r.i.p-levelord/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.5/r.i.p-levelord/" />
+    </url>
+
+    <url>
         <loc>https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.4/</loc>
             <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.4/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.4/" />
@@ -145,6 +205,18 @@
         <loc>https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.4/</loc>
             <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.4/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.4/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.3/xduke-bug-fixes/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.3/xduke-bug-fixes/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.3/correcoes-de-bugs-do-xduke/" />
+    </url>
+
+    <url>
+        <loc>https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.3/correcoes-de-bugs-do-xduke/</loc>
+            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/changelog/alpha-0.3/xduke-bug-fixes/" />
+            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/atualizacoes/alpha-0.3/correcoes-de-bugs-do-xduke/" />
     </url>
 
     <url>
@@ -205,18 +277,6 @@
         <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/</loc>
             <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/" />
     </url>
 
     <url>
@@ -445,18 +505,6 @@
         <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/netflags/inventario-inicial/</loc>
             <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/starting-inventory/" />
             <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/netflags/inventario-inicial/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/" />
-    </url>
-
-    <url>
-        <loc>https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/</loc>
-            <xhtml:link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/" />
-            <xhtml:link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/melhorias/" />
     </url>
 
     <url>
