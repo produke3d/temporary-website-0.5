@@ -288,10 +288,10 @@
     </tbody>
 </table>
 
-<span>You can select your team in the menu <pre>Options > Player Setup > Team</pre>. You can also set your team using the <pre>TEAM</pre> console command (e.g. typing <pre>TEAM 1</pre> or <pre>TEAM BLUE</pre> will set your team to BLUE). Note that you CANNOT change your team for the current match, a match restart is needed for it to take effect, and that is only if the session is not using <a href="#lock-players">Lock Players</a> option.</span>
+<span>You can select your team in the menu <pre>Options > Player Setup > Team</pre>. You can also set your team using the <pre>TEAM</pre> console command (e.g. typing <pre>TEAM 1</pre> or <pre>TEAM BLUE</pre> will set your team to BLUE). Note that you CANNOT change your team for the current match, a match restart is needed for it to take effect, and that is only if the session is not using <a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/security-improvements/lock-players/">Lock Players</a> option.</span>
 
 
-<span>By default, the team score is displayed in a separate row in the fragbar so it's possible to see exactly how many points each player has made in that round. For more information regarding that, take a look at the <a href="#team-scorebar-modes">team scorebar modes</a>.</span>
+<span>By default, the team score is displayed in a separate row in the fragbar so it's possible to see exactly how many points each player has made in that round. For more information regarding that, take a look at the <a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/improvements/teamplay-improvements/team-scorebar-modes/">team scorebar modes</a>.</span>
 
 
 <img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/fragbar.png" alt="fragbar">
@@ -446,7 +446,7 @@
     </tbody>
 </table>
 
-<span>The flag is dropped on the floor when the player carrying it dies or is shrunk. By default, the flag returns to its original position when an allied player touches it or after it has been on the ground for 30 seconds. If the flag is dropped on a damaging floor (lava/acid/rail/purple lava), this time is reduced to just 5 seconds. The timer is displayed above the flag icon.</span>
+<span>The flag is dropped on the floor when the player carrying it dies or if the player is shrinked. By default, the flag returns to its original position when an allied player touches it or when it stays dropped on the ground for 30 seconds. If the flag is dropped on a damaging floor (lava/acid/rail/purple lava), the period is reduced to a mere 5 seconds. That timer will be displayed on top of the flag icon.</span>
 
 
 <img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/flag-counter.png" alt="flag counter">
@@ -544,17 +544,17 @@
 <span>Survival mode is just like COOP mode, the only difference is that each player has limited lives. Once a player loses all lives, he won't be able to respawn anymore.</span>
 
 
-<span>The number of extra lives each player has can be set in the menu <pre>Netplay Options > Extra Lives</pre>.</span>
+<span>The amount of extra lives each player will have can be set at the menu <pre>Netplay Options > Extra Lives</pre>.</span>
 
 
 <img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/extra-lives.png" alt="extra lives">
 
-<span>The number of extra lives a player has is shown in the bottom-right corner of the screen.</span>
+<span>The amount of extra lives a player has is shown at the bottom right corner of the screen.</span>
 
 
 <img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/player-lives.png" alt="player lives">
 
-<span>By default, each player has their own number of lives, but players can share lives by enabling the flag <pre>Netplay Options > NetFlags > Lives Are Shared</pre>. In that case, respawning means that everyone will have one fewer extra life available.</span>
+<span>By default, each player will have its own amount of lives, but the amount can be shared by the players by enabling the flag <pre>Netplay Options > NetFlags > Lives Are Shared</pre>. On that case, respawning means that everyone will have one less extra life available.</span>
 
 
 <span>It's highly recommended for this mode to played with the <pre>Netplay Options > NetFlags > [COOP] KeyCards Are Shared</pre>, otherwise a player dying with a keycard will potentially break the map.</span>
@@ -573,13 +573,13 @@
 <span>Last Man Standing mode is just like DM mode, but each player has limited lives. Once a player loses all lives, he won't be able to respawn anymore. The last remaining player wins the match.</span>
 
 
-<span>The number of extra lives each player has can be set in the menu <pre>Netplay Options > Extra Lives</pre>.</span>
+<span>The amount of extra lives each player will have can be set at the menu <pre>Netplay Options > Extra Lives</pre>.</span>
 
 
-<span>If the number of extra lives is greater than 1, it is highly recommended to play this mode with <pre>force respawn</pre>; otherwise, delaying respawn will be an obvious winning strategy. This option can be enabled in <pre>Netplay Options > NetFlags > Force Respawn</pre>.</span>
+<span>If the extra lives amount is higher than 1, it's highly recommended for this mode to be played with <pre>force respawn</pre>, otherwise delaying the respawn will be an obvious winning strategy. This option can be toggled on <pre>Netplay Options > NetFlags > Force Respawn</pre>.</span>
 
 
-<span>The number of lives each player has is shown in the fragbar with a plus sign (+). If a player is dead and has no extra lives left to respawn (game over), a <pre class="no-break">-X-</pre> sign will be shown.</span>
+<span>The amount of lives each player has is shown in the fragbar with a plus sign (+). If a player is dead and has no extra lives left to be able to respawn (game over), a <pre class="no-break">-X-</pre> sign will be shown.</span>
 
 
 <img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/lms-fragbar.png" alt="lms fragbar">
@@ -600,15 +600,15 @@
 <span>Team LMS mode is just like TDM mode, the only difference is that each player has limited lives. Once a player loses all lives, he won't be able to respawn anymore. The last remaining team wins the match.</span>
 
 
-<span>The number of extra lives each player has can be set in the menu <pre>Netplay Options > Extra Lives</pre>.</span>
+<span>The amount of extra lives each player will have can be set at the menu <pre>Netplay Options > Extra Lives</pre>.</span>
 
 
-<span>The number of lives each player has is shown in the fragbar with a plus sign (+). If a player is dead and has no extra lives left to respawn (game over), a <pre class="no-break">-X-</pre> sign will be shown.</span>
+<span>The amount of lives each player has is shown in the fragbar with a plus sign (+). If a player is dead and has no extra lives left to be able to respawn (game over), a <pre class="no-break">-X-</pre> sign will be shown.</span>
 
 
 <img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/tlms-fragbar.png" alt="tlms fragbar">
 
-<span>By default, each player has their own number of lives, but players can share lives by enabling the flag <pre>Netplay Options > NetFlags > Lives Are Shared</pre>. In that case, respawning means that everyone on a given team will have one fewer extra life available.</span>
+<span>By default, each player will have its own amount of lives, but the amount can be shared by the players by enabling the flag <pre>Netplay Options > NetFlags > Lives Are Shared</pre>. On that case, respawning means everyone on a given team will have one less extra life available.</span>
 
 
 <img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/tlms-shared-lives.png" alt="shared lives">

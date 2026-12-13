@@ -299,11 +299,11 @@
         
     </li>
     <li>
-        <span>New obituary messages for bugged RPG/Devastator missiles (see the new NetFlagC [DOS] BAD HIT DETECTION ON AUTO AIMED RPGS for details).</span>
+        <span>New Obituary message for bugged RPG/Devastator missiles (see the new NetFlagC [DOS] BAD HIT DETECTION ON AUTO AIMED RPGS) to understand.</span>
         
     </li>
     <li>
-        <span>The new NetFlagC <pre>[DOS] BAD HIT DETECTION ON AUTO AIMED RPGS</pre> restores the bug that gave auto-aimed RPGs unlimited vertical reach against their targets. The bug occurred because projectiles detonated within a 256-unit X/Y radius, while Z coordinates were ignored.</span>
+        <span>New NetFlagC <pre>[DOS] BAD HIT DETECTION ON AUTO AIMED RPGS</pre>, which restores the bug of auto-aimed RPGs having infinite vertical reach on its auto-aim target, due to the projectile detonating prematurely when inside a 256 unit wide X/Y radius (Z coordinates were ignored, that's why the bug exists).</span>
         
     </li>
     <li>
@@ -419,7 +419,7 @@
 
 <ul>
     <li>
-        <span>Auto-aimed RPGs will no longer detonate within a 256-unit radius of their target's X/Y coordinates (the Z axis was ignored). This behavior caused RPGs to detonate without hitting anything. Worse, the projectiles' splash damage still originated at the targeted actors' coordinates. This early detonation check has now been removed (the original behavior can be restored by enabling the <pre>[DOS] BAD HIT DETECTION ON AUTO AIMED RPGS</pre> NetFlagC).</span>
+        <span>Auto aimed RPGs will not detonate when inside the 256 units radius of the X/Y coordinates (Z axis was ignored) of its auto aim target. This behavior would result on the RPGs detonating without touching anything, and to make things worse, the RPG projectiles splash damage would still originate at the targeted actors coordinates!</span>
         
     </li>
     <li>

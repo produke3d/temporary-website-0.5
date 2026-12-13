@@ -375,7 +375,7 @@
     </li>
     <li>
         
-        <span>O indicador amarelo de latência mudou de 5 game tics (~166ms) para 3 game tics (~100ms).</span>
+        <span>Indicador de latência amarelo alterado de 5 game tics (~166ms) para 3 games tics (~100ms).</span>
     </li>
     <li>
         
@@ -423,7 +423,7 @@
     </li>
     <li>
         
-        <span>Agora só é possível fechar o console pressionando ESC. Isso permite que você digite no terminal o caractere configurado para abrir o console. Além disso, a tecla configurada não será mais digitada automaticamente no terminal quando você estiver apenas abrindo o console.</span>
+        <span>Agora só é possível fechar o console apertando ESC. Isso foi feito para que você consiga digitar o caractere configurado para abrir o console no terminal. Além disso, a tecla configurada não será mais digitada automaticamente no terminal se você estiver apenas abrindo o console.</span>
     </li>
     <li>
         
@@ -577,31 +577,31 @@
     </li>
     <li>
         
-        <span>Correção de um bug que podia impedir que atores atingidos diretamente por um projétil da Shrinker fossem encolhidos. No jogo original, o projétil criava um pequeno efeito em área ao atingir algo, encolhendo os atores dentro dela; o impacto direto não tinha efeito. Na maioria das vezes, a área alcançava o ator atingido, mas isso nem sempre acontecia. O caso mais conhecido ocorria ao usar a mira automática para atirar com a Shrinker em mini Battlelords, mas o bug podia afetar a maioria dos atores, inclusive outros jogadores em uma partida Dukematch.</span>
+        <span>Correção de um bug onde actors acertados diretamente por um projétil encolhedor podiam não ser encolhidos. No jogo original, quando o projétil encolhedor acerta algo, ele cria um pequeno efeito em área que faz com que actors em seu alcance sejam encolhidos (o hit em si não tinha efeito algum). Na maior parte do tempo essa área é grande o suficiente para alcançar o actor atingido, mas esse nem sempre era o caso. O exemplo mais comum seria, utilizando a mira automática, atirar com a Shrinker contra mini battlelords, mas o bug pode ocorrer contra a maioria dos actors, incluindo também outros jogadores numa partida Dukematch.</span>
     </li>
     <li>
         
-        <span>Correção de um bug em que o guindaste pegava o jogador mais próximo quando o jogador agarrado morria.</span>
+        <span>Correção de um bug onde o guindaste pegava o jogador mais próximo quando o jogador agarrado morria.</span>
     </li>
     <li>
         
-        <span>Correção de um bug que ocorria após um jogador ser devorado por uma Greenslime: a criatura se teleportava para o jogador mais próximo e começava a atacá-lo imediatamente.</span>
+        <span>Correção de um bug que ocorria após um Jogador ser comido por uma Greenslime, a slime teleportava instantaneamente para o jogador mais próximo já o atacando.</span>
     </li>
     <li>
         
-        <span>Correção de um bug na troca de armas: o jogo não considerava a Expander ao trocar automaticamente de arma por falta de munição ou ao cancelar a animação de recuo para fazer uma troca rápida.</span>
+        <span>Correção de um bug relacionado à troca de armas no qual o jogo nem considerava a Expander ao fazer uma troca automática por falta de munição OU quando cancelando a animação de recuo para uma troca rápida.</span>
     </li>
     <li>
         
-        <span>Correção de um bug na troca de armas que causava uma troca involuntária quando a tecla de outra arma era pressionada perto do fim da animação de tiro, como ocorria no DOS (por exemplo, atire com a Shotgun, espere até a metade da animação — se fizer isso antes, a animação será cancelada e ocorrerá uma troca rápida de arma — e então mantenha pressionada a tecla da RPG até o fim da animação. Atire novamente com a Shotgun: o jogo trocará rapidamente para a RPG porque um bug mantém essa tecla armazenada e a usa para cancelar a animação).</span>
+        <span>Correção de um bug relacionado à troca de armas no qual o jogo realizava trocas de arma involuntárias devido a ter a tecla de outra arma estar apertada durante o fim de animação de tiro, como era no DOS (e.g. atire com a Shotgun, espere pelo meio da animação de tiro (se feito antes resultará no cancelamento de animação de tiro para uma troca rápida de armas, e isso não resultará no bug), então aperte a tecla da RPG e mantenha pressionada até o fim da animação de tiro. Agora, atire novamente com a Shotgun: após atirar, o jogo irá realizar uma troca de arma rápida de forma involuntária para a RPG - o que ocorre é que, devido a um bug, o jogo manteve "guardada" a troca para a RPG, e o jogo usa ela para o cancelamento de animação de tiro, já que essa troca não foi apagada).</span>
     </li>
     <li>
         
-        <span>Correção de um bug que podia causar uma troca automática incorreta para uma arma sem munição após o bug (c), caso a arma armazenada também fosse a arma atual e tivesse exatamente 1 tiro restante, como ocorria no DOS. Por exemplo: pegue uma RPG e use sua munição até restar apenas 1 tiro. Atire com a Shotgun e armazene a troca para a RPG conforme explicado em (c), mas não atire novamente com a Shotgun. Em vez disso, pressione a tecla da RPG para trocar de arma e, então, atire. O jogo disparará o último foguete e tentará fazer a mesma troca involuntária. Como a arma de destino está sem munição, a troca falha e o jogador fica preso com a RPG, sem conseguir atirar.</span>
+        <span>Correção de um bug relacionado à troca de armas no qual ocorria uma troca automática por arma vazia bugada ao fazer o bug anterior (c) caso a arma "guardada" também for a arma atual e essa arma tenha exatamente 1 de munição, como era no DOS (e.g. primeiro, pegue uma RPG e gaste sua munição até restar exatamente só 1 tiro. Agora, atire com a Shotgun e faça com que a troca para a RPG seja "guardada" (como explicado no bug (c)), mas não atire com a Shotgun novamente, ao invés disso, aperta a tecla da RPG para você mesmo trocar de arma e só agora aperte para atirar - o jogo irá atirar o último tiro restante da RPG e tentará realizar a mesma troca involuntária do bug anterior, mas isso falhará pois a arma que ele está tentando trocar para não tem munição - o jogo não saberá o que fazer, o que resultará no jogador ficando preso com a RPG e incapaz de atirar).</span>
     </li>
     <li>
         
-        <span>Correção de um bug na troca de armas que podia selecionar uma arma sem munição após pisar em um jogador encolhido (por exemplo, ao disparar dois tiros à queima-roupa com a Shrinker tendo exatamente dois tiros restantes, o jogador podia ficar com a arma sem animação e incapaz de atirar).</span>
+        <span>Correção de um bug relacionado à troca de armas no qual ocorria uma troca automática por arma vazia bugada após pisar num jogador encolhido (e.g. com a Shrinker com exatamente 2 tiros restantes, ao atirar 2 tiros em seguida a queima-roupa: após o pisão o jogador ficava segurando uma Shrinker bugada sem animação e incapaz de atirar.</span>
     </li>
     <li>
         

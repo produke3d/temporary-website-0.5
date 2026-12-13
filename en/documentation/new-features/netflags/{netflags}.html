@@ -216,7 +216,7 @@
 
 <span>Now, under <pre>Netplay Options</pre>, there is a new menu called <pre>NetFlags</pre>. You can toggle on/off most of the new features through here. Also, some of the original game options (shown in blue) have been moved to here, like setting wheter the match will be "spawn" or "no spawn", coop friendly fire, starting with keycards or not, etc.</span>
 
-<span>The number shown above the menu is a <strong style="color: var(--progold);">bitfield</strong> representing all enabled flags, go to <a href="#command-line-arguments">command line arguments</a> to learn more. You can use the <a href="#args-builder">args builder</a> to generate the argument.</span>
+<span>The number shown above the menu is a <strong style="color: var(--progold);">bitfield</strong> representing all enabled flags, go to <a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/command-line-arguments/">command line arguments</a> to learn more. You can use the <a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/for-developers/args-builder/">args builder</a> to generate the argument.</span>
 
 <img src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/netflags.gif" alt="netflags" class="screenshot">
 
@@ -307,7 +307,7 @@
             <td>
                 <span>Originally a built-in behavior of DM(SPAWN) and DM(NO SPAWN).<br/>
                     No keycard will be spawned on the map.<br/>
-                    Not to be confused with players spawning already having the keycards on PVP modes, that is now part of the <a href="#starting-inventory"><b>Starting Inventory</b></a> options.</span>
+                    Not to be confused with players spawning already having the keycards on PVP modes, that is now part of the <a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/starting-inventory/"><b>Starting Inventory</b></a> options.</span>
                 
             </td>
         </tr>        
@@ -641,7 +641,7 @@
                 
             </td>
             <td>
-                <span>Rebalance of certain weapons/&#8203;items so they are more useful. For the complete list of changes, see <a href="#nightvision-full-visibility">this</a>.</span>
+                <span>Rebalance of certain weapons/&#8203;items so they are more useful. For the complete list of changes, see <a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/game-modifiers/arsenal-rebalance/nightvision-full-visibility/">this</a>.</span>
                 
             </td>
         </tr>
@@ -750,7 +750,7 @@
                 
             </td>
             <td>
-                <span>Recreates certain bugs related to when players can be shrunk:<br/>
+                <span>Recreates certain bugs related to when the players can be shrinked:<br/>
                     (a) If a player is stomped before the shrinking animation is completed AND if he respawn immediately after, he will respawn on a shrinking state (and may be stomped again), like it was on the original game;<br/>
                     (b) When a player gets hit by a shrinker shot while shrinking (got hit twice, one hit right after the other), when growing back to normal he would immediately shrink again, due to the 2nd hit being stored/&#8203;queued;
                 </span>
@@ -788,9 +788,9 @@
                     (b) No automatic switch into an alternate weapon when the the ammo of the current weapon is depleted, like it was in DOS (e.g. the game doesn't even look if the Expander has ammo or not; when looking for the slot7 it only checks for the Shrinker);<br/>
                     (c) Next/&#8203;Previous Weapon will NOT work when the current weapon is the Pipebomb's Hand Detonator;<br/>
                     (d) Next Weapon will switch to empty Pistol when you don't have ammo for anything, instead of doing nothing;<br/>
-                    (e) Attempting to fast-switch with Next/&#8203;Previous Weapon will always select Expander/&#8203;NOTHING, respectively, instead of behaving as expected;<br/>
-                    (f) Involuntary weapon switches caused by pressing another weapon key near the end of the firing animation, as in DOS (e.g., fire the Shotgun, wait until midway through the firing animation—doing this sooner will cancel the animation and trigger a fast weapon switch instead—then press and hold the RPG key until the firing animation ends. Fire the Shotgun again: after firing, the game will quickly switch to the RPG. This happens because a bug leaves the RPG key stored and uses it to cancel the animation);<br/>
-                    (g) A buggy empty auto-switch can occur when performing the previous bug (c) if the stored weapon is also the current weapon and has only 1 ammo left, as in DOS (e.g., get an RPG and use its ammo until only 1 shot remains. Fire the Shotgun and store the RPG switch as described in (c), but do not fire the Shotgun again. Instead, press the RPG key to switch weapons, then fire. The game will fire the last RPG rocket and attempt the same involuntary switch as in the previous bug. Because the weapon it tries to switch to has no ammo, the switch fails, leaving the player stuck with the RPG and unable to fire);<br/>
+                    (e) Attempting to do a fast weapon switch into Next/&#8203;Previous Weapon will always result into Expander/&#8203;NOTHING, respectively, instead of the expected behavior;<br/>
+                    (f) Involuntary weapon switches due to having another weapon key being pressed during the end of the firing animation, like it was in DOS (e.g fire with the Shotgun, wait for the middle of the firing animation (doing it sooner will result in a fire animation cancel for a fast weapon switch, and that won't trigger the bug), then press the RPG key and keep it held until the firing animation ends. Now, fire again with the Shotgun: after firing, the game will perform an involuntary fast switch into the RPG - what happens is that, due to a bug, the game kept the RPG key stored, and will use it for the animation cancel, since that's not cleared);<br/>
+                    (g) Buggy empty auto switch when performing the previous bug (c) if the stored weapon is also the current weapon and that weapon has only 1 ammo left, like it was in DOS (e.g. first, get an RPG and spend its ammo until it has only 1 shot left. Now, fire with a Shotgun and "store" the RPG weapon switch "stored" (like explained on the case (c)), but do not fire with the Shotgun again, instead, press the RPG key yourself to switch weapons and only press the fire key - the game will fire the last RPG rocket and will try to do the same involuntary switch as the previous bug, but that will fail since the weapon it's trying to switch to has no ammo - leaving the game without knowing what to do, resulting in the player getting stuck with the RPG and unable to fire);<br/>
                     (h) Buggy empty auto switch after stomping a shrunk player (e.g. if shooting twice from point-blank (without releasing fire) with a Shrinker with exactly 2 ammo, after the stomp the player will be stuck with a non-flashing Shrinker and will be unable to fire);
                 </span>
                 
