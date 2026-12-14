@@ -627,12 +627,12 @@
 
 
 
-<span>Neste modo, o primeiro jogador a fazer um ponto se tornará o Terminator.</span>
+<span>Neste modo, o primeiro jogador a fazer um ponto se tornará o Terminator. Se outro jogador matar o Terminator, este jogador vai ganhar 5 pontos e se tornará o novo Terminator.</span>
 
 <img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/becoming-terminator.png" alt="becoming terminator">
 
 
-<span>Quando você se torna o Terminator, sua vida será recuperada para 200 e você também ganhará 100 de armadura.</span>
+<span>Quando você se torna o Terminator, sua vida será recuperada para 200 e você também ganhará 100 de armadura e medkit.</span>
 
 
 <span>O jogador que estiver como Terminator vai ver a tela com uma paleta vermelha e ficará emitindo um som robótico constante para que os outros jogadores saibam quando o Terminator estiver por perto.</span>
@@ -640,50 +640,162 @@
 
 <span>O Terminator tem alguns super poderes como:</span>
 
-<ul>
-    <li>
-        
-        <span>Velocidade de movimento aumentada</span>
-    </li>
-    <li>
-        
-        <span>Velocidade de voo aumentada</span>
-    </li>
-    <li>
-        
-        <span>JetPack infinito</span>
-    </li>
-    <li>
-        
-        <span>Imunidade à encolhedora</span>
-    </li>
-    <li>
-        
-        <span>Pode respirar em baixo d'água</span>
-    </li>
-    <li>
-        
-        <span>Visão noturna infinita</span>
-    </li>
-    <li>
-        
-        <span>Visão Raio-X (se a netflag de outlines estiver ativada)</span>
-    </li>
-</ul>
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>PODER</span>
+            </th>
+            <th>
+                
+                <span>CONFIGURÁVEL</span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                
+                <span>Velocidade de movimento aumentada</span>
+            </td>
+            <td>
+                
+                <span>---</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                
+                <span>Velocidade de voo aumentada</span>
+            </td>
+            <td>
+                
+                <span>---</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                
+                <span>Pode respirar em baixo d'água</span>
+            </td>
+            <td>
+                
+                <span>---</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                
+                <span>Visão noturna infinita e visiblidade máxima</span>
+            </td>
+            <td>
+                
+                <span>---</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                
+                <span>JetPack infinito</span>
+            </td>
+            <td>
+                
+                <span>Pode ser desabilitado com a netflag <pre>NetFlags > No Infinite Jetpack</pre></span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                
+                <span>Imunidade à encolhedora</span>
+            </td>
+            <td>
+                
+                <span>Pode ser desabilitado com a netflag <pre>NetFlags > No Shrinker Immunity</pre></span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                
+                <span>Visão Raio-X</span>
+            </td>
+            <td>
+                
+                <span>Só funciona se a netflag <pre>NetFlags > [COOP/&#8203;TEAMS/&#8203;TERM] Outlines</pre> estiver ligada</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
 
 
-<span>Se outro jogador matar o Terminator, este jogador vai ganhar 5 pontos e se tornará o novo Terminator.</span>
+<span>O Terminator também tem algumas fraquezas como:</span>
 
-
-<span>Se o Terminator se suicidar, ele perde 5 pontos e se torna um jogador normal novamente. E então, o próximo jogador a fazer um ponto se tornará o novo Terminator.</span>
-
-
-<span>O Terminator é fraco contra tiros da freezer. Cada projétil vai causar 4x o dano normal.</span>
-
-
-<span>Quando alguém se torna o Terminator, este jogador fica em evidencia para todos os outros. E se a netflag <pre>NetFlags > [COOP/TEAM/TERM] Outlines</pre> estiver ativada, todos poderão ver onde o Terminator está através das paredes.</span>
-
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/hunting-terminator.png" alt="hunting terminator">
+<table>
+    <thead>
+        <tr>
+            <th>
+                
+                <span>FRAQUEZA</span>
+            </th>
+            <th>
+                
+                <span>CONFIGURÁVEL</span>
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                
+                <span>O jogo exibe uma seta apontando para o Terminator está</span>
+            </td>
+            <td>
+                
+                <span>---</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                
+                <span>O Terminator emite um som robótico constante para que os outros jogadores saibam quando ele está por perto</span>
+            </td>
+            <td>
+                
+                <span>---</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                
+                <span>O jogo exibe onde o Terminator está através das paredes</span>
+            </td>
+            <td>
+                
+                <span>Só funciona se a netflag <pre>NetFlags > [COOP/&#8203;TEAM/&#8203;TERM] Outlines</pre> estiver ligada</span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                
+                <span>Tiros de freezer causam <pre class="gold">4x</pre> mais dano que o normal no Terminator</span>
+            </td>
+            <td>
+                
+                <span>Pode ser desabilitado com a netflag <pre>NetFlags > No Freezer Weakness</pre></span>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                
+                <span>Se o Terminator se suicidar, ele perder 5 pontos e se torna um jogador normal novamente</span>
+            </td>
+            <td>
+                
+                <span>---</span>
+            </td>
+        </tr>
+    </tbody>
+</table>
                                 </div>
                             </section>    
                         

@@ -626,12 +626,12 @@
                                     
 
 
-<span>In this mode, the first player to score a kill becomes the Terminator.</span>
+<span>In this mode, the first player to score a kill becomes the Terminator. If another player kills the Terminator, that player gets 5 points and becomes the new Terminator.</span>
 
 
 <img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/becoming-terminator.png" alt="becoming terminator">
 
-<span>When you become the Terminator, your health with be restored to 200 and you will also get full armor.</span>
+<span>When you become the Terminator, your health with be restored to 200 and you will also get full armor and medkit.</span>
 
 
 <span>The Terminator player will see the screen in a red palette and emmit a robotic hoaming sound that other players can hear to know when the Terminator is nearby.</span>
@@ -640,50 +640,162 @@
 <span>The Terminator has some super powers like:</span>
 
 
-<ul>
-    <li>
-        <span>Increased movement speed</span>
-        
-    </li>
-    <li>
-        <span>Increased flying speed</span>
-        
-    </li>
-    <li>
-        <span>Infinite jetpack</span>
-        
-    </li>
-    <li>
-        <span>Shrinker immunity</span>
-        
-    </li>
-    <li>
-        <span>Can breathe underwater</span>
-        
-    </li>
-    <li>
-        <span>Infinite nightvision</span>
-        
-    </li>
-    <li>
-        <span>X-Ray vision (if outlines netflag is enabled)</span>
-        
-    </li>
-</ul>
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>POWER</span>
+                
+            </th>
+            <th>
+                <span>CONFIGURABLE</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <span>Increased movement speed</span>
+                
+            </td>
+            <td>
+                <span>---</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Increased flying speed</span>
+                
+            </td>
+            <td>
+                <span>---</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Can breathe underwater</span>
+                
+            </td>
+            <td>
+                <span>---</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Infinite nightvision and max visibility</span>
+                
+            </td>
+            <td>
+                <span>---</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Infinite jetpack</span>
+                
+            </td>
+            <td>
+                <span>Can be disabled with the netflag <pre>NetFlags > No Infinite Jetpack</pre></span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Shrinker immunity</span>
+                
+            </td>
+            <td>
+                <span>Can be disabled with the netflag <pre>NetFlags > No Shrinker Immunity</pre></span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>X-Ray vision</span>
+                
+            </td>
+            <td>
+                <span>Only works if the netflag <pre>NetFlags > [COOP/&#8203;TEAMS/&#8203;TERM] Outlines</pre> is enabled</span>
+                
+            </td>
+        </tr>
+    </tbody>
+</table>
 
-<span>If another player kills the Terminator, that player gets 5 points and becomes the new Terminator.</span>
+<span>The Terminator also has some weaknesses like:</span>
 
 
-<span>If the Terminator suicides, he looses 5 points and becomes a normal player again. And so, the next player to score a point becomes the new Terminator.</span>
-
-
-<span>The Terminator is weak to freezer shots. Each projectile will do 4x the normal damage.</span>
-
-
-<span>When someone becomes the Terminator, that player will be highlighted for everyone else. And if the netflag <pre>NetFlags > [COOP/TEAM/TERM] Outlines</pre> is enabled, everyone will be able to see where the Terminator is through walls.</span>
-
-
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/hunting-terminator.png" alt="hunting terminator">
+<table>
+    <thead>
+        <tr>
+            <th>
+                <span>WEAKNESS</span>
+                
+            </th>
+            <th>
+                <span>CONFIGURABLE</span>
+                
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                <span>The game displays an arrow pointing to where the Terminator is</span>
+                
+            </td>
+            <td>
+                <span>---</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>The Terminator constantly emmits a robotic hoam sound so other players know when he is nearby</span>
+                
+            </td>
+            <td>
+                <span>---</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>The game shows where the Terminator through walls</span>
+                
+            </td>
+            <td>
+                <span>Only works if the netflag <pre>NetFlags > [COOP/&#8203;TEAM/&#8203;TERM] Outlines</pre> is enabled</span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>Freezer shots deal <pre class="gold">4x</pre> the normal damage on the Terminator</span>
+                
+            </td>
+            <td>
+                <span>Can be disabled with the netflag <pre>NetFlags > No Freezer Weakness</pre></span>
+                
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <span>If the Terminator suicides, he looses 5 points and becomes a normal player again</span>
+                
+            </td>
+            <td>
+                <span>---</span>
+                
+            </td>
+        </tr>
+    </tbody>
+</table>
                                 </div>
                             </section>    
                         
