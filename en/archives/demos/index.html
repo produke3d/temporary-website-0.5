@@ -380,11 +380,12 @@
                             
                             ${getWinner(demo)}
                         </div>
+                        <a></a>
                     </div>
                 `);
             }
 
-            document.getElementById("demo-list").insertAdjacentHTML("afterbegin", demoHtmls.join(""));
+            document.getElementById("demo-list").innerHTML = demoHtmls.join("");
 
         }
 
