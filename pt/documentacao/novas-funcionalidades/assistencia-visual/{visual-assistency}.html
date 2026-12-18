@@ -5,8 +5,8 @@
         <!-- title / favicon / alternates -->
         <title>PRODUKE</title>
         <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
-        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/" />
-<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/" />
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/visual-assistency/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/assistencia-visual/" />
 
         <!-- metas -->
         
@@ -165,7 +165,7 @@
                 <strong>NOVAS FUNCIONALIDADES</strong>
                 <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/novos-modos-de-jogo/">Novos Modos de Jogo</a></li>
 <li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/modo-espectador/">Modo Espectador</a></li>
-<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/">Contornos</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/assistencia-visual/">Assistencia Visual</a></li>
 <li><a href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/netflags/">NetFlags</a></li></ul>
             </div>
         
@@ -206,128 +206,24 @@
                 
             
                     <div id="content">
-                        <section id="contornos" title="Contornos">
+                        <section id="assistencia-visual" title="Assistencia Visual">
                             <div class="flex-rows flex-gap-32">
                                 
-<h1>Contornos</h1>
+<h1>Assistencia Visual</h1>
 
 
-<span>O jogo agora pode exibir um contorno brilhante em algumas sprites que fica visível através das paredes. Também é possível exibir informações sobre uma determinada sprite dentro do mundo do jogo, como o nome e a vida de um jogador.</span>
+<span>O jogo agora pode exibir vários tipos de assistencia visual na tela.</span>
 
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/outlines.png" alt="outlines">
-
-
-<span>Os contornos e as informações são exibidos em algumas situações especificas:</span>
-
-<table>
-    <thead>
-        <tr>
-            <th>
-                
-                <span>SITUAÇÃO</span>
-            </th>
-            <th>
-                
-                <span>DESCRIÇÃO</span>
-            </th>
-            <th>
-                
-                <span>ATIVAÇÃO</span>
-            </th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>
-                
-                <span>ESPECTADOR</span>
-            </td>
-            <td>
-                
-                <span>Enquanto estiver no modo espectador de uma partida online.</span>
-            </td>
-            <td>
-                
-                <span>Configuração Local<br><pre>Demo/&#8203;Spec Setup</pre></span>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                
-                <span>PLAYER DE DEMOS</span>
-            </td>
-            <td>
-                
-                <span>Enquanto estiver assistindo demos pelo player de demos.</span>
-            </td>
-            <td>
-                
-                <span>Configuração Local<br><pre>Demo/&#8203;Spec Setup</pre></span>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                
-                <span>COOP /&#8203; SURV /&#8203; TDM /&#8203; TLMS</span>
-            </td>
-            <td>
-                
-                <span>Enquanto estiver jogando modos baseados em times.</span>
-            </td>
-            <td>
-                
-                <span>Configuração da Partida<br><pre>NetFlags > Outlines</pre></span>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                
-                <span>CTF /&#8203; ADCTF /&#8203; 1FCTF</span>
-            </td>
-            <td>
-                
-                <span>Enquanto estiver jogando modos baseados em bandeiras.</span>
-            </td>
-            <td>
-                
-                <span>Configuração da Partida<br><pre>NetFlags > Outlines On Flags</pre></span>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                
-                <span>TERMINATOR</span>
-            </td>
-            <td>
-                
-                <span>Enquanto estiver jogando o modo terminator.</span>
-            </td>
-            <td>
-                
-                <span>Configuração da Partida<br><pre>NetFlags > Outlines</pre></span>
-            </td>
-        </tr>
-    </tbody>
-</table>
-
-
-<span>Os contornos são visíveis através de qualquer coisa no jogo. Note que até a arma fica visível.</span>
-
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/player-outline-through-wall.png" alt="player outline through wall">
-
-
-<span>Se ambos os contornos e informações estiverem habilitados, a exibição de informações ficará visível através das paredes também!</span>
-
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-visor-through-walls.png" alt="team overhead info through walls">
                             </div>
                         </section>
                     </div>
                 
             
                     <div id="anchors">
-                        <span>CONTORNOS</span>
+                        <span>ASSISTENCIA VISUAL</span>
                         <ul>
-                            <li><a  href="#contornos-no-espectador-e-demos">Contornos no Espectador e Demos</a></li>
+                            <li><a  href="#contornos">Contornos</a></li>
+<li><a  href="#contornos-no-espectador-e-demos">Contornos no Espectador e Demos</a></li>
 <li><a  href="#contornos-em-aliados">Contornos em Aliados</a></li>
 <li><a  href="#contornos-em-bandeiras">Contornos em Bandeiras</a></li>
 <li><a  href="#contornos-no-terminator">Contornos no Terminator</a></li>

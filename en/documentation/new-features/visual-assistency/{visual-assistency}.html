@@ -5,8 +5,8 @@
         <!-- title / favicon / alternates -->
         <title>PRODUKE</title>
         <link rel="shortcut icon" href="https://produke3d.github.io/temporary-website-0.5/$common/res/favicon.png" type="image/x-icon">
-        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/" />
-<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/contornos/" />
+        <link rel="alternate" hreflang="en" href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/visual-assistency/" />
+<link rel="alternate" hreflang="pt" href="https://produke3d.github.io/temporary-website-0.5/pt/documentacao/novas-funcionalidades/assistencia-visual/" />
 
         <!-- metas -->
         <meta name="description" content="Duke Nukem 3D port based on xDuke 19.7.1. You can play with proDuke on NukemNet.">
@@ -165,7 +165,7 @@
                 <strong>NEW FEATURES</strong>
                 <ul><li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/new-game-modes/">New Game Modes</a></li>
 <li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/spectator-mode/">Spectator Mode</a></li>
-<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/outlines/">Outlines</a></li>
+<li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/visual-assistency/">Visual Assistency</a></li>
 <li><a href="https://produke3d.github.io/temporary-website-0.5/en/documentation/new-features/netflags/">NetFlags</a></li></ul>
             </div>
         
@@ -206,128 +206,24 @@
                 
             
                     <div id="content">
-                        <section id="outlines" title="Outlines">
+                        <section id="visual-assistency" title="Visual Assistency">
                             <div class="flex-rows flex-gap-32">
-                                <h1>Outlines</h1>
+                                <h1>Visual Assistency</h1>
 
 
-<span>The game can now render a glowing outline on sprites that is visible through walls. It is also able to render information about that sprite on the game world, like the player name and health.</span>
+<span>The game can now render various types of visual assistency on the screen.</span>
 
 
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/outlines.png" alt="outlines">
-
-<span>The outlines and overhead info are rendered in some specific situations:</span>
-
-
-<table>
-    <thead>
-        <tr>
-            <th>
-                <span>SITUATION</span>
-                
-            </th>
-            <th>
-                <span>DESCRIPTION</span>
-                
-            </th>
-            <th>
-                <span>ACTIVATION</span>
-                
-            </th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>
-                <span>SPECTATOR</span>
-                
-            </td>
-            <td>
-                <span>While on spectator mode during an online match.</span>
-                
-            </td>
-            <td>
-                <span>Local Settings<br><pre>Demo/&#8203;Spec Setup</pre></span>
-                
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <span>DEMO PLAYER</span>
-                
-            </td>
-            <td>
-                <span>While wacthing demos through the demo player.</span>
-                
-            </td>
-            <td>
-                <span>Local Settings<br><pre>Demo/&#8203;Spec Setup</pre></span>
-                
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <span>COOP /&#8203; SURV /&#8203; TDM /&#8203; TLMS</span>
-                
-            </td>
-            <td>
-                <span>While playing team based modes.</span>
-                
-            </td>
-            <td>
-                <span>Match Settings<br><pre>NetFlags > Outlines</pre></span>
-                
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <span>CTF /&#8203; ADCTF /&#8203; 1FCTF</span>
-                
-            </td>
-            <td>
-                <span>While playing flag based modes.</span>
-                
-            </td>
-            <td>
-                <span>Match Settings<br><pre>NetFlags > Outlines On Flags</pre></span>
-                
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <span>TERMINATOR</span>
-                
-            </td>
-            <td>
-                <span>While playing Terminator.</span>
-                
-            </td>
-            <td>
-                <span>Match Settings<br><pre>NetFlags > Outlines</pre></span>
-                
-            </td>
-        </tr>
-    </tbody>
-</table>
-
-<span>The outlines are visible through everything in the game. Note how even the weapon will be visible.</span>
-
-
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/player-outline-through-wall.png" alt="player outline through wall">
-
-<span>If both outlines and overhead info are enabled, the info display will be visible through walls as well.</span>
-
-
-<img class="screenshot" src="https://produke3d.github.io/temporary-website-0.5/$common/res/screenshots/team-visor-through-walls.png" alt="team overhead info through walls">
                             </div>
                         </section>
                     </div>
                 
             
                     <div id="anchors">
-                        <span>OUTLINES</span>
+                        <span>VISUAL ASSISTENCY</span>
                         <ul>
-                            <li><a  href="#outlines-on-spectator-and-demos">Outlines on Spectator and Demos</a></li>
+                            <li><a  href="#outlines">Outlines</a></li>
+<li><a  href="#outlines-on-spectator-and-demos">Outlines on Spectator and Demos</a></li>
 <li><a  href="#outlines-on-teammates">Outlines on Teammates</a></li>
 <li><a  href="#outlines-on-flags">Outlines on Flags</a></li>
 <li><a  href="#outlines-on-terminator">Outlines on Terminator</a></li>
